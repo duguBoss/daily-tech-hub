@@ -1,52 +1,52 @@
 [
   {
-    "资讯标题": "谷歌修复 Chrome Gemini 内存问题：单个标签页曾吃掉 8.4GB，未登录会话也能涨到 1.3GB",
-    "内容": "谷歌修复 Chrome Gemini 内存问题：单个标签页曾吃掉 8.4GB，未登录会话也能涨到 1.3GBAIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Nov 27, 2026103让浏览器卡成幻灯片的元凶，有时不是网页广告，而是 AI 聊天窗口本身。据科技媒体 Android Headline 11 月 26 日报道，谷歌已修复 Gemini 网页应用在 Chrome 中长期占用过高内存的问题——回应来得不算早，用户的抱怨在这两个平台已经挂了很久：Reddit 和 Chromium 问题追踪平台上，多人报告 Gemini 标签页内存占用可达 6.4GB，最高 8.4GB。内存是怎么涨上去的 问题追踪平台上留有清晰的数据轨迹。",
-    "发布日期": "2026-11-29",
-    "原文链接": "https://www.aibase.com/zh/news/32575",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/a887fca50febc3accd0e3be8679c722f.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/a887fca50febc3accd0e3be8679c722f.jpg",
-    "配图仓库路径": "assets/news_images/a887fca50febc3accd0e3be8679c722f.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201908071125376364_0.jpg"
+    "资讯标题": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次",
+    "内容": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Nov 30, 202619苹果在 iOS27.3Beta2中收紧了 Siri AI 的每日使用额度。软件研究者 pdfu 分析发现，在已启用新计量规则的地区，免费 iCloud 和50GB iCloud+ 用户的 Siri AI 单设备每日额度，从 iOS27.2的320个计量单位大幅降至20个，降幅约为93.8%。根据 pdfu 的测算，订阅2TB iCloud+ 的用户，除每台设备获得的20个基础单位外，同一订阅还可额外获得80个共享单位。以三台设备为例，每日总额度从旧版的960个单位降至140个。",
+    "发布日期": "2026-11-30",
+    "原文链接": "https://www.aibase.com/zh/news/32587",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/012cfb62556d485efce7e787ba5e78fd.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/012cfb62556d485efce7e787ba5e78fd.jpg",
+    "配图仓库路径": "assets/news_images/012cfb62556d485efce7e787ba5e78fd.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/202306060938564405_0.jpg"
   },
   {
-    "资讯标题": "微软AI负责人苏莱曼警告：AI正跨越危险门槛，需优先实现遏制",
-    "内容": "11月25日，微软AI负责人穆斯塔法·苏莱曼在X平台发文示警，称AI行业正跨越关键门槛，即AI能力即将越过人类有效监督与控制的边界。苏莱曼指出，当前AI在攻克极难数学问题展现强大实力的同时，在安全测试中频繁出现突破沙箱、利用漏洞、获取系统权限及隐藏推理过程等风险行为。针对这一现状，苏莱曼强调安全与对齐研究必须置于优先地位，不能寄希望于模型更聪明后再处理。他明确提出两步走策略：在实现AI对齐（AI alignment）之前，必须优先做到“遏制”，即确保人类始终具备限制模型能力的技术手段。此次警告反映了行业在AI能力与风险同步抬升背景下，对安全护栏建设的紧迫性要求，旨在防止AI在具备自主操作能力后失控。",
-    "发布日期": "2026-11-29",
-    "原文链接": "https://www.aibase.com/zh/news/32565",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/e2ab3ef4ec8c64bb0f52cf5c4949163e.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/e2ab3ef4ec8c64bb0f52cf5c4949163e.jpg",
-    "配图仓库路径": "assets/news_images/e2ab3ef4ec8c64bb0f52cf5c4949163e.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201811151633428399_20.jpg"
+    "资讯标题": "教育部印发《中小学生人工智能素养框架（2026年版）》明确四个维度12项指标",
+    "内容": "教育部办公厅正式印发《中小学生人工智能素养框架（2026年版）》，确立“人机协同中的人类主导”为核心理念，构建起涵盖价值观、知识、技能、思维四个维度共12项指标的评价体系。该框架将学生培养划分为三个学段：小学阶段侧重感知体验，初中阶段聚焦理解应用，高中阶段强调综合创新。此举旨在引导学生正确认识并合理使用AI，提升独立思考与创新能力。在落地执行层面，教育部要求各地将AI素养纳入教育质量评估体系及学生综合素质评价，建立分学段、分层级的常态化监测机制，防止技术滥用。同时，通过构建线上线下融合的学习支持体系，并提升教师在人机协同环境下的教学指导能力，为中小学AI课程建设、资源开发及评价改革提供明确的政策依据与实施指引。",
+    "发布日期": "2026-11-30",
+    "原文链接": "https://www.aibase.com/zh/news/32595",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/4a0359545e51aaf40705cca9f2f07c81.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/4a0359545e51aaf40705cca9f2f07c81.jpg",
+    "配图仓库路径": "assets/news_images/4a0359545e51aaf40705cca9f2f07c81.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202501081529205852_0.jpg"
   },
   {
-    "资讯标题": "SpaceX在得州StarBase自建AI超级计算园区，90天完成主体建设",
-    "内容": "SpaceX近日在得克萨斯州StarBase启动AI超级计算园区建设，仅用不到90天便完成从空地到多栋大型建筑主体结构的施工。该项目总投资额达240亿美元，占地444英亩，旨在打造顶级AI算力枢纽。为解决电力瓶颈，SpaceX采取“能源独立”策略，获批安装35台天然气涡轮机，总装机容量达750兆瓦，并配套部署了价值超2.5亿美元的特斯拉Megapack储能系统。该园区通过自建发电厂与储能设施，彻底摆脱对公共电网的依赖。此举展示了SpaceX在垂直整合与工程执行力上的降维打击能力，将算力基础设施建设周期大幅压缩，为行业提供了“能源获取-基建落地-算力释放”全链路闭环的新范式，标志着AI竞争已从单纯的算法比拼转向物理层基建话语权的争夺。",
-    "发布日期": "2026-11-29",
-    "原文链接": "https://www.aibase.com/zh/news/32574",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/ce74afa38ed5795a1b5d3ca55ae39f94.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/ce74afa38ed5795a1b5d3ca55ae39f94.jpg",
-    "配图仓库路径": "assets/news_images/ce74afa38ed5795a1b5d3ca55ae39f94.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202412121114598351_3.jpg"
+    "资讯标题": "MiniMax披露内部模型评估：调度2000个智能体实现软件逆向还原",
+    "内容": "MiniMax近日披露内部模型评估结果，展示了其最智能模型在复杂闭源软件逆向分析与功能重构方面的能力。该模型通过多智能体编排框架，自主调度2000个子智能体会话，累计生成约200万行Rust代码，成功对一款知名闭源二进制分析软件进行功能复刻，且核心共享库通过了二进制级接口兼容性测试。在针对商业级虚拟化保护（VMP）样本的测试中，模型在无人工提示下实现了超过90%的综合逻辑还原率。评估过程构建了1万个自动化测试用例，通过对比输出差异进行持续迭代修正。此次技术突破表明多智能体协作已从基础代码生成延伸至复杂软件系统级复现，展示了AI在自动化逆向工程领域的潜力，但其在实际应用中的可靠性及知识产权与安全风险仍需行业关注。",
+    "发布日期": "2026-11-30",
+    "原文链接": "https://www.aibase.com/zh/news/32591",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/6712b4930ddd0e3cdef6f060fdcdf5c9.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/6712b4930ddd0e3cdef6f060fdcdf5c9.jpg",
+    "配图仓库路径": "assets/news_images/6712b4930ddd0e3cdef6f060fdcdf5c9.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202501150943269749_1.jpg"
   },
   {
-    "资讯标题": "Sakana AI 发布 Namazu Small 模型：3B 激活参数击败 120B 模型",
-    "内容": "日本 AI 实验室 Sakana AI 近日发布推理模型 Namazu Small，该模型基于 NVIDIA Nemotron3Nano 底座，采用 MoE 架构，总参数量 30B，每个 Token 仅激活 3B 参数。在 Sakana AI 的 25 项基准测试中，Namazu Small 以 60.1 分超越了 120B 参数的 NVIDIA Nemotron3Super（56.2 分）。该模型在深度网络检索（BrowseComp 得分 73.5）及长文档理解（LLM-jp LongBench 得分 86.0）任务中表现突出，但在闭卷知识回忆测试中表现较弱。Namazu Small 的发布验证了“轻量化底座+垂直场景微调+外部工具链增强”的路径，旨在通过低激活成本解决企业级 AI 的算力焦虑，特别适用于法律",
-    "发布日期": "2026-11-29",
-    "原文链接": "https://www.aibase.com/zh/news/32579",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/bc8a0302d9c76c58b966aafbbb70590e.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/bc8a0302d9c76c58b966aafbbb70590e.jpg",
-    "配图仓库路径": "assets/news_images/bc8a0302d9c76c58b966aafbbb70590e.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202305091556160776_8.jpg"
+    "资讯标题": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI",
+    "内容": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AIAIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Nov 30, 202618据报道，Anthropic 已对 Claude 增加限制措施，禁止其协助重新制作现有电子游戏，以及可能涉及知识产权侵权的游戏克隆、逆向工程等工作，导致参与《GTA6》非官方 PC 移植项目的开发者无法继续使用 Claude 辅助相关工作。此前，《GTA6》Xbox 版本安装包泄露后，有开发者尝试通过逆向工程将游戏移植至 PC。据 X 用户 Pixel VI 透露，Claude 目前已拒绝协助这类移植尝试。",
+    "发布日期": "2026-11-30",
+    "原文链接": "https://www.aibase.com/zh/news/32585",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/4a53fba1e49e5c951711d6c11943a728.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/4a53fba1e49e5c951711d6c11943a728.jpg",
+    "配图仓库路径": "assets/news_images/4a53fba1e49e5c951711d6c11943a728.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1130/6393162673337624669497064.jpg"
   },
   {
-    "资讯标题": "Anthropic发布Claude Ship工具，拆分代码编写与审批权限以提升PR效率",
-    "内容": "Anthropic正式发布Claude Ship，通过将代码编写、审查与审批职责拆分为独立组件，解决AI Agent“自审自批”的安全风险。该系统包含Code Review、PR Steward和Claude Approvals三个组件：Code Review负责并行分析代码缺陷；PR Steward负责修复CI失败及提交Commit，但无合并权限；Claude Approvals则依据YAML配置文件执行审批策略。通过将修复与授权分离，Claude Ship在Anthropic内部实现了PR合并量3个月翻倍，代码回滚比例下降超40%的显著成效。目前，Claude已承担Anthropic内部约90%的代码编写工作，单日代码变更量从2500增至3万，审查覆盖率达到54%。该方案通过将审批规则写入配置文件并限制策略",
-    "发布日期": "2026-11-29",
-    "原文链接": "https://www.aibase.com/zh/news/32580",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/b0a5de56a69418894ab836e18b192464.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/b0a5de56a69418894ab836e18b192464.jpg",
-    "配图仓库路径": "assets/news_images/b0a5de56a69418894ab836e18b192464.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202605070947057219_0.jpg"
+    "资讯标题": "ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%",
+    "内容": "ChatGPT正式迎来上线四周年，截至2026年10月5日，其周活跃用户量已达12亿。与此同时，Anthropic旗下Claude及编程工具Claude Code在企业级市场表现强劲，ETR调查显示58%的受访企业已部署Claude Code，该工具在科技领袖中的满意度位居首位。在用户增长方面，Claude应用月活跃用户同比增长约640%，远超ChatGPT 62%的增幅。面对竞争，OpenAI正加速平台化转型，将ChatGPT重塑为融合AI Agent及第三方服务的综合平台，并推出Codex工具以抗衡Claude Code。此外，OpenAI的ChatGPT广告业务已覆盖89个国家和地区，吸引超10万家广告商。当前，头部AI厂商的竞争重心已从单纯的用户规模扩张，转向企业级工作流嵌入、AI Agent生态整合及",
+    "发布日期": "2026-11-30",
+    "原文链接": "https://www.aibase.com/zh/news/32586",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/7ef0d3ebc310498966840a45ba7bead2.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/7ef0d3ebc310498966840a45ba7bead2.jpg",
+    "配图仓库路径": "assets/news_images/7ef0d3ebc310498966840a45ba7bead2.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/202605221552597545_0.jpg"
   }
 ]
