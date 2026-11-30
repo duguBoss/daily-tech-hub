@@ -1,52 +1,52 @@
 [
   {
-    "资讯标题": "腾讯正式发布AI原生语音助手Chatterfly，支持跨平台语音输入与执行",
-    "内容": "11月30日，腾讯正式发布AI原生语音助手Chatterfly，覆盖macOS、Windows、iOS及Android四端。该产品基于腾讯天籁语音技术，旨在解决传统语音输入转写不准、口语化严重及复杂环境识别差等痛点。Chatterfly采用非流式语音输入方式，支持声纹识别与个人词库导入，并能根据语境自动规范术语、符号及网址。核心功能包括“语音+Skills”模式，首期上线工作汇报、会议纪要、营销文案及VibeCoding提示词优化等六大技能，实现从语音输入到文本成稿的自动化处理。此外，Chatterfly支持语音直接下达联网查询、文稿生成及文本编辑等指令，将语音交互从单纯的“输入”延伸至“执行”。该产品的推出补齐了腾讯在AI生产力工具语音入口的布局，通过全局语音快捷键，用户可在现有输入习惯基础上实现更高效的人机",
+    "资讯标题": "阿里云宣布虚拟数字人停止新购，将于2027年11月底全面下线",
+    "内容": "阿里云正式发布产品调整公告，宣布旗下“阿里云虚拟数字人”即日起停止新购服务，并定于2027年11月30日全面停止运营。根据退场时间表，存量客户可使用至服务周期结束，2027年5月31日起停止续订与版本更新，最终截止日期后将关闭控制台、技术支持及工单服务。阿里云建议现有客户迁移至云市场生态产品，并推荐了蚂蚁灵境数字人、相芯数字人及一知智能AI直播数字人等第三方替代方案。此次调整反映了云厂商在AI战略上的收缩，即剥离同质化较高的垂直应用组件，转向通过云市场整合ISV能力，以更轻量的生态协同模式满足细分场景需求。有退款需求的客户需在2027年11月30日前联系官方客服办理。",
     "发布日期": "2026-11-30",
-    "原文链接": "https://www.aibase.com/zh/news/32598",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/c73f0d582e4bc071f24cca61930f165e.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/c73f0d582e4bc071f24cca61930f165e.jpg",
-    "配图仓库路径": "assets/news_images/c73f0d582e4bc071f24cca61930f165e.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1130/6393163963280567029245806.png"
+    "原文链接": "https://www.aibase.com/zh/news/32609",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/bc6125f99f45df1438ded89e04b9e1f2.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/bc6125f99f45df1438ded89e04b9e1f2.jpg",
+    "配图仓库路径": "assets/news_images/bc6125f99f45df1438ded89e04b9e1f2.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202507241744296515_1.jpg"
   },
   {
-    "资讯标题": "腾讯微信开源电商多模态模型家族WeMM-Ecom，涵盖五款不同参数规模模型",
-    "内容": "腾讯微信视觉团队于11月27日开源电商多模态基础模型家族WeMM-Ecom，包含0.8B、2B、4B、9B稠密模型及35B-A3B混合专家模型。该系列基于Qwen3.5架构与WeChat-YATT框架，通过两阶段预训练、在线策略蒸馏（OPD）及GRPO强化学习训练，原生支持快速直答与深度思考双模式。在性能方面，35B-A3B模型以30亿激活参数登顶电商总榜，2B模型则在轻量级领域表现领先。目前，全系列权重、代码及论文已同步上线HuggingFace、GitHub及arXiv，提供BF16、FP8、GPTQ、GGUF等20个版本。该模型已在微信电商内部实现日均十亿级调用，覆盖商品档案填充、合规审核及直播框选等业务。未来团队将进一步扩展至直播视频理解、交互式导购Agent及端侧部署，推动多模态技术在垂域业务的深度闭",
+    "资讯标题": "腾讯发布AI原生语音助手Chatterfly，覆盖Windows、macOS、Android及iOS四端",
+    "内容": "腾讯正式推出AI原生语音助手Chatterfly，该产品定位为具备意图理解与任务执行能力的AI助手，而非传统的语音转文字工具。目前，Chatterfly已在Windows、macOS、Android及iOS四端同步上线，华为HarmonyOS版本则处于“即将发布”状态。核心功能包括：一键唤起实时翻译模式；支持通过快捷键触发联网问答、文本创作及信息提炼；内置工作汇报、会议纪要、营销文案等场景化表达Skills，可自动识别语境并进行深度润色；此外，其全场景AI打字功能可根据用户习惯持续学习。Chatterfly旨在通过语音交互直接处理复杂任务，提升跨语言交流及办公场景下的执行效率。",
     "发布日期": "2026-11-30",
-    "原文链接": "https://www.aibase.com/zh/news/32602",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/5a8321d7109a856483855fe3d9f49726.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/5a8321d7109a856483855fe3d9f49726.jpg",
-    "配图仓库路径": "assets/news_images/5a8321d7109a856483855fe3d9f49726.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1130/6393164665816012634321902.jpg"
+    "原文链接": "https://www.aibase.com/zh/news/32600",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/0979f134a3f2e389fecb5fec31984995.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/0979f134a3f2e389fecb5fec31984995.jpg",
+    "配图仓库路径": "assets/news_images/0979f134a3f2e389fecb5fec31984995.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1130/6393164394833178393048370.png"
   },
   {
-    "资讯标题": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-    "内容": "单周100万亿Token刷新纪录。DeepSeek领衔国产模型占据全球API调用七席AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Nov 30, 2026911月30日，大模型API聚合平台OpenRouter公布11月23日至29日最新调用数据，中国大模型已连续31周超越美国位居全球首位，当周调用总量达美国模型的9.08倍。数据显示，该周全球大模型总调用量为252万亿Token，环比增长20%。在调用量前十榜单中，中国模型占据7席，合计调用165.94万亿Token，环比大增44.5%，占平台总量的65.8%。美国模型占据3席，合计18.27万亿Token，环比下滑4.9%，占比约7.3%。",
+    "资讯标题": "千问发布Qwen-Audio-3.1-Live语音模型，实现边听边说边办事",
+    "内容": "11月30日，千问大模型团队正式发布新一代语音交互模型Qwen-Audio-3.1-Live，通过全双工交互能力，首次在语音助手领域实现“边听、边说、边办事”。该模型打破传统“一问一答”轮次模式，支持用户中途插话、无缝接续对话，并在双工交互能力测试中获得83.65分。其核心亮点在于“前台聊天、后台办事”的并行架构，用户在对话的同时，后台可同步执行查酒店、搜路线等多任务操作，且任务间互不干扰。目前该模型已上线，支持客服、车载、同传等场景。部分基础能力如清唱、方言识别尚在内测，预计本周三起陆续开放。开发者可选择内置后台或接入自有系统，部署灵活度较高。",
     "发布日期": "2026-11-30",
-    "原文链接": "https://www.aibase.com/zh/news/32601",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/31ad7bf053179e7d293d02d25e43572c.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/31ad7bf053179e7d293d02d25e43572c.jpg",
-    "配图仓库路径": "assets/news_images/31ad7bf053179e7d293d02d25e43572c.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202502051558233072_8.jpg"
+    "原文链接": "https://www.aibase.com/zh/news/32603",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/b4d3e6a19312f75e9303796e8da8404e.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/b4d3e6a19312f75e9303796e8da8404e.jpg",
+    "配图仓库路径": "assets/news_images/b4d3e6a19312f75e9303796e8da8404e.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1130/6393164676038992856892859.jpg"
   },
   {
-    "资讯标题": "OpenAI发布ChatGPT四周年数据：每周活跃用户突破12亿",
-    "内容": "2022年11月30日发布的ChatGPT正式迎来上线四周年，OpenAI官方披露其每周活跃用户已突破12亿。自发布以来，ChatGPT经历了从基础对话到多模态交互的演进，先后上线看图与语音对话功能。2024年9月，推理模型o1-preview上线，强化了复杂逻辑与数学问题的处理能力。2025年7月，ChatGPT实现从单一问答向任务交付的跨越，支持自主浏览网页、数据分析并生成可编辑幻灯片。同年7月推出的ChatGPT Work功能，进一步将单次委托升级为定时任务与进度管理。从最初的聊天框交互，ChatGPT已演变为具备深度工作流处理能力的“工作搭子”，标志着生成式AI应用从简单的意图理解转向全流程自动化交付，深刻改变了用户处理复杂办公任务的模式。",
+    "资讯标题": "亚马逊拟对外出售自研AI芯片Trainium挑战英伟达市场地位",
+    "内容": "亚马逊CEO安迪·贾西正式宣布，公司计划将自研AI芯片业务从仅限AWS内部使用转向对外销售。该业务被视为继Prime会员、在线市场及AWS后的第四大支柱，若包含AWS内部使用，其潜在年收入规模达500亿美元，且增速超100%，预计2027年末交付时规模有望翻倍。亚马逊芯片部门负责人DeSantis表示，包括即将推出的Trainium4在内，其产品性能足以挑战英伟达、AMD及谷歌。为补齐软件工具短板，亚马逊近期收购了Decart AI。目前该业务面临台积电产能限制及客户依赖风险，主要客户包括Anthropic和OpenAI。亚马逊正转型为“AI超市”，在销售第三方模型的同时提供自家调优产品。更多技术细节将于周一的re:Invent大会披露。",
     "发布日期": "2026-11-30",
-    "原文链接": "https://www.aibase.com/zh/news/32592",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/8d94ae718c271947526bf3fae3a9e6c2.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/8d94ae718c271947526bf3fae3a9e6c2.jpg",
-    "配图仓库路径": "assets/news_images/8d94ae718c271947526bf3fae3a9e6c2.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202302112107341554_1.jpg"
+    "原文链接": "https://www.aibase.com/zh/news/32604",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/3d95eb09ad758c32ba760bf4f26d7690.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/3d95eb09ad758c32ba760bf4f26d7690.jpg",
+    "配图仓库路径": "assets/news_images/3d95eb09ad758c32ba760bf4f26d7690.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202505231025157294_17.jpg"
   },
   {
-    "资讯标题": "MiniMax披露内部模型评估：调度2000个智能体实现软件逆向还原",
-    "内容": "MiniMax近日披露内部模型评估结果，展示了其最智能模型在复杂闭源软件逆向分析与功能重构方面的能力。该模型通过多智能体编排框架，自主调度2000个子智能体会话，累计生成约200万行Rust代码。在隔离测试中，模型成功重构了一款知名闭源二进制分析软件，其核心共享库通过了二进制级接口兼容性测试。针对商业级虚拟化保护（VMP）样本，在无人工提示干预下，模型综合逻辑还原率超过90%，涵盖代码混淆及深度保护分析。评估过程构建了1万个自动化测试用例，通过对比原版程序与重构模块的输出差异进行持续迭代。此次成果标志着多智能体协作已从基础代码生成延伸至复杂软件系统级复现，展现了AI在自动化逆向工程领域的潜力，同时也引发了行业对知识产权及安全风险的关注。",
+    "资讯标题": "DeepSeek周调用量突破100万亿Token，中国大模型连续31周登顶OpenRouter",
+    "内容": "OpenRouter最新周榜显示，中国大模型已连续31周占据榜首，前十名中中国模型占据7席，合计调用量达165.94万亿Token，占平台总量65.8%，规模是美国模型的9.08倍。DeepSeek V4.1-Flash-1017表现强劲，单周调用量突破100万亿Token，环比增长54%，占平台总流量近四成，连续六周位居榜首。腾讯混元Hy4 flash以26.6万亿Token位列第二，智谱、MiniMax及月之暗面Kimi模型分列第4、7、8位。相比之下，海外模型表现走弱，GPT-6.1 Luna与Claude opus 5.5分别下滑11%与6%。瑞银证券分析认为，用户对高投入产出比的追求推动了中国开源模型的广泛应用。尽管流量规模领先，但在Artificial Analysis智能指数及高价值任务支出榜单中",
     "发布日期": "2026-11-30",
-    "原文链接": "https://www.aibase.com/zh/news/32591",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/6712b4930ddd0e3cdef6f060fdcdf5c9.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/6712b4930ddd0e3cdef6f060fdcdf5c9.jpg",
-    "配图仓库路径": "assets/news_images/6712b4930ddd0e3cdef6f060fdcdf5c9.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202501150943269749_1.jpg"
+    "原文链接": "https://www.aibase.com/zh/news/32606",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/48ee8546c6033482fe6c4440dc756259.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/48ee8546c6033482fe6c4440dc756259.jpg",
+    "配图仓库路径": "assets/news_images/48ee8546c6033482fe6c4440dc756259.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1130/6393164802683833834925003.png"
   }
 ]
