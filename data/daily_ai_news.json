@@ -1,52 +1,52 @@
 [
   {
-    "资讯标题": "阿里云宣布虚拟数字人停止新购，将于2027年11月底全面下线",
-    "内容": "阿里云正式发布产品调整公告，宣布旗下“阿里云虚拟数字人”即日起停止新购服务，并定于2027年11月30日全面停止运营。根据退场时间表，存量客户可使用至服务周期结束，2027年5月31日起停止续订与版本更新，最终截止日期后将关闭控制台、技术支持及工单服务。阿里云建议现有客户迁移至云市场生态产品，并推荐了蚂蚁灵境数字人、相芯数字人及一知智能AI直播数字人等第三方替代方案。此次调整反映了云厂商在AI战略上的收缩，即剥离同质化较高的垂直应用组件，转向通过云市场整合ISV能力，以更轻量的生态协同模式满足细分场景需求。有退款需求的客户需在2027年11月30日前联系官方客服办理。",
-    "发布日期": "2026-11-30",
-    "原文链接": "https://www.aibase.com/zh/news/32609",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/bc6125f99f45df1438ded89e04b9e1f2.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/bc6125f99f45df1438ded89e04b9e1f2.jpg",
-    "配图仓库路径": "assets/news_images/bc6125f99f45df1438ded89e04b9e1f2.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202507241744296515_1.jpg"
+    "资讯标题": "苹果向法院提交诉讼指控OpenAI窃取至少481项商业机密",
+    "内容": "苹果公司近日向美国加州圣何塞联邦法院提交修改后的诉讼文件，指控OpenAI、其硬件部门io Products及两名前员工涉嫌盗用至少481项商业机密，旨在推动OpenAI消费硬件业务发展。涉案机密涵盖产品开发、制造流程、成本结构、供应商关系及技术文件等核心领域。苹果指出，前苹果高管唐坦（Tan）在2024年离职前利用“迁移助手”克隆MacBook并保留机密文件，随后其创立的硬件公司io被OpenAI以约65亿美元收购；另一名前工程师刘畅则被指在加入OpenAI前下载了内部工程资料。苹果此前还指控OpenAI在招聘中索取机密信息。OpenAI对此予以否认，并于上周提起反诉，指控苹果通过雇佣政策限制员工流动。此案凸显了双方从合作伙伴转向硬件竞争对手后的关系恶化，对行业人才流动及企业知识产权保护机制提出了严峻挑战。",
+    "发布日期": "2026-12-01",
+    "原文链接": "https://www.aibase.com/zh/news/32634",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/6e5179fdba809575ba95b50cc0832c62.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/6e5179fdba809575ba95b50cc0832c62.jpg",
+    "配图仓库路径": "assets/news_images/6e5179fdba809575ba95b50cc0832c62.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202308301000498936_0.jpg"
   },
   {
-    "资讯标题": "腾讯发布AI原生语音助手Chatterfly，覆盖Windows、macOS、Android及iOS四端",
-    "内容": "腾讯正式推出AI原生语音助手Chatterfly，该产品定位为具备意图理解与任务执行能力的AI助手，而非传统的语音转文字工具。目前，Chatterfly已在Windows、macOS、Android及iOS四端同步上线，华为HarmonyOS版本则处于“即将发布”状态。核心功能包括：一键唤起实时翻译模式；支持通过快捷键触发联网问答、文本创作及信息提炼；内置工作汇报、会议纪要、营销文案等场景化表达Skills，可自动识别语境并进行深度润色；此外，其全场景AI打字功能可根据用户习惯持续学习。Chatterfly旨在通过语音交互直接处理复杂任务，提升跨语言交流及办公场景下的执行效率。",
-    "发布日期": "2026-11-30",
-    "原文链接": "https://www.aibase.com/zh/news/32600",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/0979f134a3f2e389fecb5fec31984995.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/0979f134a3f2e389fecb5fec31984995.jpg",
-    "配图仓库路径": "assets/news_images/0979f134a3f2e389fecb5fec31984995.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1130/6393164394833178393048370.png"
+    "资讯标题": "苹果下调Siri AI每日免费额度，单机请求上限从320次降至20次",
+    "内容": "苹果在macOS 27.3第二个测试版中大幅调整Siri AI使用策略，将单机每日请求限额从320次下调至20次，降幅高达94%。此次调整引入了基于iCloud+订阅的用量分配机制，免费用户及50GB iCloud+订阅用户均受此限制。对于持有iPhone、iPad和Mac的多设备用户，跨设备合并额度也从原先的960次大幅缩减至140次。测试版日志显示，系统不仅限制了请求次数，且单次查询可能消耗多个单位额度，甚至开启新对话也会扣除额度，达到上限后Siri将回退至基础功能。该变动意味着苹果正通过iCloud+订阅体系严格管控由Gemini支持的Siri AI算力成本。此举引发行业关注，分析认为在Siri亟需提升用户粘性以追赶ChatGPT和Gemini的市场背景下，严苛的额度限制或将抑制用户对新版AI功能的尝试意",
+    "发布日期": "2026-12-01",
+    "原文链接": "https://www.aibase.com/zh/news/32635",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/54d9b10d637fb48c58e1b624a805a8e4.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/54d9b10d637fb48c58e1b624a805a8e4.jpg",
+    "配图仓库路径": "assets/news_images/54d9b10d637fb48c58e1b624a805a8e4.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202606091001083137_1.jpg"
   },
   {
-    "资讯标题": "千问发布Qwen-Audio-3.1-Live语音模型，实现边听边说边办事",
-    "内容": "11月30日，千问大模型团队正式发布新一代语音交互模型Qwen-Audio-3.1-Live，通过全双工交互能力，首次在语音助手领域实现“边听、边说、边办事”。该模型打破传统“一问一答”轮次模式，支持用户中途插话、无缝接续对话，并在双工交互能力测试中获得83.65分。其核心亮点在于“前台聊天、后台办事”的并行架构，用户在对话的同时，后台可同步执行查酒店、搜路线等多任务操作，且任务间互不干扰。目前该模型已上线，支持客服、车载、同传等场景。部分基础能力如清唱、方言识别尚在内测，预计本周三起陆续开放。开发者可选择内置后台或接入自有系统，部署灵活度较高。",
-    "发布日期": "2026-11-30",
-    "原文链接": "https://www.aibase.com/zh/news/32603",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/b4d3e6a19312f75e9303796e8da8404e.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/b4d3e6a19312f75e9303796e8da8404e.jpg",
-    "配图仓库路径": "assets/news_images/b4d3e6a19312f75e9303796e8da8404e.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1130/6393164676038992856892859.jpg"
+    "资讯标题": "OpenAI调整新一轮融资方案：估值降至1.25万亿美元，筹资额缩减至200亿美元",
+    "内容": "OpenAI新一轮融资计划发生重大调整，估值从原定的1.4万亿美元下调至1.25万亿美元，筹资目标额度由300亿美元削减至200亿美元，并延长了投资窗口期。此次调整反映了AI资本市场对高估值的审慎态度，以及对OpenAI高额现金消耗的担忧。数据显示，计入股票补偿后，OpenAI季度运营亏损约135亿美元，远高于竞争对手Anthropic的5.67亿美元。尽管面临融资阻力，OpenAI仍维持乐观增长预期，其2026年第三季度年化营收运行率同比增长70%，企业业务运行率实现翻倍，并预计2027年总收入将达到1050亿美元。目前，OpenAI正试图通过展示强劲的营收增长潜力，以说服投资者支持其当前规模的融资计划。",
+    "发布日期": "2026-12-01",
+    "原文链接": "https://www.aibase.com/zh/news/32637",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/582a5a22738f6362a99e79de2688fac9.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/582a5a22738f6362a99e79de2688fac9.jpg",
+    "配图仓库路径": "assets/news_images/582a5a22738f6362a99e79de2688fac9.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202502061723419905_1.jpg"
   },
   {
-    "资讯标题": "亚马逊拟对外出售自研AI芯片Trainium挑战英伟达市场地位",
-    "内容": "亚马逊CEO安迪·贾西正式宣布，公司计划将自研AI芯片业务从仅限AWS内部使用转向对外销售。该业务被视为继Prime会员、在线市场及AWS后的第四大支柱，若包含AWS内部使用，其潜在年收入规模达500亿美元，且增速超100%，预计2027年末交付时规模有望翻倍。亚马逊芯片部门负责人DeSantis表示，包括即将推出的Trainium4在内，其产品性能足以挑战英伟达、AMD及谷歌。为补齐软件工具短板，亚马逊近期收购了Decart AI。目前该业务面临台积电产能限制及客户依赖风险，主要客户包括Anthropic和OpenAI。亚马逊正转型为“AI超市”，在销售第三方模型的同时提供自家调优产品。更多技术细节将于周一的re:Invent大会披露。",
-    "发布日期": "2026-11-30",
-    "原文链接": "https://www.aibase.com/zh/news/32604",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/3d95eb09ad758c32ba760bf4f26d7690.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/3d95eb09ad758c32ba760bf4f26d7690.jpg",
-    "配图仓库路径": "assets/news_images/3d95eb09ad758c32ba760bf4f26d7690.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202505231025157294_17.jpg"
+    "资讯标题": "Anthropic推迟下一代模型训练至少六周并提出前沿AI监管五项原则",
+    "内容": "Anthropic首席执行官达里奥·阿莫代伊宣布，公司已将下一代模型的预训练时间从原定11月推迟至2027年1月，至少延后六周，旨在强化模型权重安全与对齐能力。同时，Anthropic已开始对新训练模型实施14天等待期，期间禁止将其用于提升未来模型能力，并将部分技术人员调配至安全与监控项目。阿莫代伊在《我们必须控制前沿AI发展速度》一文中提出前沿AI监管五项原则，核心包括：对显著提升能力的模型设置60至90天等待期以防止AI递归自我改进、强制执行第三方审计、赋予政府阻止不达标模型训练或部署的权力。此举标志着Anthropic在追求模型性能的同时，正通过主动放缓开发节奏与引入外部监管机制，试图建立前沿AI的安全护栏，对行业内AI开发节奏与安全标准制定具有重要参考意义。",
+    "发布日期": "2026-12-01",
+    "原文链接": "https://www.aibase.com/zh/news/32629",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/ab7742c19edc16283651a5f2488dbbf0.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/ab7742c19edc16283651a5f2488dbbf0.jpg",
+    "配图仓库路径": "assets/news_images/ab7742c19edc16283651a5f2488dbbf0.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/202605070947057219_0.jpg"
   },
   {
-    "资讯标题": "DeepSeek周调用量突破100万亿Token，中国大模型连续31周登顶OpenRouter",
-    "内容": "OpenRouter最新周榜显示，中国大模型已连续31周占据榜首，前十名中中国模型占据7席，合计调用量达165.94万亿Token，占平台总量65.8%，规模是美国模型的9.08倍。DeepSeek V4.1-Flash-1017表现强劲，单周调用量突破100万亿Token，环比增长54%，占平台总流量近四成，连续六周位居榜首。腾讯混元Hy4 flash以26.6万亿Token位列第二，智谱、MiniMax及月之暗面Kimi模型分列第4、7、8位。相比之下，海外模型表现走弱，GPT-6.1 Luna与Claude opus 5.5分别下滑11%与6%。瑞银证券分析认为，用户对高投入产出比的追求推动了中国开源模型的广泛应用。尽管流量规模领先，但在Artificial Analysis智能指数及高价值任务支出榜单中",
-    "发布日期": "2026-11-30",
-    "原文链接": "https://www.aibase.com/zh/news/32606",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/48ee8546c6033482fe6c4440dc756259.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/48ee8546c6033482fe6c4440dc756259.jpg",
-    "配图仓库路径": "assets/news_images/48ee8546c6033482fe6c4440dc756259.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1130/6393164802683833834925003.png"
+    "资讯标题": "AI编程工具Cursor正式更名为Grok Build并入Grok体系",
+    "内容": "AI编程工具Cursor正式更名为Grok Build，标志着该品牌在被SpaceX收购后正式并入Grok产品体系。Cursor诞生于四年前，曾作为AI编程领域的标杆IDE，在今年6月被收购时估值达600亿美元。此次品牌重塑是马斯克“品牌大一统”策略的延续，旨在通过整合消除品牌内耗，并补齐Grok在桌面端的产品布局。尽管Cursor此前积累了深厚的企业级口碑，但此次更名引发了开发者对Grok品牌调性与工具定位匹配度的讨论。目前，Grok Build能否平稳承接Cursor原有用户群体，并保持其在AI编程领域的竞争力，将成为行业关注的焦点。",
+    "发布日期": "2026-12-01",
+    "原文链接": "https://www.aibase.com/zh/news/32627",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/c5b88939cdf70d34cf6daa88c46401d3.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/c5b88939cdf70d34cf6daa88c46401d3.jpg",
+    "配图仓库路径": "assets/news_images/c5b88939cdf70d34cf6daa88c46401d3.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1201/6393171984936556805639939.jpg"
   }
 ]
