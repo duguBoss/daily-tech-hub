@@ -1,52 +1,52 @@
 [
   {
-    "资讯标题": "迪士尼联合AWS推出安泽拉人AI机器人原型，具备自主决策与交互能力",
-    "内容": "迪士尼幻想工程研发部门近日在亚马逊云科技re:Invent 2026大会上，展示了与AWS联合开发的安泽拉人AI机器人原型。该系列机器人包含Vilo Vele、Kado Bre'a及Jibu Bre'a三个角色，外观源自《星球大战》。技术架构上，机器人利用AWS提供的快速决策模型处理即时交互，并由大型模型负责整体逻辑权衡，使其能够自主决定对话内容与肢体动作。尽管机器人具备感知、思考与行动的自主性，但其核心台词与性格特征仍由工程师预先设计。目前，该项目仍处于研发阶段，迪士尼尚未公布其进驻主题公园的具体时间表。此项技术展示了生成式AI在沉浸式娱乐与机器人交互领域的深度应用，通过云端算力支持，实现了更具拟人化与即时响应的互动体验。",
-    "发布日期": "2026-12-02",
-    "原文链接": "https://www.aibase.com/zh/news/32641",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/c7cca00bb851b9df9dbdfc37d9e5c925.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/c7cca00bb851b9df9dbdfc37d9e5c925.jpg",
-    "配图仓库路径": "assets/news_images/c7cca00bb851b9df9dbdfc37d9e5c925.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202311281038529199_10.jpg"
+    "资讯标题": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+    "内容": "重罚最高1500万欧元。欧盟AI生成内容“强制打标”新规今起正式执行AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 2, 202637当地时间12月2日零时，欧盟《人工智能法案》两项关键节点正式生效。针对今年8月2日前已投放市场的AI系统，其生成的文本、图片、音频及视频四类合成内容，自此必须带有机器可读、可识别为人工生成或操纵的标记。同时，利用AI生成或篡改非自愿亲密影像与儿童性虐待材料正式纳入禁止行为清单。根据法案第50条，AI系统输出须采用有效、可互操作且稳健可靠的机器可读格式标记，仅起辅助编辑且未实质性改变输入数据的系统，以及经法律授权用于侦查预防犯罪的系统可获豁免。处罚方面采取分档执行，违反标记义务依据第99条最高可处1500万欧元或全球年营业额3%的罚款（取其高者）。",
+    "发布日期": "2026-12-03",
+    "原文链接": "https://www.aibase.com/zh/news/32664",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/385a5623e15a159d842889ac88c309f4.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/385a5623e15a159d842889ac88c309f4.jpg",
+    "配图仓库路径": "assets/news_images/385a5623e15a159d842889ac88c309f4.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/202306131354273285_5.jpg"
   },
   {
-    "资讯标题": "苹果向法院提交修改诉讼，指控OpenAI窃取481项商业机密",
-    "内容": "苹果公司近日向美国加州圣何塞联邦法院提交修改后的诉讼文件，正式指控OpenAI、其硬件部门io Products及两名前苹果员工涉嫌盗用至少481项商业机密。苹果指出，涉案机密涵盖产品开发、制造流程、成本结构、供应商关系及技术文件等核心领域。核心涉案人员包括前苹果高管唐坦（Tan）及前工程师刘畅。苹果称唐坦在2024年离职前利用“迁移助手”克隆MacBook并保留机密文件，随后其创立的硬件初创公司io被OpenAI以约65亿美元收购。此外，苹果还指控OpenAI在招聘过程中诱导求职者提供机密信息。OpenAI对此予以否认，并于上周提起反诉，指控苹果通过雇佣政策限制员工流动。此次诉讼反映出双方在从合作伙伴转向硬件竞争对手后的关系恶化，对OpenAI的消费硬件业务布局及行业人才流动合规性产生直接影响。",
-    "发布日期": "2026-12-02",
-    "原文链接": "https://www.aibase.com/zh/news/32634",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/6e5179fdba809575ba95b50cc0832c62.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/6e5179fdba809575ba95b50cc0832c62.jpg",
-    "配图仓库路径": "assets/news_images/6e5179fdba809575ba95b50cc0832c62.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202308301000498936_0.jpg"
+    "资讯标题": "谷歌DeepMind开源CellGemma模型，助力耐药癌细胞对CAR-T疗法重新敏感",
+    "内容": "谷歌DeepMind正式开源基于Gemma 4 E4B架构的生物学模型CellGemma，该模型支持化学药物、细胞因子、CRISPR及临床治疗四大场景，可预测单细胞在不同干预下的反应。CellGemma参数量仅为前代模型的六分之一，但在32项基准测试中表现优于统计基线，生物学信号捕获能力提升近50%。在CAR-T疗法验证中，模型通过超100万次模拟，成功筛选出能提升GPNMB蛋白表达的药物，使原本对CAR-T免疫疗法耐药的甲状腺癌细胞重新变得敏感并被清除。该模型以Apache 2.0协议开源，支持单台GPU本地运行。谷歌CEO皮查伊将其视为生物学AI领域的里程碑，未来应用场景将不仅限于肿瘤学研究。目前该成果仍处于早期概念验证阶段，尚未在人体临床中验证疗效。",
+    "发布日期": "2026-12-03",
+    "原文链接": "https://www.aibase.com/zh/news/32656",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/96444171a4b921c413f15bf44f62da76.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/96444171a4b921c413f15bf44f62da76.jpg",
+    "配图仓库路径": "assets/news_images/96444171a4b921c413f15bf44f62da76.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1202/6393180782817440579066424.png"
   },
   {
-    "资讯标题": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
-    "内容": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 1, 202638百度文心多模态团队发布专用矢量图形模型“文心 Unlimited SVG”，能把照片、截图、户型图、零件图及论文结构图逐步还原为可编辑的 SVG 矢量代码。模型基于 DeepSeek-OCR 构建，混合专家架构，总参数约 3B、每词元仅激活约 0.5B，支持 2048×2048 图像全局推理。SVG 以代码记录线条、色块、坐标、字体样式及图层遮挡关系，可直接渲染为高清画面，也便于逐项核对修改。传统模型为复杂图像生成完整 SVG 往往要超 10000 个词元，长上下文处理慢、成本高。",
-    "发布日期": "2026-12-02",
-    "原文链接": "https://www.aibase.com/zh/news/32638",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/2e3b44c9f372e91430fad7a7af6ebd5a.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/2e3b44c9f372e91430fad7a7af6ebd5a.jpg",
-    "配图仓库路径": "assets/news_images/2e3b44c9f372e91430fad7a7af6ebd5a.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1201/6393173755165410298797449.png"
+    "资讯标题": "英伟达CEO黄仁勋在美众议院听证会呼吁支持开源AI模型发展",
+    "内容": "英伟达CEO黄仁勋于12月1日在美国众议院闭门听证会上公开表态，呼吁支持开源人工智能模型的发展。黄仁勋认为，开源模型不仅能助力研究者检验并提升AI安全性，还能赋能初创企业及既有企业进行业务创新，打破少数科技巨头对AI构建能力的垄断。他主张在经过严格评估、配备安全防护措施并符合美国法律及国家安全要求的前提下，开源与闭源模型应并行发展。此外，黄仁勋强调美国应优先获取最先进芯片以巩固全球技术影响力，并明确表示英伟达将无条件遵守美国国家安全与出口管制法律。此次表态在平衡技术开放、算力优势与合规底线方面释放了明确信号，对全球AI竞争格局及开源生态治理具有重要参考意义。",
+    "发布日期": "2026-12-03",
+    "原文链接": "https://www.aibase.com/zh/news/32667",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/c51eae027b8e942dce69014e73370c41.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/c51eae027b8e942dce69014e73370c41.jpg",
+    "配图仓库路径": "assets/news_images/c51eae027b8e942dce69014e73370c41.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202308171550202499_0.jpg"
   },
   {
-    "资讯标题": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月",
-    "内容": "OpenAI 正式关停 Agent Builder，距 AgentKit 发布仅14个月AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 1, 20261311月30日，OpenAI 正式停止对可视化智能体构建工具 Agent Builder 的支持，距离该工具作为 AgentKit 套件的一部分在去年开发者日发布仅过去14个月。继今年6月发布停用公告并给予开发者六个月过渡期后，此次关停同步下线了用于存储提示词的 /v1/prompts API，并将 Evals 控制面板、API 及评分器全面转为只读模式，标志着 OpenAI 正将智能体开发重心从托管式图形界面转向自管理代码与原生产品生态。",
-    "发布日期": "2026-12-02",
-    "原文链接": "https://www.aibase.com/zh/news/32625",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/f084f37849a1ef50de9683bc499ed214.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/f084f37849a1ef50de9683bc499ed214.jpg",
-    "配图仓库路径": "assets/news_images/f084f37849a1ef50de9683bc499ed214.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1201/6393171756350375901447164.jpg"
+    "资讯标题": "微软推出独立版 Copilot 订阅服务，打破 Microsoft 365 捆绑限制",
+    "内容": "微软自12月1日起正式向企业客户开放 Copilot 独立订阅购买，企业无需预先持有 Microsoft 365 许可证即可按需部署。该独立版支持按用户、月度或年度订阅，定价由渠道灵活制定。在核心能力上，独立版 Copilot 集成了 OpenAI 与 Anthropic 等多模型，涵盖 Word、Excel、PowerPoint 调用及聊天、Code、Autopilot 等模块。关键突破在于其打破生态壁垒，支持通过插件直接连接 Google Workspace（含云端硬盘、表格、日历等），实现跨平台协同。对于已部署 Microsoft 365 的企业，Copilot 则继续深度集成 Outlook、Teams 及 Dynamics 365 等原生应用。微软通过 Microsoft Purview、Entra ",
+    "发布日期": "2026-12-03",
+    "原文链接": "https://www.aibase.com/zh/news/32663",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/6cac54587de973a64b1801adb05b2d26.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/6cac54587de973a64b1801adb05b2d26.jpg",
+    "配图仓库路径": "assets/news_images/6cac54587de973a64b1801adb05b2d26.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202602270950033335_0.jpg"
   },
   {
-    "资讯标题": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成",
-    "内容": "B 站推出 AI 开源先锋计划：亿级流量扶持 AI 开发者，队伍一年壮大近九成AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 1, 20268B 站当日宣布推出 AI 开源先锋计划，面向 AI 开发者与 AI 研究员提供亿级流量与生态资源的专项扶持。近年来，越来越多 AI 开发者把 B 站当成了自己的“主场”：开源项目发布、AI 工具实测、行业观察与编程教学等内容在站内持续升温。对这批创作者来说，写博客没有观众缘，做视频却能把一个模型的微调过程、一个工具的实测结论讲给几十万人听——平台显然注意到了这批人正在成为新的内容供给主力。官方数据给出了这股热潮的量级：过去一年，B 站 AI 开发者数量同比增长 87%，投稿量同比增长近 100%，相关内容的日均播放量突破 1700 万。",
-    "发布日期": "2026-12-02",
-    "原文链接": "https://www.aibase.com/zh/news/32628",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/4f00a2eea30cca2ed70b7b00e882e064.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/4f00a2eea30cca2ed70b7b00e882e064.jpg",
-    "配图仓库路径": "assets/news_images/4f00a2eea30cca2ed70b7b00e882e064.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201811151613598830_5.jpg"
+    "资讯标题": "亚马逊发布开放权重推理模型 Ergo，性能超 Kimi K3.1 Pro",
+    "内容": "亚马逊在拉斯维加斯年度大会发布开放权重推理模型 Ergo，该模型专为企业智能体与软件开发设计，具备自主处理长链条多步任务的能力。在 AI SWE 任务实测中，Ergo 平均单次工作耗时 14.3 分钟，成本为 1.41 美元，官方称其速度比 Kimi K3.1 Pro 快 50%，成本低约 10%。在 Amazon Bedrock 平台上，Ergo 输出速度超 400 Token/s，定价为输入 1 美元/百万 Token、输出 3 美元/百万 Token。性能表现上，Ergo 在七个编程基准测试中位列美国开放权重模型第一，并在零售及芯片设计等内部业务场景中跑赢 GPT-5.5 和 Opus 4.8。目前，Ergo 模型权重已在 HuggingFace 开源，支持开发者下载验证。",
+    "发布日期": "2026-12-03",
+    "原文链接": "https://www.aibase.com/zh/news/32652",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/f522f27f968293bce5fa641ed861e48a.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/f522f27f968293bce5fa641ed861e48a.jpg",
+    "配图仓库路径": "assets/news_images/f522f27f968293bce5fa641ed861e48a.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202604291619214186_0.jpg"
   }
 ]
