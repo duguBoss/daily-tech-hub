@@ -1,52 +1,52 @@
 [
   {
-    "资讯标题": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
-    "内容": "重罚最高1500万欧元。欧盟AI生成内容“强制打标”新规今起正式执行AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 2, 202640当地时间12月2日零时，欧盟《人工智能法案》两项关键节点正式生效。针对今年8月2日前已投放市场的AI系统，其生成的文本、图片、音频及视频四类合成内容，自此必须带有机器可读、可识别为人工生成或操纵的标记。同时，利用AI生成或篡改非自愿亲密影像与儿童性虐待材料正式纳入禁止行为清单。根据法案第50条，AI系统输出须采用有效、可互操作且稳健可靠的机器可读格式标记，仅起辅助编辑且未实质性改变输入数据的系统，以及经法律授权用于侦查预防犯罪的系统可获豁免。处罚方面采取分档执行，违反标记义务依据第99条最高可处1500万欧元或全球年营业额3%的罚款（取其高者）。",
-    "发布日期": "2026-12-03",
-    "原文链接": "https://www.aibase.com/zh/news/32664",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/385a5623e15a159d842889ac88c309f4.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/385a5623e15a159d842889ac88c309f4.jpg",
-    "配图仓库路径": "assets/news_images/385a5623e15a159d842889ac88c309f4.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/202306131354273285_5.jpg"
+    "资讯标题": "豆包工作正式推出“AI 同事”功能，面向所有企业客户全面开放",
+    "内容": "豆包工作正式推出“AI 同事”，将原团队智能体“豆包工作伙伴”全面升级并更名，现已向所有企业客户开放。企业管理员可在管理后台开启创建权限，通过审批流程为“AI 同事”分配独立员工身份及相应权限。该智能体具备理解工作上下文的能力，能够主动推进任务执行，并将处理结果反馈至团队协作流程中，实现从被动问答向持续跟进事务的转变。字节跳动此前已将飞书、TRAE 和扣子等能力整合进豆包体系，为办公智能体提供协同基础。目前，康师傅、元气森林、博世、名创优品和锦江酒店等多家企业已关注并使用该功能。此次升级标志着企业级 AI 智能体在真实工作流中的进一步落地，为组织引入数字协作成员提供了新的实践路径，重点强化了权限治理与上下文理解能力。",
+    "发布日期": "2026-12-04",
+    "原文链接": "https://www.aibase.com/zh/news/32682",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/62e758dd7f365aed34289dbae3c2fe89.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/62e758dd7f365aed34289dbae3c2fe89.jpg",
+    "配图仓库路径": "assets/news_images/62e758dd7f365aed34289dbae3c2fe89.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1203/6393189515218691711786411.png"
   },
   {
-    "资讯标题": "谷歌DeepMind开源CellGemma模型，通过百万次模拟助力CAR-T疗法攻克耐药癌细胞",
-    "内容": "谷歌DeepMind正式开源基于Gemma 4 E4B架构的生物学模型CellGemma，该模型旨在预测单细胞在不同干预下的反应。CellGemma训练覆盖超5.64亿种细胞状态，支持化学药物、细胞因子、CRISPR及临床治疗四大场景。其参数量仅为前代模型的六分之一，但在32项基准测试中表现优异，生物学信号捕获能力较统计均值提升近50%。在CAR-T疗法验证中，模型通过超100万次模拟，成功筛选出能提升GPNMB蛋白表达的药物，使原本对CAR-T免疫疗法耐药的甲状腺癌细胞重新变得敏感，并在实验室环境下实现肿瘤清除。该模型权重采用Apache 2.0协议开源，支持单台GPU本地运行。谷歌CEO皮查伊将其视为生物学AI领域的里程碑，强调其应用潜力不仅限于肿瘤学研究。目前该成果仍处于早期概念验证阶段，尚未进行人体临床",
-    "发布日期": "2026-12-03",
-    "原文链接": "https://www.aibase.com/zh/news/32656",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/96444171a4b921c413f15bf44f62da76.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/96444171a4b921c413f15bf44f62da76.jpg",
-    "配图仓库路径": "assets/news_images/96444171a4b921c413f15bf44f62da76.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1202/6393180782817440579066424.png"
+    "资讯标题": "OpenAI宣布ChatGPT付费用户突破1亿并向Plus用户开放个人智能体Dots",
+    "内容": "OpenAI近日披露，ChatGPT周活跃用户达12亿，付费订阅用户正式突破1亿大关，季度营收达100亿美元。同时，OpenAI宣布扩大个人智能体Dots的使用权限，除原有的商业计划与Pro用户外，ChatGPT Plus订阅用户、企业客户及欧洲经济区、英国、瑞士用户均可接入。Dots作为可后台运行并主动执行任务的智能体，目前已支持超1万款插件，涵盖Slack、Google Drive、Gmail、Figma等主流服务，实现跨平台工作流自动化。OpenAI预告Dots将上线“活动视图”功能，支持用户实时监控任务进度并手动干预。此外，Dots将集成1Password等密码管理器以获取授权凭据，实现代登录操作；美国地区的Plus用户未来还可调用ChatGPT钱包简化支付流程。此次更新标志着OpenAI进一步强化AI",
+    "发布日期": "2026-12-04",
+    "原文链接": "https://www.aibase.com/zh/news/32695",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/4884ec035ee1189b4c1c1af2ae0d74e4.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/4884ec035ee1189b4c1c1af2ae0d74e4.jpg",
+    "配图仓库路径": "assets/news_images/4884ec035ee1189b4c1c1af2ae0d74e4.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202412271704357904_2.jpg"
   },
   {
-    "资讯标题": "英伟达CEO黄仁勋在美众议院听证会呼吁支持开源AI模型发展",
-    "内容": "英伟达CEO黄仁勋于12月1日在美国众议院闭门听证会上明确表态，呼吁支持开源AI模型的发展。黄仁勋指出，开源模型不仅能赋能初创企业创新及既有企业转型，还能让更广泛的开发者参与AI构建，而非仅由少数科技巨头垄断。他强调，在经过严格评估、配备安全防护措施并符合美国法律及国家安全要求的前提下，开源与闭源模型应并行可用。此外，黄仁勋重申了英伟达对美国国家安全与出口管制法律的无条件遵守，并建议美国应优先获取最先进芯片，推动全球AI基础设施采用美国技术以巩固领先地位。此次表态在平衡技术开放性、算力优势与合规底线之间释放了明确信号，对全球AI生态的治理路径与竞争格局具有重要参考意义。",
-    "发布日期": "2026-12-03",
-    "原文链接": "https://www.aibase.com/zh/news/32667",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/c51eae027b8e942dce69014e73370c41.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/c51eae027b8e942dce69014e73370c41.jpg",
-    "配图仓库路径": "assets/news_images/c51eae027b8e942dce69014e73370c41.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202308171550202499_0.jpg"
+    "资讯标题": "OpenAI与SpaceX达成新协议，撤销对Grok Build编程工具的模型断供",
+    "内容": "OpenAI正式宣布与SpaceX达成新协议，正式撤销此前针对Grok Build（原Cursor）的模型断供禁令，并扩大Astra模型对开发者与企业的开放范围。此前，因马斯克与OpenAI的法律纠纷及合规考量，OpenAI曾计划于11月12日停止向SpaceX收购的Cursor提供模型支持，此次协议标志着双方从断供转向合作。新协议重点强化了模型及其输出内容的安全防护机制，双方已在技术层面完成对接，确保相关模型能在Grok Build开发环境中持续运行。对于开发者而言，这意味着该编程工具将继续支持调用OpenAI模型，保留了多模型编程的生态价值。业内分析指出，尽管双方管理层存在摩擦，但OpenAI出于营收增长与开发者触达的战略考量，最终选择维持合作，而SpaceX保留多元模型选择也有助于提升Grok Build",
+    "发布日期": "2026-12-04",
+    "原文链接": "https://www.aibase.com/zh/news/32689",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/3b76c8a8fbcbebd21238189a57d7b1fb.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/3b76c8a8fbcbebd21238189a57d7b1fb.jpg",
+    "配图仓库路径": "assets/news_images/3b76c8a8fbcbebd21238189a57d7b1fb.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202505261721030093_1.jpg"
   },
   {
-    "资讯标题": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
-    "内容": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 2, 202639近日，针对“腾讯要求全员使用自研混元大模型”的市场传闻，腾讯方面知情人士证实，公司正进一步优化内部AI生产资源配置，在全公司范围内大面积推广混元Hy4模型。根据内部调整方案，自2026年12月1日起，腾讯非技术岗位员工使用外部大模型的额度已下调至总额度的10%，剩余90%须用于调用内部混元模型。自2027年1月1日起，全体员工将默认使用混元模型，若需调用外部模型则须履行额外申请流程。此次资源倾斜的背后，是腾讯自研基座模型能力的迭代与研发架构的整合。",
-    "发布日期": "2026-12-03",
-    "原文链接": "https://www.aibase.com/zh/news/32660",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/be4b1431b360d9ee498f60b9a23ac46f.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/be4b1431b360d9ee498f60b9a23ac46f.jpg",
-    "配图仓库路径": "assets/news_images/be4b1431b360d9ee498f60b9a23ac46f.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202604241547318068_0.jpg"
+    "资讯标题": "Meta拟斥数百亿美元租用谷歌TPU，通过Crux AI及云服务加码算力",
+    "内容": "Meta正接近与Crux AI达成一项规模达数百亿美元的谷歌TPU租赁协议，该合作涉及375MW芯片算力，租赁期限长达5年。Crux AI是由Alphabet与黑石集团组建的新兴AI云服务商，计划到2027年提供500MW的TPU算力，并已申请将贷款额度提升至290亿美元以支撑芯片采购。除与Crux AI合作外，Meta还计划直接向Google Cloud租赁同等规模的算力。目前上述两项协议均未最终敲定，具体条款仍存在调整空间。此举显示Meta正通过双线布局大规模获取AI基础设施，以满足其日益增长的算力需求，这对云服务市场及AI算力资源分配格局将产生深远影响。",
+    "发布日期": "2026-12-04",
+    "原文链接": "https://www.aibase.com/zh/news/32688",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/42dbdc0a3601a48b39e1e771fac576ec.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/42dbdc0a3601a48b39e1e771fac576ec.jpg",
+    "配图仓库路径": "assets/news_images/42dbdc0a3601a48b39e1e771fac576ec.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202207271436142427_0.jpg"
   },
   {
-    "资讯标题": "亚马逊发布开放权重推理模型 Ergo，性能优于 Kimi K3.1 Pro",
-    "内容": "亚马逊在拉斯维加斯年度大会发布开放权重推理模型 Ergo，该模型专为企业智能体与软件开发设计，具备自主处理长链条多步任务的能力。在 AI SWE 任务实测中，Ergo 平均单次工作耗时 14.3 分钟，任务成本 1.41 美元，官方宣称其处理速度比 Kimi K3.1 Pro 快 50%，成本降低约 10%。在 Amazon Bedrock 平台上，Ergo 输出速度超 400 Token/s，定价为输入 1 美元/百万 Token、输出 3 美元/百万 Token。该模型在 DeepSWE、AutomationBench-AA 等七个编程基准测试中位居美国开放权重模型首位，并在零售及芯片设计等内部业务场景中表现优于 GPT-5.5 和 Opus 4.8。目前 Ergo 权重已在 HuggingFace 开放下",
-    "发布日期": "2026-12-03",
-    "原文链接": "https://www.aibase.com/zh/news/32652",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/f522f27f968293bce5fa641ed861e48a.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/f522f27f968293bce5fa641ed861e48a.jpg",
-    "配图仓库路径": "assets/news_images/f522f27f968293bce5fa641ed861e48a.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202604291619214186_0.jpg"
+    "资讯标题": "AWS联手Anthropic与OpenAI，支持在企业自有数据中心部署前沿大模型",
+    "内容": "亚马逊在12月2日的re:Invent大会上宣布推出AWS AI Factories，首次支持企业在自有数据中心部署Anthropic的Claude模型及OpenAI先进模型。该模式下，客户提供场地与电力，亚马逊负责构建专用托管基础设施。通过AWS Nitro系统，系统可实现对AI芯片的零操作员访问，确保敏感数据不外泄。企业可通过熟悉的Amazon Bedrock接口调用模型进行推理、智能体开发及编程，在满足金融、医疗及政务等行业对数据主权与合规性严苛要求的同时，将模型推理过程完整保留在受控设施内。此外，亚马逊还与Anthropic和OpenAI拓展了云端智能体与安全能力合作，相关托管智能体服务已开启预览，旨在帮助企业更高效地构建和运行复杂AI任务。",
+    "发布日期": "2026-12-04",
+    "原文链接": "https://www.aibase.com/zh/news/32691",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/86ea4ba2e6b32b18dfbd834765c536bc.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/86ea4ba2e6b32b18dfbd834765c536bc.jpg",
+    "配图仓库路径": "assets/news_images/86ea4ba2e6b32b18dfbd834765c536bc.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202302031031488526_0.jpg"
   }
 ]
