@@ -1,37 +1,37 @@
 [
   {
-    "资讯标题": "谷歌DeepMind开源FormalPapers项目，AI验证数学论文揪出1109篇偏差",
-    "内容": "谷歌DeepMind近日在GitHub开源FormalPapers项目，利用AI系统对1500年至2026年间的约2.4万篇数学与计算机科学论文进行了形式化验证。该项目集成微软研究院的Lean 4工具，将数学定理转化为代码进行编译校验，最终在43个仓库中标记出1109篇存在“关键结论证伪”的论文。技术实现上，DeepMind通过修改配置文件，将未完成证明的占位符转化为编译报错，从而识别出逻辑漏洞。项目文档指出，部分著名定理被设为公理跳过检查，若基础定理有误可能引发连锁误判。此外，形式化验证仅能确保代码逻辑合法，无法完全排除转写过程中的语义偏差。目前，所有验证生成的Lean代码、文档及逐篇核查报告均已公开，供行业研究者查阅与复核。",
+    "资讯标题": "新兴云算力企业下调资本开支预期四成，数据中心建设受融资与审批掣肘",
+    "内容": "彭博行业研究最新报告显示，CoreWeave、Nebius、Nscale 及 Iren 等新兴云算力企业 2027 至 2030 年资本支出预期由 1.27 万亿美元下调至 7548 亿美元，降幅约四成。同时，微软与亚马逊的资本开支预测亦分别下调 11% 和 2%。此次调整主因是数据中心在融资、审批及基建环节遭遇重压。由于缺乏投资级信用评级，新兴云厂商在债务成本上升背景下融资难度加大，叠加电力供应、设备交付及监管审批等瓶颈，导致扩张节奏放缓。分析指出，受基建供给受限与融资收紧影响，相关企业资本开支增速将从 2027 年的约 40% 降至 2028 年的高个位数水平。随着监管环境趋严及市场有利条件转弱，AI 算力基础设施的增长势头预计在 2027 年后明显降温，资金实力较弱的开发商将面临严峻考验。",
     "发布日期": "2026-12-07",
-    "原文链接": "https://www.aibase.com/zh/news/32736",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/8cc6c0b9d40e1bf254580aa1c41d0cea.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/8cc6c0b9d40e1bf254580aa1c41d0cea.jpg",
-    "配图仓库路径": "assets/news_images/8cc6c0b9d40e1bf254580aa1c41d0cea.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202412271614181718_0.jpg"
+    "原文链接": "https://www.aibase.com/zh/news/32746",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/c42ba4933e6f6859ed739365f587a783.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/c42ba4933e6f6859ed739365f587a783.jpg",
+    "配图仓库路径": "assets/news_images/c42ba4933e6f6859ed739365f587a783.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202005281122381754_93.jpg"
   },
   {
-    "资讯标题": "MiniMax披露M4模型技术细节：2.74万亿参数并完成80%基建重构",
-    "内容": "MiniMax创始人闫俊杰在伙伴日披露旗舰模型M4技术架构，该原生多模态模型拥有2.74万亿总参数，单Token激活660亿参数，支持百万Token上下文。M4在编程、芯片设计、3D建模及Computer Use等领域表现领先。为突破算力限制，MiniMax在过去一年重构了约80%的AI原生基础设施，并推出新型模型结构MSA2及MFlashKV技术，显著降低了单Token的HBM显存需求。在训练策略上，团队基于2.7T基座训练了二十余个垂直专家模型。目前M4的强化学习阶段仅消耗20%算力，下一代版本计划将该比例提升至50%。此次技术迭代展示了国产超大规模模型在受限算力环境下，通过底层基建重构与架构创新实现能力跃升的可行路径。",
+    "资讯标题": "微信11月上线10项功能，视频号内测AI文章转视频工具",
+    "内容": "微信11月发布10项功能更新，涵盖公众号、视频号、小程序及企业微信等板块。核心亮点为视频号内测“AI文章转视频”能力，创作者输入公众号文稿并描述需求，系统即可自动完成分镜拆分、脚本撰写、素材匹配与配音拼接，降低AI创作门槛。公众号新增“期待更新”功能，支持读者对停更账号进行催更，强化互动。视频号同步上线企业微信组件，支持在短视频挂载企微入口，向教育、汽车等9个行业开放，助力公私域流量流转。此外，微信小店推出图文带货及成长激励，小程序开发模式与企业微信技能连接器亦获升级。腾讯财报显示，截至9月底微信及WeChat月活达14.49亿，视频号用户时长同比增长超20%。公司持续加码算力采购与混元模型建设，资本开支同比大增225%至651亿元，以支撑生态内的AI能力迭代。",
     "发布日期": "2026-12-07",
-    "原文链接": "https://www.aibase.com/zh/news/32726",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/f7f78da3f32c5afc499d13a7452d377a.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/f7f78da3f32c5afc499d13a7452d377a.jpg",
-    "配图仓库路径": "assets/news_images/f7f78da3f32c5afc499d13a7452d377a.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/202501150943269749_1.jpg"
+    "原文链接": "https://www.aibase.com/zh/news/32741",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/c23ee245f7378521495f25e321aeeeab.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/c23ee245f7378521495f25e321aeeeab.jpg",
+    "配图仓库路径": "assets/news_images/c23ee245f7378521495f25e321aeeeab.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201907082355012039_3.jpg"
   },
   {
-    "资讯标题": "Character.AI申请破产拍卖2160万账户数据遭42州总检察长联名抵制",
-    "内容": "AI陪伴平台Character.AI在申请破产后拟通过资产拍卖处置平台与用户数据，引发42位总检察长组成的跨党派联盟强烈抗议。待售数据涉及超2160万个美国账户，包含逾210万个未成年人账户，且存有大量心理健康及自残等高敏感私密对话。监管方指出，原出售条款未要求买家遵守隐私政策或限制数据二次流转，违背了公司此前不出售个人信息的承诺。竞标方Smirks and Pangs Acquisition LLC因所有权不透明及关联交易质疑备受争议，其最终将现金报价提至2470万美元，总对价超3200万美元。在法院与监管压力下，Character.AI已宣布不再出售未成年人账户数据。此事件凸显了AI企业破产清算中用户隐私保护的法律真空，对行业数据资产处置合规性提出了严峻挑战。",
+    "资讯标题": "Arena发布2026年第49周大模型周榜：Gemini 4 Carbon蝉联榜首",
+    "内容": "Arena平台发布2026年第49周大模型周榜，谷歌Gemini 4 Carbon (High)以1527分蝉联综合榜榜首，Anthropic在综合榜前十占据六席。前端开发榜中，Anthropic Claude Opus 5.5 (Max)以1818分升至第一，智谱GLM 5.4 (Max)首秀获1691分排在第16名。智能体榜方面，Claude Fable 5.2 (Max)领跑，谷歌Gemini 4 Neon (xHigh)冲至第三，MiniMax-M4首秀位列第17名。多模态赛道中，OpenAI GPT Image 2.5 Sunburst稳居AI生图榜首位，AI视频榜前三由谷歌Gemini Omni系列包揽，可灵Kling 4.0以1505分守住第四名。本期榜单基于匿名盲测投票与ELO指标评估，反映了当",
     "发布日期": "2026-12-07",
-    "原文链接": "https://www.aibase.com/zh/news/32729",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/864ffd98edbd308b2d03dda8707309d7.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/864ffd98edbd308b2d03dda8707309d7.jpg",
-    "配图仓库路径": "assets/news_images/864ffd98edbd308b2d03dda8707309d7.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202306131354258342_1.jpg"
+    "原文链接": "https://www.aibase.com/zh/news/32744",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/27234ec0b3f822767f2f5a2fd87eb889.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/27234ec0b3f822767f2f5a2fd87eb889.jpg",
+    "配图仓库路径": "assets/news_images/27234ec0b3f822767f2f5a2fd87eb889.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202312070835429226_0.jpg"
   },
   {
     "资讯标题": "Anthropic与OpenAI联合声明：发现密码学弱点，2027上半年加速切换后量子密码",
-    "内容": "Anthropic与OpenAI发布联合声明，确认双方研究人员在测试未发布模型时，独立发现了现有互联网部分密码学存在的底层数学弱点。两家公司已向美国政府通报相关发现，并明确该弱点与Anthropic近期发布的格密码论文无关。为应对潜在风险，双方决定将系统向后量子密码迁移的计划大幅提前至2027年上半年，关键系统将更早完成切换。目前，两家实验室已限制相关发现的访问权限，并收紧高能力模型周边的安全防护，防止模型被用于开发针对主流密码学的新型攻击。此次行动旨在响应美国政府加快迁移的呼吁，标志着向后量子密码迁移已从行业建议转变为紧迫任务。双方强调，放缓正当研究无法阻止对手发现同类弱点，行业需依据美国国安局等机构指引，尽快完成基于新数学原理的密码标准切换。",
+    "内容": "Anthropic与OpenAI发布联合声明，确认双方研究人员在测试未发布模型时，各自独立发现了互联网底层密码学的潜在弱点。两家公司强调，该弱点源于底层数学原理，目前对公众无即时威胁，且与Anthropic近期发布的格密码论文无关。为应对风险，双方已向美国政府通报，并决定将系统迁移至后量子密码标准的时间大幅提前至2027年上半年，关键系统将更早完成切换。目前，两家实验室已收紧高能力模型周边的安全防护，并强化模型安全护栏，以防止模型被用于开发针对主流密码学的新型攻击。此次行动旨在响应美国政府号召，推动行业从“应该做”向“尽快做”转变。图灵奖得主Shafi Goldwasser指出，通过前置测试识别弱点，能为防御方争取宝贵的应对窗口，避免对手先行利用。",
     "发布日期": "2026-12-07",
     "原文链接": "https://www.aibase.com/zh/news/32733",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/f58bf6d430c1f9a77228c4b71ce645c6.jpg",
