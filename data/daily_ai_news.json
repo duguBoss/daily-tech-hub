@@ -1,42 +1,52 @@
 [
   {
-    "资讯标题": "新兴云算力企业下调资本开支预期四成，数据中心建设受融资与审批掣肘",
-    "内容": "彭博行业研究最新报告显示，CoreWeave、Nebius、Nscale 及 Iren 等新兴云算力企业 2027 至 2030 年资本支出预期由 1.27 万亿美元下调至 7548 亿美元，降幅约四成。同时，微软与亚马逊的资本开支预测亦分别下调 11% 和 2%。此次调整主因是数据中心在融资、审批及基建环节遭遇重压。由于缺乏投资级信用评级，新兴云厂商在债务成本上升背景下融资难度加大，叠加电力供应、设备交付及监管审批等瓶颈，导致扩张节奏放缓。分析指出，受基建供给受限与融资收紧影响，相关企业资本开支增速将从 2027 年的约 40% 降至 2028 年的高个位数水平。随着监管环境趋严及市场有利条件转弱，AI 算力基础设施的增长势头预计在 2027 年后明显降温，资金实力较弱的开发商将面临严峻考验。",
-    "发布日期": "2026-12-07",
-    "原文链接": "https://www.aibase.com/zh/news/32746",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/c42ba4933e6f6859ed739365f587a783.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/c42ba4933e6f6859ed739365f587a783.jpg",
-    "配图仓库路径": "assets/news_images/c42ba4933e6f6859ed739365f587a783.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202005281122381754_93.jpg"
+    "资讯标题": "英伟达、OpenAI、微软与Notion联合推动AI智能体上下文互通标准",
+    "内容": "英伟达、OpenAI、微软和Notion于12月7日发布联合公开信，宣布共同推动AI智能体上下文互通标准，旨在降低用户切换AI工具时的数据迁移成本，实现知识、指令及工作成果的跨平台延续。该标准将通过扩展MCP、AGENTS.md、Agent Skills和Agent Plugins等现有协议实现。此举将允许客服团队跨智能体共享知识库，工程团队更换编程智能体时无需重新配置操作指令，并支持不同智能体间的工作成果无缝衔接。四家公司已邀请更多企业加入工作组，针对聊天记录、记忆及个性化设置等数据制定统一规范，同时允许用户根据需求保留原有系统数据。此次合作标志着AI智能体生态从单一工具竞争转向跨平台协作，通过建立统一的上下文交互标准，有望打破信息孤岛，显著提升多智能体在复杂工作流中的协同效率。",
+    "发布日期": "2026-12-08",
+    "原文链接": "https://www.aibase.com/zh/news/32761",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/34cc046bcc4cd4f22550c88eeb3e971e.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/34cc046bcc4cd4f22550c88eeb3e971e.jpg",
+    "配图仓库路径": "assets/news_images/34cc046bcc4cd4f22550c88eeb3e971e.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202305081201092272_7.jpg"
   },
   {
-    "资讯标题": "微信11月上线10项功能，视频号内测AI文章转视频工具",
-    "内容": "微信11月发布10项功能更新，涵盖公众号、视频号、小程序及企业微信等板块。核心亮点为视频号内测“AI文章转视频”能力，创作者输入公众号文稿并描述需求，系统即可自动完成分镜拆分、脚本撰写、素材匹配与配音拼接，降低AI创作门槛。公众号新增“期待更新”功能，支持读者对停更账号进行催更，强化互动。视频号同步上线企业微信组件，支持在短视频挂载企微入口，向教育、汽车等9个行业开放，助力公私域流量流转。此外，微信小店推出图文带货及成长激励，小程序开发模式与企业微信技能连接器亦获升级。腾讯财报显示，截至9月底微信及WeChat月活达14.49亿，视频号用户时长同比增长超20%。公司持续加码算力采购与混元模型建设，资本开支同比大增225%至651亿元，以支撑生态内的AI能力迭代。",
-    "发布日期": "2026-12-07",
-    "原文链接": "https://www.aibase.com/zh/news/32741",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/c23ee245f7378521495f25e321aeeeab.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/c23ee245f7378521495f25e321aeeeab.jpg",
-    "配图仓库路径": "assets/news_images/c23ee245f7378521495f25e321aeeeab.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201907082355012039_3.jpg"
+    "资讯标题": "微软开源 Sico-GUI 安卓操控模型，基于阿里 Qwen3.5 开发",
+    "内容": "微软于12月5日正式开源本地AI模型系列Sico-GUI，旨在实现对安卓应用的自动化操控。该系列包含8亿、20亿、40亿及90亿参数规模的四个版本，未采用微软自家的Phi Silica或MAI模型，而是基于阿里Qwen3.5开发，利用其轻量化优势在移动端实现高效部署。Sico-GUI通过识别屏幕界面并结合用户指令，可执行点击、滑动及文字输入等操作，且支持全程本地运行，无需上传截图或提示词。在Android World基准测试中，最大规格模型完成率为61.5%，最小变体为29%，目前仍处于实验阶段，存在误触风险。四款模型现已基于MIT协议在Hugging Face开源，开发者可下载使用或通过在线演示空间进行测试。该项目为移动端Agent技术探索提供了新路径，但距离日常可靠使用仍有技术差距。",
+    "发布日期": "2026-12-08",
+    "原文链接": "https://www.aibase.com/zh/news/32762",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/05a66440f4876a3c4feb81b68bc60de5.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/05a66440f4876a3c4feb81b68bc60de5.jpg",
+    "配图仓库路径": "assets/news_images/05a66440f4876a3c4feb81b68bc60de5.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1208/6393232597653743892746128.png"
   },
   {
-    "资讯标题": "Arena发布2026年第49周大模型周榜：Gemini 4 Carbon蝉联榜首",
-    "内容": "Arena平台发布2026年第49周大模型周榜，谷歌Gemini 4 Carbon (High)以1527分蝉联综合榜榜首，Anthropic在综合榜前十占据六席。前端开发榜中，Anthropic Claude Opus 5.5 (Max)以1818分升至第一，智谱GLM 5.4 (Max)首秀获1691分排在第16名。智能体榜方面，Claude Fable 5.2 (Max)领跑，谷歌Gemini 4 Neon (xHigh)冲至第三，MiniMax-M4首秀位列第17名。多模态赛道中，OpenAI GPT Image 2.5 Sunburst稳居AI生图榜首位，AI视频榜前三由谷歌Gemini Omni系列包揽，可灵Kling 4.0以1505分守住第四名。本期榜单基于匿名盲测投票与ELO指标评估，反映了当",
-    "发布日期": "2026-12-07",
-    "原文链接": "https://www.aibase.com/zh/news/32744",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/27234ec0b3f822767f2f5a2fd87eb889.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/27234ec0b3f822767f2f5a2fd87eb889.jpg",
-    "配图仓库路径": "assets/news_images/27234ec0b3f822767f2f5a2fd87eb889.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202312070835429226_0.jpg"
+    "资讯标题": "Kimi Code桌面版上线内置浏览器功能，支持实时监控Agent操作与网页标注",
+    "内容": "Kimi Code桌面版正式上线「内置浏览器」功能，将网页操作台集成至会话栏右侧，实现Agent任务执行过程的可视化。用户可实时查看Agent查资料、点链接等操作轨迹，并支持随时点击「我来接管」手动介入。该功能引入网页标注模式，用户通过悬停高亮或拖框即可选中单个及批量元素，并可附带截图与评论一键发送至对话输入框。此外，用户能深入查看元素详情，编辑Selector信息或拷贝CSS类名，从而实现更精准的指令传达。Kimi官方表示，该内置浏览器旨在为Agent提供专属操作空间，通过提升人机协同的交互透明度与控制精度，解决复杂网页任务中的协作困扰，使智能体与网页的交互流程更加连贯顺畅。",
+    "发布日期": "2026-12-08",
+    "原文链接": "https://www.aibase.com/zh/news/32772",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/3d10a9908034535faa80c666d5078479.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/3d10a9908034535faa80c666d5078479.jpg",
+    "配图仓库路径": "assets/news_images/3d10a9908034535faa80c666d5078479.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1208/6393234091342589876656720.png"
   },
   {
-    "资讯标题": "Anthropic与OpenAI联合声明：发现密码学弱点，2027上半年加速切换后量子密码",
-    "内容": "Anthropic与OpenAI发布联合声明，确认双方研究人员在测试未发布模型时，各自独立发现了互联网底层密码学的潜在弱点。两家公司强调，该弱点源于底层数学原理，目前对公众无即时威胁，且与Anthropic近期发布的格密码论文无关。为应对风险，双方已向美国政府通报，并决定将系统迁移至后量子密码标准的时间大幅提前至2027年上半年，关键系统将更早完成切换。目前，两家实验室已收紧高能力模型周边的安全防护，并强化模型安全护栏，以防止模型被用于开发针对主流密码学的新型攻击。此次行动旨在响应美国政府号召，推动行业从“应该做”向“尽快做”转变。图灵奖得主Shafi Goldwasser指出，通过前置测试识别弱点，能为防御方争取宝贵的应对窗口，避免对手先行利用。",
-    "发布日期": "2026-12-07",
-    "原文链接": "https://www.aibase.com/zh/news/32733",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/f58bf6d430c1f9a77228c4b71ce645c6.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/f58bf6d430c1f9a77228c4b71ce645c6.jpg",
-    "配图仓库路径": "assets/news_images/f58bf6d430c1f9a77228c4b71ce645c6.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202308291638468779_1.jpg"
+    "资讯标题": "Anthropic数学家利用Claude攻克abc与Vojta等数十项数论难题",
+    "内容": "Anthropic数学家Levent Alpöge宣布，其与合作者深度借助Claude模型，成功攻克了数域统一版abc猜想、Vojta猜想、有效版Roth定理、有效版Mordell猜想及有效版Zilber-Pink猜想等数十项数论核心难题，并推导出扩展黎曼猜想（ERH）的新证明。为防止竞争对手抢先复现，团队目前仅发布了一个包含41个Lean文件、7424行代码的压缩包，其中证明主体均以sorry占位符替代，核心定义暂未公开。Alpöge指出，该进展标志着数论证明从技巧导向转向结构化定义突破。针对行业关注的安全性，由于上述猜想主要涉及丢番图方程解的边界，且ERH无法加速大数分解或椭圆曲线离散对数求解，该学术突破不会直接危及现行RSA与ECC加密体系。目前外界尚无法对该成果进行形式化核验，完整证明预计将于近期释放。",
+    "发布日期": "2026-12-08",
+    "原文链接": "https://www.aibase.com/zh/news/32768",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/b71cbb1ef0b58e51f834cbf694c2fb5b.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/b71cbb1ef0b58e51f834cbf694c2fb5b.jpg",
+    "配图仓库路径": "assets/news_images/b71cbb1ef0b58e51f834cbf694c2fb5b.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202307120853038799_0.jpg"
+  },
+  {
+    "资讯标题": "AMD 正式收购波兰仿真技术公司 Robotec.ai 以强化物理 AI 布局",
+    "内容": "AMD 于 12 月 7 日宣布完成对总部位于波兰华沙的仿真技术公司 Robotec.ai 的收购。Robotec.ai 在机器人与自动驾驶车辆仿真领域拥有深厚积累，提供端到端的仿真工具堆栈。此次收购旨在补齐 AMD 在物理 AI 领域的关键技术拼图，通过整合 Robotec.ai 的仿真专业能力，AMD 将进一步优化其硬件平台上的机器人与自主系统开发流程。官方表示，该举措将帮助开发者在实际部署前更高效地验证方案、排查故障并降低系统集成复杂度，从而加速机器人及自主系统产品的商业化落地。对于行业而言，此举标志着 AMD 正通过软硬协同策略，深化其在物理世界 AI 应用场景中的技术护城河，为客户提供从仿真测试到硬件部署的一站式支持。",
+    "发布日期": "2026-12-08",
+    "原文链接": "https://www.aibase.com/zh/news/32763",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/0ae2a76feabf18f1b2e77a23c1d4b15e.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/0ae2a76feabf18f1b2e77a23c1d4b15e.jpg",
+    "配图仓库路径": "assets/news_images/0ae2a76feabf18f1b2e77a23c1d4b15e.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1208/6393232607126763435455539.png"
   }
 ]
