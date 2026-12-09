@@ -1,7 +1,7 @@
 [
   {
     "资讯标题": "阿里巴巴成立企业AI事业部，整合千问办公、钉钉等四大产品线",
-    "内容": "阿里巴巴于12月9日正式成立企业AI事业部（Enterprise AI），全面整合千问办公、钉钉、Qoder及瓴羊四大团队及其企业级软件产品。该事业部由陈宇森统筹，丁宇负责千问办公与Qoder产研，朋新宇负责组建技术服务团队。此次重组旨在应对大模型在Coding与Agent能力上的突破，推动企业工作流从单一工具向Multi-Agent协同演进。通过将办公协同、AI编程与数据智能能力收拢，阿里巴巴打通了从底层模型到上层应用的全链路闭环。此举标志着阿里巴巴从单点AI工具输出转向系统级企业智能体生态，旨在提升企业级AI市场的交付效率与技术合力，加速企业客户的智能化业务升级。",
+    "内容": "阿里巴巴于12月9日正式成立企业AI事业部（Enterprise AI），全面整合千问办公、钉钉、Qoder及瓴羊四大团队及其企业级软件产品。该事业部由陈宇森统筹，丁宇负责千问办公与Qoder产研，朋新宇负责组建技术服务团队。此次重组旨在应对大模型在Coding与Agent能力上的突破，推动企业级工作流从单一工具向Multi-Agent协同演进。通过将办公协同、AI编程与数据智能能力收拢，阿里巴巴打通了从底层模型到上层应用的全链路闭环。这一战略动作标志着阿里巴巴正加速从单点AI工具输出向系统级企业智能体生态转型，旨在提升企业级AI市场的交付效率与技术合力，加速客户智能化业务升级。",
     "发布日期": "2026-12-09",
     "原文链接": "https://www.aibase.com/zh/news/32794",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/911d5083049f4444aedcb74f5c010821.jpg",
@@ -10,18 +10,18 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/201811151614000705_33.jpg"
   },
   {
-    "资讯标题": "苹果发布 FastFrames 实时视频生成模型，交互延迟缩减至 52 毫秒",
-    "内容": "苹果研究人员推出 FastFrames AI 视频生成模型家族，旨在实现低延迟实时交互。该系列包含 140 亿参数的 FastFrames-L 和 13 亿参数的 FastFrames-S，支持 480p 画面生成。在 LingBot 模型应用中，按键到镜头移动的延迟从 827 毫秒大幅降至 52 毫秒。硬件性能方面，单张 NVIDIA B200 GPU 可使 FastFrames-S 实现 36 毫秒响应，8 卡 B200 环境下 FastFrames-S 延迟低至 14 毫秒。相较同类模型，FastFrames 在同等硬件下延迟最高降低 10.6 倍。盲测显示 72% 的参与者认为优化版响应更快，且在可控性与游戏适用性上表现更优。该模型已开源，未来将探索提升分辨率、增强长时一致性及端侧本地运行。开发者现可部",
+    "资讯标题": "苹果加速推进代号J595桌面AI机器人研发，目标2027年底前正式上市",
+    "内容": "苹果正加速推进代号为J595的AI驱动桌面机器人项目，目标在2027年底前正式上市，并计划最早于2027年6月WWDC开发者大会进行展示。该产品是HomeView的高端衍生版，定位家庭端AI核心入口。硬件上，J595配备约9英寸iPad风格矩形屏幕与可调节机械臂，支持水平、垂直双向移动及底座360度旋转，适配书桌、厨房等场景。目前团队已在操作系统优化与机械臂降噪上取得进展，正重点打磨AI处理模块以增强人格化交互。该设备定价预计在数百美元至1000美元之间。项目由凯文·林奇主导，约翰尼·斯鲁吉监管，旨在通过视觉感知与主动运动能力，推动Siri AI从被动应答向空间感知型智能体演进，完善苹果全场景AI生态布局，以应对亚马逊Astro及谷歌等竞品的市场挑战。",
     "发布日期": "2026-12-09",
-    "原文链接": "https://www.aibase.com/zh/news/32785",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/1f33d95eb65608f90ee0cfdc92bc3047.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/1f33d95eb65608f90ee0cfdc92bc3047.jpg",
-    "配图仓库路径": "assets/news_images/1f33d95eb65608f90ee0cfdc92bc3047.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1209/6393240728756758257842923.png"
+    "原文链接": "https://www.aibase.com/zh/news/32788",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/bc9dba6c25335155747e33c5f527c76f.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/bc9dba6c25335155747e33c5f527c76f.jpg",
+    "配图仓库路径": "assets/news_images/bc9dba6c25335155747e33c5f527c76f.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202308301000084056_0.jpg"
   },
   {
-    "资讯标题": "华为调整AI业务架构，余承东卸任大模型直接管理，盘古回归2012实验室",
-    "内容": "华为近日调整AI业务管理架构，常务董事、终端BG董事长余承东不再直接负责AI大模型业务，核心产品盘古大模型重回2012实验室统筹研发。余承东此前于2025年9月出任产品投资评审委员会（IRB）主任，并于同年国庆前夕接管大模型业务，曾提出将盘古大模型打造为世界领先的目标。此次调整后，余承东将继续通过IRB把控华为全公司AI战略、算力投资及重大技术方向，而盘古大模型回归以基础研究著称的2012实验室，标志着华为在AI核心模型研发与商业化应用上实现进一步分工。业内分析认为，此举旨在让核心模型底座回归底层研发体系，为盘古大模型下一阶段的技术攻坚提供更聚焦的科研支撑。截至目前，华为官方尚未对此架构调整作出回应。",
+    "资讯标题": "余承东卸任华为大模型直接管理，盘古大模型回归2012实验室研发",
+    "内容": "华为内部近日进行AI业务管理架构调整，常务董事、终端BG董事长余承东不再直接负责AI大模型业务，核心产品盘古大模型重回2012实验室统筹研发。余承东此前于2025年国庆节前夕接管大模型业务，并担任产品投资评审委员会（IRB）主任，负责统筹关键技术研发方向及资源配置。此次调整后，余承东将继续通过IRB把控全公司AI战略与算力投资大盘，而盘古大模型回归以基础研究著称的2012实验室，标志着华为在AI核心模型研发与商业化应用统筹上实现进一步分工。业内分析认为，此举有望为盘古大模型下一阶段的技术突破提供更聚焦的科研支撑。截至目前，华为官方尚未对此架构调整作出回应。",
     "发布日期": "2026-12-09",
     "原文链接": "https://www.aibase.com/zh/news/32791",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/505c663694cab5ec847cc043a5fa2fa7.jpg",
@@ -30,8 +30,8 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201901180902461858_0.jpg"
   },
   {
-    "资讯标题": "SemiAnalysis下调2028年全球AI算力部署预测，OpenAI需求被削减6GW",
-    "内容": "SemiAnalysis最新报告显示，因AI实验室收入增速放缓，全球（不含中国）2028年新增AI算力部署预测从50.5GW下调至38GW，降幅约25%，对应加速器资本开支预测下调至5900亿美元。报告指出，AI实验室净新增年化经常性收入已从二季度的350亿美元降至三季度的330亿美元，四季度预计回落至200亿至250亿美元。在具体机构方面，OpenAI算力需求被削减6GW，涵盖英伟达GPU、TPU、Trainium及定制ASIC；Meta需求下调2GW，Google下调1GW，另有3.5GW来自neocloud等买家。报告对OpenAI财务可持续性表示担忧，若经营趋势未改善，2028年或面临偿付压力。相比之下，Anthropic算力需求预测保持不变。该机构警告，若AI服务收入增长未能加速，2029至2030年",
+    "资讯标题": "SemiAnalysis下调2028年全球AI算力预测，OpenAI需求被削减6GW",
+    "内容": "SemiAnalysis发布最新报告，将2028年全球（不含中国）新增AI算力部署预测从50.5GW下调至38GW，降幅约25%，对应加速器资本开支预测从7580亿美元调低至5900亿美元。此次调整主因是AI实验室新增收入增速放缓，难以支撑高强度基建扩张。具体机构方面，OpenAI算力需求被削减6GW，涵盖2GW英伟达GPU、1GW TPU、1GW Trainium及2GW定制ASIC；Meta需求被削减2GW，Google需求调低约1GW，另有3.5GW削减来自neocloud等买家。报告指出，AI实验室净新增年化经常性收入已从二季度的350亿美元降至三季度的330亿美元，四季度预计回落至200亿至250亿美元。若商业变现无法跟上投入步伐，2029及2030年的算力需求预测仍面临下调风险。目前仅Anthrop",
     "发布日期": "2026-12-09",
     "原文链接": "https://www.aibase.com/zh/news/32799",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/42c9684ab2e30aa12f8450167556c526.jpg",
@@ -40,8 +40,8 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202304071742175056_0.jpg"
   },
   {
-    "资讯标题": "OpenAI 利用 Codex 与 Daybreak 模型发现微软 Exchange 高危漏洞 NemesIIS",
-    "内容": "OpenAI 联合 Searchlight Cyber 发现 Windows 平台 .NET 组件存在高危漏洞“NemesIIS”，该漏洞导致微软 Exchange Server 在无需登录情况下即可被远程代码执行（RCE），CVSS 评分高达 9.8 分。研究人员利用 Codex 与 Daybreak 模型分析二进制文件，确认了 Exchange Server 与 SharePoint Server 在调用该组件时的风险差异：前者无需身份验证，后者则需特定账户权限。该漏洞波及范围广泛，涵盖 Exchange Server、SharePoint Server 及 .NET Framework 环境。目前，OpenAI 已将研究结果提交至微软及美国网络安全和基础设施安全局（CISA），并协助设计了临时防护方案。O",
+    "资讯标题": "OpenAI 借助 Codex 与 Daybreak 模型发现微软 Exchange 高危漏洞 NemesIIS",
+    "内容": "OpenAI 近期利用 Codex 与 Daybreak 模型协助安全研究人员，发现了影响微软 Windows 平台 .NET 组件的高危漏洞“NemesIIS”。该漏洞涉及 Exchange Server 与 SharePoint Server 的共享组件，在测试环境中，攻击者无需登录即可在 Exchange Server 上实现远程代码执行（RCE），CVSS 评分高达 9.8 分。研究显示，由于两款产品对组件调用方式不同，SharePoint Server 的利用需具备特定账户权限。OpenAI 与 Searchlight Cyber 团队在确认漏洞后已向微软及美国网络安全和基础设施安全局通报，并利用 Codex 设计了临时防护方案。微软后续确认该漏洞波及范围涵盖更广泛的 .NET Framework 环",
     "发布日期": "2026-12-09",
     "原文链接": "https://www.aibase.com/zh/news/32792",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/403e211428115f04466128662f9ab259.jpg",
