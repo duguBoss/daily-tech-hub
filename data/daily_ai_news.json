@@ -1,7 +1,7 @@
 [
   {
-    "资讯标题": "阿里巴巴成立企业AI事业部，整合千问办公、钉钉等四大产品线",
-    "内容": "阿里巴巴于12月9日正式成立企业AI事业部（Enterprise AI），全面整合千问办公、钉钉、Qoder及瓴羊四大团队及其企业级软件产品。该事业部由陈宇森统筹，丁宇负责千问办公与Qoder产研，朋新宇负责组建技术服务团队。此次重组旨在应对大模型在Coding与Agent能力上的突破，推动企业级工作流从单一工具向Multi-Agent协同演进。通过将办公协同、AI编程与数据智能能力收拢，阿里巴巴打通了从底层模型到上层应用的全链路闭环。这一战略动作标志着阿里巴巴正加速从单点AI工具输出向系统级企业智能体生态转型，旨在提升企业级AI市场的交付效率与技术合力，加速客户智能化业务升级。",
+    "资讯标题": "重构多智能体协同生态，阿里巴巴整合B端产品线发力企业级AI",
+    "内容": "重构多智能体协同生态，阿里巴巴整合B端产品线发力企业级AIAIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 9, 20261812月9日上午，阿里巴巴宣布在ATH正式成立企业AI事业部（Enterprise AI），全面整合千问办公、钉钉、Qoder及瓴羊四大团队及其旗下企业级软件产品，旨在构建面向AI时代的统一企业级解决方案，加速企业客户的智能化业务升级。组织架构上，新事业部由陈宇森整体统筹业务，丁宇与朋新宇向其汇报。其中，丁宇负责千问办公与Qoder的产研工作，并在技术线上汇报给集团CTO吴泽明，朋新宇则在原有职责基础上负责组建全新的技术服务团队。此次战略重组的背后，源于大模型在Coding与Agent能力上的核心突破。",
     "发布日期": "2026-12-09",
     "原文链接": "https://www.aibase.com/zh/news/32794",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/911d5083049f4444aedcb74f5c010821.jpg",
@@ -10,38 +10,28 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/201811151614000705_33.jpg"
   },
   {
-    "资讯标题": "苹果加速推进代号J595桌面AI机器人研发，目标2027年底前正式上市",
-    "内容": "苹果正加速推进代号为J595的AI驱动桌面机器人项目，目标在2027年底前正式上市，并计划最早于2027年6月WWDC开发者大会进行展示。该产品是HomeView的高端衍生版，定位家庭端AI核心入口。硬件上，J595配备约9英寸iPad风格矩形屏幕与可调节机械臂，支持水平、垂直双向移动及底座360度旋转，适配书桌、厨房等场景。目前团队已在操作系统优化与机械臂降噪上取得进展，正重点打磨AI处理模块以增强人格化交互。该设备定价预计在数百美元至1000美元之间。项目由凯文·林奇主导，约翰尼·斯鲁吉监管，旨在通过视觉感知与主动运动能力，推动Siri AI从被动应答向空间感知型智能体演进，完善苹果全场景AI生态布局，以应对亚马逊Astro及谷歌等竞品的市场挑战。",
+    "资讯标题": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
+    "内容": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 9, 202622腾讯混元3D于12月9日发布智能拓扑模型Hy3D PolyGen3.0，旗舰版与快速版flash同步上线，最快15秒生成高质量原生四边面中低模。新版支持多模态输入，从一张概念图或已有高模均可一键出模，已上线腾讯游戏资产生成平台LAP、AI创意智能体Miora、影视创作平台WorkRally、腾讯云TokenHub及智能体开发平台ADP，用户可通过TokenHub调用API或在混元3D Studio直接使用。高模面数动辄百万、布线不规整难以进入引擎，传统手工重拓扑单个模型常耗时数小时乃至数天。",
     "发布日期": "2026-12-09",
-    "原文链接": "https://www.aibase.com/zh/news/32788",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/bc9dba6c25335155747e33c5f527c76f.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/bc9dba6c25335155747e33c5f527c76f.jpg",
-    "配图仓库路径": "assets/news_images/bc9dba6c25335155747e33c5f527c76f.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202308301000084056_0.jpg"
+    "原文链接": "https://www.aibase.com/zh/news/32801",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/caebc87f9054e367ea29db1e2e35ceef.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/caebc87f9054e367ea29db1e2e35ceef.jpg",
+    "配图仓库路径": "assets/news_images/caebc87f9054e367ea29db1e2e35ceef.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1209/6393242698496493918564483.jpg"
   },
   {
-    "资讯标题": "余承东卸任华为大模型直接管理，盘古大模型回归2012实验室研发",
-    "内容": "华为内部近日进行AI业务管理架构调整，常务董事、终端BG董事长余承东不再直接负责AI大模型业务，核心产品盘古大模型重回2012实验室统筹研发。余承东此前于2025年国庆节前夕接管大模型业务，并担任产品投资评审委员会（IRB）主任，负责统筹关键技术研发方向及资源配置。此次调整后，余承东将继续通过IRB把控全公司AI战略与算力投资大盘，而盘古大模型回归以基础研究著称的2012实验室，标志着华为在AI核心模型研发与商业化应用统筹上实现进一步分工。业内分析认为，此举有望为盘古大模型下一阶段的技术突破提供更聚焦的科研支撑。截至目前，华为官方尚未对此架构调整作出回应。",
+    "资讯标题": "昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言",
+    "内容": "昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 9, 202634昆仑万维12月9日发布全球首个全音频场景理解、生成、编辑一体化模型SkyAudio，统一处理语音、音乐、音效与环境声，覆盖74种音频编辑功能，支持400多种语言及26种中文方言。已开源至GitHub（SkyworkAI/SkyAudio-V1），同步上线arXiv技术报告，API内测入口为platform.mureka.cn。生成侧，SkyAudio支持在一段描述中指定音色、情绪与多人角色，按时间码排布台词与声音事件，直接输出完整声景，语音单次生成最长5分钟。",
     "发布日期": "2026-12-09",
-    "原文链接": "https://www.aibase.com/zh/news/32791",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/505c663694cab5ec847cc043a5fa2fa7.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/505c663694cab5ec847cc043a5fa2fa7.jpg",
-    "配图仓库路径": "assets/news_images/505c663694cab5ec847cc043a5fa2fa7.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201901180902461858_0.jpg"
+    "原文链接": "https://www.aibase.com/zh/news/32789",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/a584ec3aa0926ae732fc1de652096b03.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/a584ec3aa0926ae732fc1de652096b03.jpg",
+    "配图仓库路径": "assets/news_images/a584ec3aa0926ae732fc1de652096b03.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1209/6393241151313269414074488.jpg"
   },
   {
-    "资讯标题": "SemiAnalysis下调2028年全球AI算力预测，OpenAI需求被削减6GW",
-    "内容": "SemiAnalysis发布最新报告，将2028年全球（不含中国）新增AI算力部署预测从50.5GW下调至38GW，降幅约25%，对应加速器资本开支预测从7580亿美元调低至5900亿美元。此次调整主因是AI实验室新增收入增速放缓，难以支撑高强度基建扩张。具体机构方面，OpenAI算力需求被削减6GW，涵盖2GW英伟达GPU、1GW TPU、1GW Trainium及2GW定制ASIC；Meta需求被削减2GW，Google需求调低约1GW，另有3.5GW削减来自neocloud等买家。报告指出，AI实验室净新增年化经常性收入已从二季度的350亿美元降至三季度的330亿美元，四季度预计回落至200亿至250亿美元。若商业变现无法跟上投入步伐，2029及2030年的算力需求预测仍面临下调风险。目前仅Anthrop",
-    "发布日期": "2026-12-09",
-    "原文链接": "https://www.aibase.com/zh/news/32799",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/42c9684ab2e30aa12f8450167556c526.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/42c9684ab2e30aa12f8450167556c526.jpg",
-    "配图仓库路径": "assets/news_images/42c9684ab2e30aa12f8450167556c526.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202304071742175056_0.jpg"
-  },
-  {
-    "资讯标题": "OpenAI 借助 Codex 与 Daybreak 模型发现微软 Exchange 高危漏洞 NemesIIS",
-    "内容": "OpenAI 近期利用 Codex 与 Daybreak 模型协助安全研究人员，发现了影响微软 Windows 平台 .NET 组件的高危漏洞“NemesIIS”。该漏洞涉及 Exchange Server 与 SharePoint Server 的共享组件，在测试环境中，攻击者无需登录即可在 Exchange Server 上实现远程代码执行（RCE），CVSS 评分高达 9.8 分。研究显示，由于两款产品对组件调用方式不同，SharePoint Server 的利用需具备特定账户权限。OpenAI 与 Searchlight Cyber 团队在确认漏洞后已向微软及美国网络安全和基础设施安全局通报，并利用 Codex 设计了临时防护方案。微软后续确认该漏洞波及范围涵盖更广泛的 .NET Framework 环",
+    "资讯标题": "AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管",
+    "内容": "AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 9, 2026116OpenAI 公布最新网络安全研究成果，借助 Codex 与 Daybreak 模型协助安全研究人员，发现 Windows 平台.NET 相关组件中的高危漏洞“NemesIIS”。该漏洞涉及微软 Exchange Server 与 SharePoint Server 使用的共享组件，在测试环境中，攻击者无需登录就能在 Exchange 服务器上实现远程代码执行。漏洞最初由 Searchlight Cyber 研究团队的亚当·库斯借助 Codex 和 Daybreak 分析.NET 相关组件时发现。",
     "发布日期": "2026-12-09",
     "原文链接": "https://www.aibase.com/zh/news/32792",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/403e211428115f04466128662f9ab259.jpg",
