@@ -1,42 +1,52 @@
 [
   {
-    "资讯标题": "香港将于2027年4月启动为期18个月的全民免费AI技能提升计划",
-    "内容": "香港特区政府于12月11日刊登《2026年雇员再培训(修订)条例》，宣布雇员再培训局将于2027年4月1日更名为“技能提升局”，并同步启动为期18个月的“AI技能提升计划”。该计划面向全民提供免费的AI网上基础课程，完成基础修读的学员可进一步选修进阶课程。劳工及福利局局长孙玉菡表示，技能提升局将作为中央平台，通过调研市场动态制订以技能为本的培训框架，精准识别产业演进中的技能缺口，引导培训机构开发获业界认可的认证培训。此次改革旨在降低公众接触生成式AI的技术门槛，通过法定机构转型与全民免费课程双轨并行，为香港本地产业数字化转型构建长期的底层人才供给机制，系统性提升劳动力的AI应用能力。",
-    "发布日期": "2026-12-12",
-    "原文链接": "https://www.aibase.com/zh/news/32850",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/3bec54b35a0f70f377cb2af41f5148e0.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/3bec54b35a0f70f377cb2af41f5148e0.jpg",
-    "配图仓库路径": "assets/news_images/3bec54b35a0f70f377cb2af41f5148e0.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202005261146441870_2.jpg"
-  },
-  {
-    "资讯标题": "字节跳动发布员工Token管理方案：研发序列月享1500美元额度",
-    "内容": "字节跳动于12月11日正式发布内部员工Token管理方案，通过差异化额度分配、团队额度池及阶梯式超额分担机制，优化大模型算力资源配置。方案规定，技术、质量保障、AI数据运营、数据科学及企业解决方案序列员工每月享有1500美元Token额度，其余职能序列为500美元。为支持协作，方案新增“团队额度”池，团队项目及“数字员工”运行消耗不再占用个人额度。在成本风控上，引入阶梯式共担规则：超出基础额度1至1.5倍区间，个人承担5%；1.5至5倍区间，个人承担10%；超过5倍部分则由个人全额承担。此举旨在平衡全员高频调用AI工具与算力资源消耗，为大型科技组织的AI精细化运营提供参考样本。",
-    "发布日期": "2026-12-12",
-    "原文链接": "https://www.aibase.com/zh/news/32855",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/bc25ae96ea729b74f3c638b41996b67e.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/bc25ae96ea729b74f3c638b41996b67e.jpg",
-    "配图仓库路径": "assets/news_images/bc25ae96ea729b74f3c638b41996b67e.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202306131153564241_2.jpg"
-  },
-  {
-    "资讯标题": "Anthropic 正式发布主动式 AI 工作智能体 Claude Duet 并面向全球开放",
-    "内容": "Anthropic 宣布主动式 AI 工作智能体 Claude Duet 正式结束研究预览，取消等候名单并面向全球 150 多个国家和地区开放。Claude Pro、Max、Ultra 及 Team 订阅用户可直接使用，企业版目前处于私测阶段。Duet 以独立应用形式覆盖 iOS、Android、Mac 及网页端，默认搭载 Claude Opus 5.5 模型。与传统被动式聊天机器人不同，Duet 具备主动执行能力，可跨工具查看邮箱、日历及 Slack，在云端独立运行电脑与浏览器环境，支持用户关机后的持续任务处理，如制作简报、财务预测及网页原型，并可联动 Claude Code。该智能体每日提供晨间简报，通过自主完成更多流程减少了约三分之一的审批请求。在安全机制上，Duet 引入独立安全分类器，对发送敏感信息及",
-    "发布日期": "2026-12-12",
-    "原文链接": "https://www.aibase.com/zh/news/32845",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/7ab22be9d7e015f4c4e6642778224c94.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/7ab22be9d7e015f4c4e6642778224c94.jpg",
-    "配图仓库路径": "assets/news_images/7ab22be9d7e015f4c4e6642778224c94.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1211/6393258124237605345920447.png"
-  },
-  {
-    "资讯标题": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-    "内容": "AI 智能体参与汽车研发。马自达联手 OpenAI 探索工程设计新模式AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 11, 202621当地时间 12 月 9 日，OpenAI 公布了与日本车企马自达合作的 AI 汽车工程设计实验进展。双方让 AI 智能体直接参与零部件设计、物理仿真与性能优化，在碰撞吸能和空气动力学两项实验中均取得积极成果。吸能翻倍与风阻下降过去工程师需反复调整方案、运行仿真并对照结果修改，过程耗时费力，而 AI 智能体可自主修改数字模型、调用仿真工具并持续迭代。在碰撞吸能部件实验中，AI 优化后的结构在保持相同峰值传递力的情况下，吸能能力接近初始设计的两倍，为轻量化与碰撞安全提供了新思路。",
+    "资讯标题": "马自达联手OpenAI开展AI智能体汽车工程设计实验，优化碰撞吸能与风阻",
+    "内容": "马自达于12月9日宣布与OpenAI合作，探索AI智能体在汽车工程设计中的应用，通过自主修改数字模型、调用仿真工具及持续迭代，显著提升研发效率。在碰撞吸能实验中，AI优化后的结构在保持峰值传递力不变的前提下，吸能能力达到初始设计的两倍，为车辆轻量化与安全设计提供新路径。在针对2017款马自达CX-5的空气动力学实验中，研究人员部署16个AI智能体并行探索方案，最终使车辆仿真风阻降低约9.3%。此次合作验证了AI智能体在缩短研发周期、降低成本及挖掘传统设计盲区方面的潜力。马自达强调，尽管AI能大幅优化设计流程，但计算机仿真无法完全替代真实物理测试，实测环节仍是确保车辆安全与性能的关键，未来将持续探索AI辅助工程设计的新模式。",
     "发布日期": "2026-12-12",
     "原文链接": "https://www.aibase.com/zh/news/32847",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/2a663ac3229baa32765c61860cc8ebac.jpg",
     "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/2a663ac3229baa32765c61860cc8ebac.jpg",
     "配图仓库路径": "assets/news_images/2a663ac3229baa32765c61860cc8ebac.jpg",
     "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202505261721026669_0.jpg"
+  },
+  {
+    "资讯标题": "阿里云发布Qwen-SVG模型：通过纯代码统一生成视觉、语言与音频",
+    "内容": "阿里云于12月10日正式发布Qwen-SVG，该模型通过纯代码表征实现视觉、语言与音频的统一生成，旨在解决多模态生成中隐空间表征难以解释的问题。Qwen-SVG将多模态内容转化为可读、可编辑的结构化代码，支持四类代码写入同一SVG文件：CodeImage负责绘形赋色，CodeVideo利用CSS @keyframes控制动态效果，CodeLanguage处理多语种排版与艺术字，CodeAudio则通过量化余弦系数描述噪声能量包络，并经JavaScript解码重建语音与音效。在音频处理上，该模型采用基于MDCT的C-DCT编码，以16kHz采样率实现波形重建。官方表示，Qwen-SVG推动生成技术从黑盒采样向语义统一与可控创造转型，将模型能力从生成像素与波形转向构建可运行的世界描述。目前，该项目已在GitHub及",
+    "发布日期": "2026-12-12",
+    "原文链接": "https://www.aibase.com/zh/news/32857",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/404e72683edacba02b58be734541fe8d.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/404e72683edacba02b58be734541fe8d.jpg",
+    "配图仓库路径": "assets/news_images/404e72683edacba02b58be734541fe8d.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1211/6393260126908139332221619.jpg"
+  },
+  {
+    "资讯标题": "谷歌DeepMind发布AlphaFold Kinome模型，预测激酶调控机制",
+    "内容": "谷歌DeepMind于12月11日推出基于AlphaFold 3开发的新一代分子生物学模型AlphaFold Kinome，旨在揭示细胞内激酶如何调控蛋白质活动。该模型专注于破解“分子开关”信号传导，在372种候选人类激酶测试中，能将正确激酶排在前12位，较传统多肽筛选的前33位将验证范围缩小近三分之二。即便仅使用人类和小鼠数据训练，该模型仍具备跨物种预测能力，并在活体酵母实验中得到验证。目前，官方已免费公开六个物种超1.5亿项预测数据，并将模型接入智能体开发平台Antigravity，支持结合结构预测、基因组与疾病数据进行假设验证。谷歌表示，此举旨在推动构建模拟生命系统的“虚拟细胞”，但强调模型预测结果仍需实验验证，且真实细胞环境受组织、时空等复杂因素影响。",
+    "发布日期": "2026-12-12",
+    "原文链接": "https://www.aibase.com/zh/news/32856",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/0c0bb339d46262c171972763d290ce62.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/0c0bb339d46262c171972763d290ce62.jpg",
+    "配图仓库路径": "assets/news_images/0c0bb339d46262c171972763d290ce62.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202307181533376338_16.jpg"
+  },
+  {
+    "资讯标题": "Meta FAIR发布脑感知解码器，仅需30秒fMRI信号即可重建视听内容",
+    "内容": "Meta FAIR团队正式发布脑感知解码器，该系统仅需读取约30秒的fMRI脑部活动信号，即可同步重建受试者观看的画面、音频及对话文本。模型基于Courtois NeuroMod项目数据集训练，涵盖4名受试者观看《老友记》及纪录片等共262.5小时的fMRI数据。技术架构分为两阶段：首先从脑信号中提取视听与语言特征，随后利用预训练生成式AI模型补全细节。研究显示，该系统目前存在局限性，包括无法精确还原人物身份、易产生幻觉，且跨受试者零样本解码性能仅为专属模型的41%至55%。由于依赖笨重的fMRI设备，该系统目前仅能解码外部感官输入，尚无法读取私人想法。此项研究验证了生成式模型填补神经信号稀疏性的可行性，为临床神经科学中意识障碍患者的沟通辅助提供了技术路径。",
+    "发布日期": "2026-12-12",
+    "原文链接": "https://www.aibase.com/zh/news/32846",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/4f5ee2ad13692030567b9f5a2db6c45e.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/4f5ee2ad13692030567b9f5a2db6c45e.jpg",
+    "配图仓库路径": "assets/news_images/4f5ee2ad13692030567b9f5a2db6c45e.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/202311151629249987_8.jpg"
+  },
+  {
+    "资讯标题": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
+    "内容": "AI服务器只租不卖还要查岗。英伟达拟改租赁模式防转卖AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 11, 202636英伟达CEO黄仁勋近日提出调整AI硬件业务模式，计划对部分区域云服务商从直接销售改为设备租赁，由英伟达保留设备所有权。美国大型科技巨头暂不受此次调整影响，相关具体客户规模与租赁业务占比也尚未公布。保留所有权与严密追踪流向在租赁模式下，英伟达向客户交付完整计算系统却保留全程所有权，云服务商未经许可不得转售设备。黄仁勋表示此举旨在强化AI基础设施供应链全流程管理，缓解Megaspeed设备转运等潜在担忧。英伟达将通过定期现场检查、要求披露最终用户，以及部署Fleet Intelligence追踪软件，持续掌握设备位置与实际使用方。",
+    "发布日期": "2026-12-12",
+    "原文链接": "https://www.aibase.com/zh/news/32859",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/2842940a916071785fed87a4a0d02918.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/2842940a916071785fed87a4a0d02918.jpg",
+    "配图仓库路径": "assets/news_images/2842940a916071785fed87a4a0d02918.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202606031122196331_0.jpg"
   }
 ]
