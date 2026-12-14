@@ -1,7 +1,17 @@
 [
   {
-    "资讯标题": "腾讯CodeBuddy更名WorkBuddy Code，5.0版本12月15日发布",
-    "内容": "腾讯云AI代码助手CodeBuddy正式更名为WorkBuddy Code，5.0版本将于12月15日同步上线。此次升级重点提升了长任务执行稳定性、人机协作灵活性及自动化验证能力，并推出全新AI研发工作台。WorkBuddy Code作为腾讯全场景AI智能体WorkBuddy系列的一员，已实现账号积分互通，完全兼容OpenClaw技能。该产品支持插件、IDE、CLI三种形态，具备自然语言编程、多文件代码生成及单元测试等功能。此次品牌整合标志着腾讯将研发智能体能力向办公场景深度复用，通过统一的Agent平台覆盖多类工作流。目前，该工具已应用于腾讯内部1.2万名工程师及超过50家企业，产品团队将于12月15日19时通过直播演示从0到1构建应用的全过程。",
+    "资讯标题": "谷歌Antigravity平台被曝日志机制缺陷，导致SSD出现严重过度写入",
+    "内容": "谷歌智能体编程平台Antigravity近期被曝存在严重的磁盘过度写入问题，引发用户对SSD寿命的担忧。多位开发者反馈，该平台在记录后台任务输出时，采用重写整个日志文件而非追加内容的机制，导致日志体积增大后，即便仅有微小变动也会触发海量写入。测试显示，在macOS环境下，Antigravity 10分钟内写入量高达1.01TB，累计写入量甚至达到210TB；Linux端测试也证实了该缺陷，即每秒仅新增2字节却以4MB/s的速度持续写入。此前针对Windows 11的调查亦显示，该平台每日对话数据写入量约30GB。由于固态硬盘NAND闪存的写入循环次数有限，此类冗余写入将显著加速硬件老化。目前谷歌尚未发布针对该日志机制的修复方案，建议用户密切关注SSD健康状态，并避免长时间无人看管运行大型后台任务。",
+    "发布日期": "2026-12-14",
+    "原文链接": "https://www.aibase.com/zh/news/32876",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/1440deeb2fc03e209bd14055299f2158.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/1440deeb2fc03e209bd14055299f2158.jpg",
+    "配图仓库路径": "assets/news_images/1440deeb2fc03e209bd14055299f2158.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1214/6393285261042684352595643.png"
+  },
+  {
+    "资讯标题": "腾讯CodeBuddy更名WorkBuddy Code，5.0版本12月15日正式发布",
+    "内容": "腾讯云AI代码助手CodeBuddy正式更名为WorkBuddy Code，5.0版本将于12月15日同步上线。此次更新重点提升了长任务执行稳定性、人机协作灵活性及自动化验证能力，并推出全新升级的AI研发工作台。WorkBuddy Code作为腾讯AI产品线品牌整合的一部分，已与全场景AI智能体WorkBuddy实现账号积分互通，完全兼容OpenClaw技能。该产品支持自然语言编程、多文件代码生成及单元测试，提供插件、IDE、CLI三种形态。此次更名标志着腾讯将研发智能体能力向办公场景深度复用，通过统一的Agent平台覆盖多类工作流。产品团队将于12月15日19时通过直播演示从0到1构建应用的全过程，展示其在复杂任务规划与本地文件操作方面的能力。",
     "发布日期": "2026-12-14",
     "原文链接": "https://www.aibase.com/zh/news/32879",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/b0579f0187e2980ad88fee61df993555.jpg",
@@ -10,8 +20,8 @@
     "原始配图链接": "https://upload.chinaz.com/2026/1214/6393285415694826047892642.jpg"
   },
   {
-    "资讯标题": "月之暗面拟推首款Kimi Flash模型，适配国产芯片以实现降本增效",
-    "内容": "月之暗面近期拟推出首款Flash级别模型，目前已有体验版，该模型核心特征是支持国产芯片推理。此举标志着Kimi技术路线从追求极致参数规模转向兼顾效率与成本。此前Kimi K3.1 Pro采用2.8万亿总参数、1040亿激活参数架构，对显存及互联要求极高，导致算力成本高企及定价压力。相比之下，轻量化模型在日常问答与任务拆解中需求爆发，OpenRouter数据显示，Token消耗量前八模型中有五款为Flash类模型，DeepSeek V4.1 Flash的Token消耗量约为Kimi K3.1 Pro的17倍。在算力约束与国产替代提速背景下，Kimi自今年8月起推进架构调整以适配华为昇腾、平头哥真武等国产算力。团队目标是使新Flash模型在速度与成本上向DeepSeek同类模型看齐，同时保留K3系列的核心能力，通过",
+    "资讯标题": "月之暗面拟推首款Kimi Flash模型并适配国产芯片以实现降本增效",
+    "内容": "月之暗面近期拟推出首款Flash级别模型，目前已有体验版，该模型核心特征在于支持国产芯片推理。此举标志着Kimi在算力约束下，战略重心从追求极致参数规模转向兼顾效率与成本。此前Kimi K3.1 Pro因2.8万亿总参数对显存及互联能力要求极高，导致推理成本高企且限制了规模扩张。当前轻量化模型需求爆发，OpenRouter数据显示Token消耗量前八模型中五款为Flash类，其中DeepSeek V4.1 Flash的消耗量约为Kimi K3.1 Pro的17倍。在国产替代提速背景下，Kimi自今年8月起推进架构调整以适配华为昇腾、平头哥真武等国产算力。此次技术校准旨在使新Flash模型在速度与成本上向DeepSeek同类模型看齐，同时在国产芯片条件下最大程度保留K3系列的能力，以缓解高定价带来的市场压力。",
     "发布日期": "2026-12-14",
     "原文链接": "https://www.aibase.com/zh/news/32881",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/f522f27f968293bce5fa641ed861e48a.jpg",
@@ -20,18 +30,8 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202604291619214186_0.jpg"
   },
   {
-    "资讯标题": "快手可灵AI关联公司完成工商变更，正式更名为北京可灵智能科技股份有限公司",
-    "内容": "快手旗下视频生成大模型可灵AI的关联主体“北京可灵智能科技有限公司”近日完成工商变更，正式更名为“北京可灵智能科技股份有限公司”，企业类型由有限责任公司变更为股份有限公司。该公司成立于2020年8月，法定代表人为盖坤，注册资本约8745万元人民币，经营范围涵盖计算机系统服务、软件开发及人工智能基础软件开发。目前，公司由福创科技有限公司、盖坤及北京星初企业管理合伙企业（有限合伙）等共同持股。此次股改标志着可灵AI在治理结构规范化、股权激励及资本运作方面迈出关键一步。在视频生成大模型商业化竞争加剧的背景下，此次架构调整不仅提升了业务主体独立运营的灵活性，也为其后续的技术迭代、生态拓展及潜在融资动作奠定了制度基础，有助于进一步强化可灵AI在行业内的竞争地位。",
-    "发布日期": "2026-12-14",
-    "原文链接": "https://www.aibase.com/zh/news/32878",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/51a3f4ad44cc89dd7b4c89dded25c3a3.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/51a3f4ad44cc89dd7b4c89dded25c3a3.jpg",
-    "配图仓库路径": "assets/news_images/51a3f4ad44cc89dd7b4c89dded25c3a3.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202406041125447299_5.jpg"
-  },
-  {
-    "资讯标题": "OpenAI计划于2027年上半年完成IPO，并将参考Anthropic估值",
-    "内容": "OpenAI已向内部传达IPO计划，目标在2027年上半年完成上市，并争取最早于2025年初做好准备。在估值策略上，OpenAI将参考竞争对手Anthropic的IPO定价作为重要基准。此前Anthropic以每股83美元发行价在纳斯达克挂牌，上市估值约1.5万亿美元。相比之下，OpenAI最近一轮融资后的估值约为1.25万亿美元，低于Anthropic的上市水平，这可能导致其在资本市场面临估值压力。目前OpenAI尚未披露具体的融资目标与发行定价。作为全球AI产业的头部企业，OpenAI的上市进程将直接影响AI行业的融资逻辑与估值体系，是后续资本市场关注的核心事件。",
+    "资讯标题": "OpenAI计划于2027年上半年完成IPO，拟参考Anthropic估值基准",
+    "内容": "OpenAI正筹划于2027年上半年完成首次公开募股（IPO），并争取最早在2027年初做好上市准备。目前，该公司已向业内传达相关计划，但尚未披露具体的融资目标与发行定价。在估值策略上，OpenAI计划将竞争对手Anthropic作为重要参考基准。此前，Anthropic以每股83美元的发行价在纳斯达克挂牌，上市估值达1.5万亿美元。相比之下，OpenAI最近一轮融资后的估值约为1.25万亿美元，低于Anthropic的上市水平，这可能对后续融资及投资者预期构成挑战。作为全球AI领域的头部企业，OpenAI的上市进程将直接影响全球AI产业的融资逻辑与估值体系，其资本市场布局的加速标志着AI行业进入了更深度的金融化阶段。",
     "发布日期": "2026-12-14",
     "原文链接": "https://www.aibase.com/zh/news/32886",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/7f34c5abedfbeeac1fed09bb0f31c306.jpg",
@@ -41,7 +41,7 @@
   },
   {
     "资讯标题": "OpenAI发布GPT-6.3 Astra模型，支持原生音视频理解与24小时持续模式",
-    "内容": "OpenAI正式发布新一代旗舰推理模型GPT-6.3 Astra，全面覆盖ChatGPT、Codex及API，并接入GitHub Copilot。该模型首次实现原生音视频直接理解，无需转写文本或静态抽帧即可感知音视频联动，处理长视频问答成本降至前代的二十分之一。针对长链路任务，GPT-6.3 Astra引入最长24小时的“持续模式”，支持在Codex和API中反复验证思路并自主调整。在性能上，该模型提升了Token效率，能以更少步骤完成复杂工作流，并具备主动生成分步演示视频的能力。API定价维持不变，输入为每百万Token 8美元，缓存输入0.40美元，输出40美元。安全方面，模型增强了漏洞利用与越狱对抗能力，OpenAI同步加强了高风险网络安全协助的默认限制及防蒸馏保护机制。此次更新旨在优化编程、设计及复杂专",
+    "内容": "OpenAI正式发布新一代旗舰推理模型GPT-6.3 Astra，全面覆盖ChatGPT、Codex及API，并接入GitHub Copilot。该模型核心亮点在于实现原生音视频直接理解，无需文本转写或静态抽帧即可感知声音与动作联动，处理长视频问答成本降至前代的二十分之一。针对复杂长链路任务，GPT-6.3 Astra引入最长24小时的“持续模式”，支持在Codex及API中反复验证思路并自主纠错。在工程开发与前端设计场景中，模型展现出更高的Token效率与交互表现。定价方面，GPT-6.3 Astra延续前代标准，输入每百万Token 8美元，缓存输入0.40美元，输出40美元。安全层面，模型在漏洞利用与越狱对抗能力上有所提升，OpenAI同步加强了高风险网络安全协助的默认限制及防蒸馏保护机制。",
     "发布日期": "2026-12-14",
     "原文链接": "https://www.aibase.com/zh/news/32872",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/f381e9382f15b54371c3a3b8ed3ae8ca.jpg",
