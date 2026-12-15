@@ -1,7 +1,7 @@
 [
   {
-    "资讯标题": "谷歌发布Gemini Agent智能代理并升级Gemini Live语音交互功能",
-    "内容": "谷歌正式推出Gemini Agent智能代理，旨在整合历史消息上下文并提供统一对话线程，直接对标Instinct及OpenAI的Dot与Muse。Gemini Agent集成于独立标签页，可连接Gmail、日历及云端硬盘，支持商品监控、基于通用商务协议（UCP）下单及邮件处理。依托新语音模型，该代理可代用户致电商家查询库存、预约服务并生成摘要，安卓端还将上线谷歌信息连接器以提取短信并起草回复。同时，Gemini Live在iOS与安卓端支持超70种语言，新增视频流提问、多任务跨应用调度及锁屏持续运行功能。该功能首批覆盖美国、加拿大、澳大利亚和韩国，支持安卓、iOS、网页、macOS及Windows平台。此次更新标志着谷歌智能代理从单点问答向后台自主执行演进，进一步完善了其面向消费者与企业的智能代理矩阵。",
+    "资讯标题": "谷歌发布智能代理Gemini Agent并升级Gemini Live功能",
+    "内容": "谷歌正式推出智能代理产品Gemini Agent，旨在整合历史消息上下文并提供统一对话线程，直接对标Instinct与OpenAI的Dot、Muse。Gemini Agent位于独立标签页，可深度连接Gmail、日历及云端硬盘，支持商品监控、基于通用商务协议（UCP）下单及邮件处理。依托新语音模型，该代理可代用户致电商家查询库存、预约服务并生成摘要，安卓端还支持提取短信信息及起草回复。同时，Gemini Live迎来重大升级，在iOS与安卓端支持超70种语言，新增视频流提问、跨应用多任务处理及锁屏持续运行能力。该功能首批覆盖美国、加拿大、澳大利亚和韩国，支持安卓、iOS、网页、macOS及Windows平台。此次更新标志着谷歌智能代理从单点问答向后台自主执行演进，进一步完善了其面向消费者与企业的智能代理矩阵。",
     "发布日期": "2026-12-16",
     "原文链接": "https://www.aibase.com/zh/news/32901",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/5660ecce34ff1d5cc899ef55ac4fa9a7.jpg",
@@ -10,18 +10,18 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/202312070835429226_0.jpg"
   },
   {
-    "资讯标题": "可灵AI上线Kling 4.5 Preview模型，支持45秒视频直出与1.6万词提示词",
-    "内容": "可灵AI正式面向会员开放视频模型Kling 4.5 Preview抢先体验，并向企业客户与开发者提供API、MCP及CLI接入。该版本单次生成视频时长提升至45秒，文本提示词上限扩展至16,000 tokens，支持统筹复杂镜头顺序、人物动作及叙事节奏。在技术表现上，模型强化了高速运动与多镜头衔接的稳定性，并新增480p样片模式以降低创意验证成本。音画协同方面，Kling 4.5 Preview增强了口型同步与空间音效，并新增法语、阿拉伯语等18种语言及多种方言支持。企业用户可通过API调用“精准模式”实现分镜精细控制。目前，480p与1080p生成价格分别低至0.11元/秒与0.57元/秒，正式版将进一步优化视听风格与创作自由度。",
+    "资讯标题": "腾讯混元发布语音识别模型 Hy ASR 3.0，覆盖九大方言区并升级语境理解",
+    "内容": "腾讯混元于12月14日正式发布语音识别模型 Hy ASR 3.0，该模型基于 Hy3 架构，通过融合声学编码器、适配器与语言模型能力，在复杂声学场景及语境理解方面实现显著提升。Hy ASR 3.0 覆盖官话、粤语、闽语、吴语、客家话等 9 大汉语方言大区，支持 91 个地域变体，并采用统一转写策略。在语境辨词上，模型利用句内语义线索及历史对话，句内与历史问答上下文关键词召回率分别达 61.88% 和 83.94%。针对热词识别，模型提供“高召回档”与“通用档”两种增强模式。目前，Hy ASR 3.0 已接入腾讯元宝、腾讯云音视频产品、WorkBuddy、ima、腾讯音乐及腾讯客服等平台。通过多阶段训练与专家蒸馏，该模型在长音频、老人儿童语音及低音量噪声测试中表现优异，显著提升了真实业务环境下的语音交互体验。",
     "发布日期": "2026-12-16",
-    "原文链接": "https://www.aibase.com/zh/news/32904",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/7f2b69a197b12e4e9d962605741dcdba.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/7f2b69a197b12e4e9d962605741dcdba.jpg",
-    "配图仓库路径": "assets/news_images/7f2b69a197b12e4e9d962605741dcdba.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1215/6393293175078742294399496.png"
+    "原文链接": "https://www.aibase.com/zh/news/32896",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/15caf8137c77d10158eda71c37916219.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/15caf8137c77d10158eda71c37916219.jpg",
+    "配图仓库路径": "assets/news_images/15caf8137c77d10158eda71c37916219.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1215/6393292438842500386683673.png"
   },
   {
     "资讯标题": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-    "内容": "Perplexity于12月14日宣布完成新一轮融资，公司估值升至350亿美元，英伟达参与投资。相较2025年9月200亿美元的估值，此次增长显著。公司CEO Aravind Srinivas披露，Perplexity正加速向FDE（前线部署工程师）驱动的企业级业务转型，目前企业客户贡献了总收入的48%，覆盖52家财富100强企业。2026年至今，平台处理代币量已超1千万亿个，其中74%为计算机或团队成员执行的Agent任务。此次融资及业务数据表明，AI应用层价值重心正向可嵌入企业核心流程的高频Agent系统倾斜。英伟达等算力巨头的注资，进一步印证了企业级智能代理赛道在商业化落地与付费意愿方面的强劲表现。",
+    "内容": "Perplexity于12月14日宣布完成新一轮融资，公司估值跃升至350亿美元，英伟达作为重要战略投资者参投。此次估值较2025年9月的200亿美元显著增长。公司CEO Aravind Srinivas披露，Perplexity正加速向FDE驱动的企业级业务转型，目前企业客户贡献了总收入的48%，覆盖52家财富100强企业。在业务规模方面，2026年迄今公司处理的代币总量已突破1千万亿个，其中74%的负载源自计算机或团队成员的Agent任务。此次融资不仅印证了智能代理赛道的商业潜力，也显示出AI应用层正向可嵌入企业核心流程的高频Agent系统倾斜。英伟达的持续注资进一步强化了Perplexity在企业级市场与Agent工作流领域的竞争地位。",
     "发布日期": "2026-12-16",
     "原文链接": "https://www.aibase.com/zh/news/32898",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/51a8686b08213634c44364f74ca5b314.jpg",
@@ -31,7 +31,7 @@
   },
   {
     "资讯标题": "OpenAI发布ChatGPT新功能Skydive，实时视频流驱动电脑操作提速超10倍",
-    "内容": "OpenAI近日推出基于GPT-6模型的ChatGPT新功能Skydive，通过实时桌面视频流替代传统截屏方式，显著提升电脑操作效率。在OSWorld 2.1基准测试中，Skydive将平均任务完成时间从11分钟缩短至约2分钟，默认模式响应速度提升17倍，最快模式可达26倍。该功能支持用户实时监控、语音交互及桌面标注辅助，目前正向全球部分ChatGPT Pro及Business Premium订阅用户推送。使用额度方面，Pro 500用户可解锁最快模式，每周享有2.7小时额度，其余订阅等级根据额度享有5至25小时不等的默认模式使用时长。OpenAI正推进Skydive适配Windows平台，旨在解决此前Windows端智能体仅能前台运行的局限，进一步优化多智能体并行操作体验。",
+    "内容": "OpenAI近日推出全新ChatGPT功能Skydive，依托GPT-6模型系列，通过实时桌面视频流替代传统反复截屏，显著提升电脑操作效率。在OSWorld 2.1基准测试中，Skydive将平均任务完成时间从11分钟缩短至约2分钟，默认模式响应速度提升17倍，最快模式可达26倍。该功能支持实时语音交互、桌面标注及用户随时介入接管。目前，Skydive正向全球Business Premium及部分地区ChatGPT Pro订阅用户推送，Pro 500用户可解锁最快模式。使用额度计入现有ChatGPT与Codex限额，根据订阅等级每周提供2.7至25小时不等的使用时长。OpenAI正推进该功能在Windows平台的落地，以解决此前Windows端智能体仅能前台运行的局限。",
     "发布日期": "2026-12-16",
     "原文链接": "https://www.aibase.com/zh/news/32906",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/26ca33be48d5f2b230f7e776b4dffe60.jpg",
@@ -41,7 +41,7 @@
   },
   {
     "资讯标题": "DeepSeek上线V4.1-Flash-1214模型，全量切换并支持并行工具调用",
-    "内容": "DeepSeek正式上线V4.1-Flash-1214模型，已在网页端、APP及API全量切换，并同步在Hugging Face与ModelScope开源。该模型由英伟达与昇腾950DT联合训练，核心亮点在于引入并行工具调用机制，显著压缩了等待时间，在DeepSWE v1.1与Terminal-Bench4.1任务中实现了性能与耗时的帕累托优化。在Agent能力方面，模型支持后台自主屏幕识别与键鼠操作，兼容DeepSeek Harness 0.3.0-rc2、Codex及Claude Code等框架。此外，该版本具备递归自我改进能力，能自主编写底层代码与复杂算子，并通过Internal-RSI-Infra-Bench等内部评测集验证了其在分布式并行、容错存储及集群故障排查等工程任务上的表现。此次迭代进一步强化了",
+    "内容": "DeepSeek正式上线V4.1-Flash-1214模型，已在网页端、APP及API全量切换，并同步在Hugging Face与ModelScope开源。该模型由英伟达与昇腾950DT联合训练，核心亮点在于引入并行工具调用机制，显著压缩了等待时间，在DeepSWE v1.1与Terminal-Bench4.1任务中实现了性能与耗时的帕累托优化。在Agent能力方面，模型支持后台自主屏幕识别与键鼠操作，兼容DeepSeek Harness 0.3.0-rc2、Codex及Claude Code等框架。此外，该版本具备递归自我改进能力，能自主编写底层代码与复杂算子，并通过Internal-RSI-Infra-Bench等内部评测集验证了其在分布式并行、容错存储及集群故障排查等工程任务上的表现。此次更新进一步强化了",
     "发布日期": "2026-12-16",
     "原文链接": "https://www.aibase.com/zh/news/32897",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/58f6242907fbe1a7a1c35a2eb3f7b308.jpg",
