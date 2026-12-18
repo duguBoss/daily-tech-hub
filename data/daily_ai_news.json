@@ -1,27 +1,7 @@
 [
   {
-    "资讯标题": "阿里视频生成模型HappyWan上线一周驱动MaaS ARR突破300亿元",
-    "内容": "阿里巴巴视频生成模型HappyWan上线一周，带动阿里MaaS年化经常性收入(ARR)突破300亿元，较原定财年目标提前3个月达成。HappyWan发布后推动阿里视频模型单日收入一周内增长250%，目前已吸引Higgsfield、剪映、Runway、CapCut等40余家AI创作平台接入。该模型支持最长45秒视频生成，涵盖对白与配乐，单次支持70个参考素材，API定价0.3元/秒起。在Artificial Analysis六项评测中，HappyWan均位列第一。阿里MaaS收入结构中，企业付费API调用占比绝大部分，HappyWan已继Qwen后成为核心增长引擎。跳跃视界等平台反馈，接入后创作者调用量增长10倍，显著降低了制作成本与返工率。阿里MaaS ARR从5月的80亿元快速跃升至12月的300亿元，显示出",
-    "发布日期": "2026-12-18",
-    "原文链接": "https://www.aibase.com/zh/news/32964",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/f27908ed2a77f54a98cf963ab8dce1e5.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/f27908ed2a77f54a98cf963ab8dce1e5.jpg",
-    "配图仓库路径": "assets/news_images/f27908ed2a77f54a98cf963ab8dce1e5.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201903211522554374_2.jpg"
-  },
-  {
-    "资讯标题": "开发者在三星 Galaxy Z Fold8 上复刻 OpenAI Skydive 实现本地化语音控制",
-    "内容": "开发者保罗·罗森于12月17日展示了在三星 Galaxy Z Fold8 折叠机上运行的本地化 OpenAI Skydive 智能体。该系统通过读取安卓界面结构信息直接激活控件，仅在必要时调用 AI 视觉分析。技术栈方面，应用基于 Claude Opus 5.5 开发，语音识别由 FluidVoice 本地处理，GUI 解析则采用微软开源的 40 亿参数多模态模型 Sico-GUI-4B，并运行在手机 NPU 上。测试数据显示，语音命令处理仅需 0.1 秒，打开应用耗时在 0.28 至 0.34 秒之间，GUI 解析耗时约 1 秒。该智能体已实现查看菜单图片并筛选最低价商品等复杂任务，同时支持语音实时中止操作。此举标志着电脑操控型 AI 智能体向移动端本地化部署迈出关键一步，通过优化界面结构读取与轻量化模型结合",
-    "发布日期": "2026-12-18",
-    "原文链接": "https://www.aibase.com/zh/news/32966",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/14e505addb81a8d3514be7cc86ef99d7.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/14e505addb81a8d3514be7cc86ef99d7.jpg",
-    "配图仓库路径": "assets/news_images/14e505addb81a8d3514be7cc86ef99d7.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1218/6393318076300910247964935.png"
-  },
-  {
-    "资讯标题": "OpenAI发布Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
-    "内容": "OpenAI正式推出首款Apple Watch版ChatGPT应用，要求watchOS 26及以上版本，支持通过表盘复杂功能直接调用个人AI代理Dot。用户可通过Croissant表盘组件实现查看消息、语音回复及直接通话等交互。Dot作为本月面向ChatGPT Plus推出的个人代理，具备跨对话异步执行任务能力，如自动查询餐厅余位。此次更新同步扩展了Mac菜单栏入口，并增强了iPhone系统级控制能力，支持向提醒事项添加条目、控制HomeKit灯光及设置闹钟等操作。此外，OpenAI在假日期间重启圣诞老人语音彩蛋，面向全平台用户开放至1月1日。此次布局标志着ChatGPT从单点对话向高频穿戴与桌面常驻入口演进，进一步加剧了与Meta Muse、Claude及Grok Bot在Apple Watch生态的竞争，跨",
+    "资讯标题": "OpenAI发布Apple Watch版ChatGPT应用，支持表盘直连Dot代理与跨端协同",
+    "内容": "OpenAI正式推出首款Apple Watch版ChatGPT应用，要求运行watchOS 26及以上版本。该应用核心亮点在于支持通过表盘复杂功能直接访问个人AI代理Dot，用户可通过Croissant组件实现查看消息、语音回复及直接通话。Dot定位为异步任务执行代理，此前已面向ChatGPT Plus用户开放。此次更新强化了跨端协同能力，Mac版支持将Dot添加至菜单栏，iPhone端则支持通过ChatGPT与Dot控制提醒事项、家庭应用、联系人及闹钟。此外，OpenAI在假日期间重启圣诞老人语音彩蛋，全平台用户均可通过语音菜单接入。此次布局标志着ChatGPT正式进入Apple Watch生态，与Claude、Grok等竞品共同争夺高频穿戴与桌面常驻入口，行业竞争重心正从单点对话转向跨设备后台代理的深度集成",
     "发布日期": "2026-12-18",
     "原文链接": "https://www.aibase.com/zh/news/32978",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/8d94ae718c271947526bf3fae3a9e6c2.jpg",
@@ -30,8 +10,28 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202302112107341554_1.jpg"
   },
   {
+    "资讯标题": "OpenAI 智能音箱发布推迟至 2027 年春季并调整产品定位",
+    "内容": "OpenAI 智能音箱项目因开发进度滞后及供应链问题，发布时间已推迟至 2027 年 3 月或 4 月。尽管 CEO 山姆·奥尔特曼与总裁格雷格·布罗克曼曾多次催促加快研发，但产品定位已发生显著转变，从最初的消费级客厅设备转向兼顾企业级应用场景。该设备预计采用类似冰球的甜甜圈造型，交互逻辑基于 ChatGPT 移动端的语音模式，并支持调用更先进的 AI 模型。硬件定价预计超过 300 美元。此次调整意味着 OpenAI 试图通过硬件载体将 ChatGPT 的自然语言交互能力直接植入办公环境，而非仅局限于个人消费市场。对于行业而言，OpenAI 进军硬件领域旨在通过脱离手机的独立终端，进一步拓展 AI 交互的落地场景，但开发延期反映出其在硬件供应链整合与产品定义上的挑战。",
+    "发布日期": "2026-12-18",
+    "原文链接": "https://www.aibase.com/zh/news/32967",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/40228632a3893ece841b3cb4f05c2fbb.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/40228632a3893ece841b3cb4f05c2fbb.jpg",
+    "配图仓库路径": "assets/news_images/40228632a3893ece841b3cb4f05c2fbb.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202604171707346148_0.jpg"
+  },
+  {
+    "资讯标题": "Mistral发布开放权重模型Mistral Nano与Flash5，对标DeepSeek V4.1Flash",
+    "内容": "法国AI初创公司Mistral于12月17日发布两款开放权重模型Mistral Nano与Mistral Flash5。两款模型均与Nvidia合作从零预训练，强化了长序列与自主任务的注意力机制，主打企业本地部署。Mistral Nano体积仅为前沿模型的十分之一，可运行于单张Nvidia H100 GPU，适用于高频文档分析，性能接近Claude Haiku 5.5。Mistral Flash5参数规模为422B，智能表现与DeepSeek V4.1Flash相当，部署需8张H100、4张H200或2张B200/B300。Mistral同时披露获2.29亿欧元债务融资用于扩建法国数据中心。此次发布旨在通过提升效率与合规性，强化欧洲本地训练能力，以缩小与闭源头部及中国开源阵营的差距，2027年的算力落地与场景留",
+    "发布日期": "2026-12-18",
+    "原文链接": "https://www.aibase.com/zh/news/32969",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/8353340693825c52ce4ac0490f56136f.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/8353340693825c52ce4ac0490f56136f.jpg",
+    "配图仓库路径": "assets/news_images/8353340693825c52ce4ac0490f56136f.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/202501221012149362_0.jpg"
+  },
+  {
     "资讯标题": "Meta发布Muse Realtime Voice模型，通过Meta Model API开放实时语音接口",
-    "内容": "Meta于12月17日正式发布实时语音模型Muse Realtime Voice，并通过Meta Model API向开发者开放。该模型采用Speech-to-Speech架构，核心亮点在于异步任务委派机制，支持在语音交互过程中将复杂任务交由后台文本模型或开发者自有Agent处理，实现对话与任务执行并行。模型支持200多种预设语音及70多种语言训练，开发者可自定义角色性格及语音端点检测参数。在性能评测中，该模型搭配Muse Ember1.0Max后端，在Artificial Analysis语音综合指数中取得87分，语音处理成本为每小时1.41美元。目前，开发者可通过Meta Model API、LiveKit及Pipecat接入，定价为每分钟0.02美元。此次开放旨在推动语音AI从简单问答向具备工具调用能力的",
+    "内容": "Meta于12月17日正式发布实时语音模型Muse Realtime Voice，并通过Meta Model API向开发者开放。该模型采用Speech-to-Speech架构，核心亮点在于异步任务委派机制，支持在语音交互过程中将复杂任务交由文本模型或开发者自有Agent并行处理，实现后台执行与实时对话互不干扰。模型支持200多种预设语音及70多种语言，重点验证了中文普通话、英语等11种语言。性能方面，该模型在Artificial Analysis语音到语音指数中获87分，搭配Muse Ember 1.0 Max后端，每小时处理成本为1.41美元。开发者可通过Meta Model API、LiveKit及Pipecat接入，定价为每分钟0.02美元。此次开放旨在推动语音AI从简单问答向具备工具调用与复杂任务处理",
     "发布日期": "2026-12-18",
     "原文链接": "https://www.aibase.com/zh/news/32976",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/765221a0bdd96f639cbf82641e130537.jpg",
