@@ -1,17 +1,7 @@
 [
   {
-    "资讯标题": "英伟达CEO黄仁勋发布年终信，重申AI开放与安全护栏并推进算力版图扩张",
-    "内容": "英伟达CEO黄仁勋于12月21日向全体员工发出年终信，在就个人失误再次致歉并承诺重赢信任的同时，明确了公司治理与AI技术路线。为强化合规，英伟达已设立董事会监督机制并任命安全领域新管理层，同时开源智能体安全技术OpenShell，强调在保持生态开放的同时守住安全底线。在产品与技术布局方面，黄仁勋回顾了RTX Spark、独立CPU Vera及Vera Rubin AI工厂的投产进展。目前，Nemotron、Cosmos、GR00T、Alpamayo、Earth-2及Proteina-Complexa等模型正向物理AI、机器人、气候与生物领域延伸。此外，CUDA-X工具已深入医疗、量子计算及工业场景。展望未来，英伟达计划通过DSX POD和Kyber Galaxy将计算边界从地面AI工厂进一步推向太空，持续巩固其",
-    "发布日期": "2026-12-22",
-    "原文链接": "https://www.aibase.com/zh/news/33031",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/2842940a916071785fed87a4a0d02918.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/2842940a916071785fed87a4a0d02918.jpg",
-    "配图仓库路径": "assets/news_images/2842940a916071785fed87a4a0d02918.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202606031122196331_0.jpg"
-  },
-  {
-    "资讯标题": "月之暗面发布首个Flash模型Kimi K3.2Flash，支持100万tokens上下文",
-    "内容": "月之暗面正式发布首个Flash模型Kimi K3.2Flash，该模型定位为速度、成本与性能的平衡点，支持100万tokens上下文及原生图片、视频输入。定价方面，每百万token输入2元、输出8元，命中缓存的输入仅需0.04元。K3.2Flash已针对华为昇腾950DT、平头哥真武890等国产芯片进行无损推理优化。即日起，该模型陆续上线Kimi全系产品，预计24小时内覆盖全量用户，未来几周内将开放API及模型权重。在应用场景上，K3.2Flash适用于文档处理、信息抽取及浏览器操作等高频任务，并可作为子Agent由K3.1Pro进行编排调度。官方实测显示，通过K3.1Pro与K3.2Flash的分层协作，复杂任务的执行效率显著提升，token消耗大幅降低。尽管K3.2Flash在代码、推理与Agent任务表现",
+    "资讯标题": "月之暗面发布首个Flash模型Kimi K3.2Flash，支持百万上下文及国产芯片适配",
+    "内容": "月之暗面正式发布首个Flash模型Kimi K3.2Flash，旨在平衡速度、成本与性能。该模型支持100万tokens上下文，原生兼容图片与视频输入，在代码、推理及Agent任务中表现优异。定价方面，输入为2元/百万token，输出为8元/百万token，命中缓存的输入仅需0.04元。K3.2Flash已针对华为昇腾950DT、平头哥真武890等国产芯片完成无损高效推理适配。即日起，该模型陆续上线Kimi全系产品，预计24小时内覆盖全量用户，API及模型权重将在未来几周内开放。官方定位其适用于文档处理、信息抽取及实时助手等高频延迟敏感任务，并可作为子Agent由K3.1Pro进行编排调度。实测显示，通过K3.1Pro与K3.2Flash的分层协作，可显著缩短复杂任务耗时并降低token消耗。目前官方提示该模型",
     "发布日期": "2026-12-22",
     "原文链接": "https://www.aibase.com/zh/news/33036",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/bc38b03b372a741c6507750b3a5cd8d4.jpg",
@@ -21,7 +11,7 @@
   },
   {
     "资讯标题": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
-    "内容": "2026年12月20日，微软CEO萨蒂亚·纳德拉在个人博客发文，严厉批评前沿AI实验室在推升网络安全风险的同时借机牟利。纳德拉引用摩根大通CEO杰米·戴蒙的类比，指出当前AI防御力量被持续抽调至一线，削弱了可验证设计、机器速度运行及自愈型数字堆栈等底层建设。他呼吁行业停止将全球安全视为变相勒索，建议基础设施方协同检测并阻断源自平台的攻击，同时探索按计算成本向防御者开放多模型协调系统。此举延续了微软近期对AI监管的密集发声，包括呼吁限制危险模型构建及扩大云端KYC审查。考虑到OpenAI在微软商业订单中的高占比，此次公开施压反映了头部厂商在AI商业化收益与系统性风险治理之间的深刻张力。",
+    "内容": "微软CEO萨蒂亚·纳德拉于2026年12月20日发文，严厉批评前沿AI实验室在推升网络安全风险的同时借机牟利。纳德拉引用摩根大通CEO杰米·戴蒙的类比，指出当前防御力量被持续抽调，削弱了可验证设计、机器速度运行及自愈型数字堆栈等底层建设。他呼吁行业停止将全球安全视为变相勒索，建议基础设施方协同检测并阻断源自平台的攻击，同时探索按计算成本向防御者开放多模型协调系统。此举反映了头部厂商在AI商业化收益与系统性风险治理间的张力。此前，纳德拉与总裁布拉德·史密斯已呼吁出台更多AI法规，包括限制危险模型构建及扩大云端KYC审查。考虑到OpenAI在微软商业订单中的高占比，此次公开施压凸显了微软在AI生态安全治理上的立场转变。",
     "发布日期": "2026-12-22",
     "原文链接": "https://www.aibase.com/zh/news/33034",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/049dadf42e5f697b56c1bd53c8e01875.jpg",
@@ -30,8 +20,18 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202305240833497043_0.jpg"
   },
   {
-    "资讯标题": "OpenAI发布网络安全模型GPT-6.2Cyber并放宽安全调用限制",
-    "内容": "OpenAI于12月21日发布网络安全专用模型GPT-6.2Cyber，并同步放宽安全人员调用模型的限制条款，正式面向审查后的防御团队开放Daybreak Red计划。在评估模型将已知缺陷转化为Chrome浏览器有效攻击能力的ExploitBench Plus基准测试中，GPT-6.2Cyber得分领先于GPT-6.3Astra、Gemini Titanium及Claude Mythos 5.2。官方表示，该模型几乎无需人工干预，此前已发现主流移动操作系统多处漏洞，并与GPT-6.3Astra共同检出价值超100万美元的Windows内核漏洞。相比Astra，GPT-6.2Cyber专为红队演练设计，但完成测试时的Token消耗约为前者两倍。此外，OpenAI正启动Daybreak for Cryptograp",
+    "资讯标题": "小鹏Robotaxi服务“小鹏悠游”正式在广州面向公众开放",
+    "内容": "12月22日，小鹏集团旗下Robotaxi服务“小鹏悠游”（XPENG YOYO）正式在广州面向社会公众开放，用户可通过“小鹏YOYO自动驾驶”微信小程序预约体验。此次上线标志着小鹏已跑通从整车量产到公众出行服务的全流程。该业务此前进展迅速：2026年5月首台全栈自研Robotaxi量产车下线，7月启动内测并完成超万单订单，8月取得主驾无安全员远程测试资质，10月获批广州市L4级示范运营资质。小鹏通过在广州验证商业闭环，将服务对象从内部员工扩展至大众，为物理AI从整车产品向出行服务及技术输出提供了可复制路径。此次运营不仅是小鹏智驾规模化交付的重要里程碑，也进一步强化了其在端到端智驾领域的竞争优势。",
+    "发布日期": "2026-12-22",
+    "原文链接": "https://www.aibase.com/zh/news/33035",
+    "配图": "",
+    "配图本地路径": "",
+    "配图仓库路径": "",
+    "原始配图链接": "https://q6.itc.cn/q_70/images03/20261222/94dbf233ca0449bb9afbeaa183d0c232.png"
+  },
+  {
+    "资讯标题": "OpenAI发布网络安全模型GPT-6.2Cyber并放宽安全限制",
+    "内容": "2026年12月21日，OpenAI发布网络安全专用模型GPT-6.2Cyber，面向防御团队开放Daybreak Red计划，并放宽了安全人员调用模型的限制条款。在ExploitBench Plus基准测试中，GPT-6.2Cyber表现优于GPT-6.3Astra、Gemini Titanium及Claude Mythos 5.2，该基准主要评估模型将已知缺陷转化为Chrome浏览器有效攻击的能力。官方表示，该模型几乎无需人工干预，已发现多处主流移动操作系统漏洞，并与GPT-6.3Astra共同检出价值超100万美元的Windows内核漏洞。相比Astra，GPT-6.2Cyber专为红队演练设计，但完成测试的Token消耗约为前者两倍。OpenAI同步启动Daybreak for Cryptography",
     "发布日期": "2026-12-22",
     "原文链接": "https://www.aibase.com/zh/news/33026",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/a31458608bee315a71799cd2f2a80a5e.jpg",
@@ -40,8 +40,8 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/202302150931182754_0.jpg"
   },
   {
-    "资讯标题": "Anthropic发布Claude 5.6系列模型并上线3D Builds交互功能",
-    "内容": "Anthropic正式发布Claude Sonnet 5.6与Claude Opus 5.6两款新模型，定价保持不变，其中Sonnet 5.6已成为免费用户默认模型。本次更新核心亮点是引入3D Builds交互形态，用户通过自然语言描述即可生成可编辑、可分享的3D模型，并支持导出至CAD软件进行后续加工。Unity Technologies已利用Opus 5.6预发布版实现实时渲染3D建模，官方演示显示模型具备设计复杂机械结构（如外露齿轮驱动装置）的能力。在性能方面，两款模型在编程与法律事务基准测试中表现显著提升。同时，Anthropic在网络安全、生物学及密码学预训练环节强化了安全防护机制，在提升模型生产力的同时进一步加固风控底线。此次更新通过降低专业AI使用门槛与拓展3D设计应用场景，将对工业设计及日常3D",
+    "资讯标题": "Anthropic发布Claude 5.6系列模型，新增3D Builds交互功能",
+    "内容": "Anthropic正式发布Claude Sonnet 5.6与Opus 5.6两款新模型，定价保持不变，其中Sonnet 5.6已成为免费用户默认模型。本次更新核心亮点为新增的3D Builds交互形态，用户通过自然语言描述即可生成可编辑、可分享的3D模型，并支持导出至CAD软件进行后续加工。Unity Technologies已利用Opus 5.6预发布版实现实时渲染模型构建，官方演示显示模型具备设计复杂机械结构（如外露齿轮驱动装置）的能力。在性能方面，两款模型在编程与法律事务基准测试中表现显著提升。同时，Anthropic在网络安全、生物学及密码学预训练环节强化了安全防护机制，在提升模型能力的同时确保风控合规。此次更新旨在降低3D打印与专业设计门槛，通过更强的逻辑推理与交互能力，进一步拓展AI在工业设计与专",
     "发布日期": "2026-12-22",
     "原文链接": "https://www.aibase.com/zh/news/33028",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/8214d14af1655aaee43192a97907461a.jpg",
