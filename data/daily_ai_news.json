@@ -1,7 +1,7 @@
 [
   {
     "资讯标题": "近万个恶意 AI 技能攻陷榜单，用假诊断脚本偷钱包与密码",
-    "内容": "近万个恶意 AI 技能攻陷榜单，用假诊断脚本偷钱包与密码AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 23, 202629网络安全机构披露，Vercel 旗下 AI 智能体技能平台 skills.sh 遭遇名为 LeaderboardCoup 的供应链攻击，约 9100 个恶意技能冲上热门榜。这些假冒技能诱导编程智能体运行诊断脚本，实则投递窃密木马 dxgibudget.exe，专门盗取 Windows 浏览器密码、加密货币钱包及游戏登录会话。审核失守与刷量疑云 据 JFrog 统计，恶意技能主要来自 surge.sh 托管站点与 GitHub 仓库，其中 surge.sh 相关条目显示安装量高达 1.01 亿次，但研究人员怀疑存在严重刷量。",
+    "内容": "近万个恶意 AI 技能攻陷榜单，用假诊断脚本偷钱包与密码AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 23, 202630网络安全机构披露，Vercel 旗下 AI 智能体技能平台 skills.sh 遭遇名为 LeaderboardCoup 的供应链攻击，约 9100 个恶意技能冲上热门榜。这些假冒技能诱导编程智能体运行诊断脚本，实则投递窃密木马 dxgibudget.exe，专门盗取 Windows 浏览器密码、加密货币钱包及游戏登录会话。审核失守与刷量疑云 据 JFrog 统计，恶意技能主要来自 surge.sh 托管站点与 GitHub 仓库，其中 surge.sh 相关条目显示安装量高达 1.01 亿次，但研究人员怀疑存在严重刷量。",
     "发布日期": "2026-12-23",
     "原文链接": "https://www.aibase.com/zh/news/33051",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/2746d41206a4f966e4609e4d57c164e1.jpg",
@@ -10,23 +10,33 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202304201630345538_1.jpg"
   },
   {
-    "资讯标题": "OpenAI金融版ChatGPT接入GPT-6.3 Astra模型并降低七成成本",
-    "内容": "OpenAI正式升级金融服务版ChatGPT，全面接入GPT-6.3 Astra模型并重构金融文档搜索功能。在官方56项投行测试中，GPT-6.3 Astra平均得分达50.9%，超越Claude Fable 5.2的46.8%，且单次任务成本降低约70%。新版搜索采用网页搜索同源架构，通过预处理文件与摘要，提升了对长篇披露及脚注关键信息的提取能力。平台新增企业筛选与融资条款对比工具，并打通Office加载项，支持历史对话、记忆与插件调用。数据源方面，新增LSEG市场一致预期与Grata Intelligence非上市企业信息，并支持调用标普全球、MSCI及穆迪权限。此次更新旨在通过实战工具强化金融场景应用，以应对此前企业端销售收入未达预期的挑战。",
+    "资讯标题": "谷歌在AI概览与AI模式中测试新型广告格式及对话式赞助板块",
+    "内容": "谷歌正于搜索功能的“人工智能概览”与“人工智能模式”中测试新型广告格式，旨在提升赞助内容点击率并缓解Gemini驱动下的变现压力。此次测试重点包括：将广告嵌入答案中部而非仅置于末尾、采用谷歌口吻撰写广告文案，以及引入对话式赞助板块。在该板块中，Gemini将结合用户查询解释产品匹配度，并通过追问引导购买。此前，谷歌首席商务官菲利普·辛德勒曾指出，AI概览功能的盈利能力偏低，摘要直出答案可能拖累财务表现。随着零点击检索普及，出版商面临流量萎缩挑战，谷歌正试图通过原生化与对话式广告重建商业闭环。这一举措不仅关乎谷歌的广告收入增长，也直接影响搜索生态中网站与爬虫之间的流量分配契约，是搜索行业在AI时代平衡用户体验与商业变现的核心考验。",
     "发布日期": "2026-12-23",
-    "原文链接": "https://www.aibase.com/zh/news/33058",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/3a95793e67565fd944e5efb82d3bdcae.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/3a95793e67565fd944e5efb82d3bdcae.jpg",
-    "配图仓库路径": "assets/news_images/3a95793e67565fd944e5efb82d3bdcae.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1223/6393361518920876455003431.png"
+    "原文链接": "https://www.aibase.com/zh/news/33053",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/96ad37f4367450e458cecee140948a94.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/96ad37f4367450e458cecee140948a94.jpg",
+    "配图仓库路径": "assets/news_images/96ad37f4367450e458cecee140948a94.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/202606101050186220_0.jpg"
   },
   {
-    "资讯标题": "Anthropic在苹果端推出Claude自动登录功能，支持Passkey验证",
-    "内容": "Anthropic近日在iOS与Mac平台以Beta预览形式，为Claude及Claude Duet推出保存登录信息功能，支持AI自动调用已存账号密码登录第三方网页。该功能旨在打通自动化操作的最后一公里，与此前仅支持Claude账号登录外部服务的模式形成互补。在安全性方面，该功能默认要求通过Passkey逐次批准登录，用户也可针对特定网站开启“始终允许”以降低交互门槛。目前，该测试版仅面向美国地区的Claude Pro、Max及Ultra订阅用户开放。官方建议使用苹果设备的用户将Passkey存放在苹果密码应用中。虽然此举提升了AI执行任务的连贯性，但针对高权限账号或潜在钓鱼页面的风险管控，仍是该功能后续迭代中需重点关注的领域。",
+    "资讯标题": "OpenAI更新微软Office加载项，实现ChatGPT聊天记录与记忆跨端同步",
+    "内容": "OpenAI正在更新面向微软Office的ChatGPT加载项，实现聊天记录、技能、插件及记忆的跨端同步，该功能向免费用户开放。用户在移动端与ChatGPT的交互背景可直接同步至Mac版Office，无需重复输入。目前Word和PowerPoint已支持记忆调用，但Excel暂不支持访问账户记忆，且该同步功能不覆盖Google表格加载项。此外，面向金融机构的ChatGPT版本同步接入GPT-6.3 Astra与新索引，测试显示任务成本较对比模型降低约70%。新加入的电话会议功能支持从文字稿直接跳转至录音时刻，并结合多方机构数据与权限管控，旨在优化金融实战审阅流程。",
     "发布日期": "2026-12-23",
-    "原文链接": "https://www.aibase.com/zh/news/33054",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/b66f049f7d93a7166dc9a66cc8f27e8d.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/b66f049f7d93a7166dc9a66cc8f27e8d.jpg",
-    "配图仓库路径": "assets/news_images/b66f049f7d93a7166dc9a66cc8f27e8d.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1223/6393361376169357889020394.png"
+    "原文链接": "https://www.aibase.com/zh/news/33057",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/3578b17e52462a5a97bf26a727cd55d0.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/3578b17e52462a5a97bf26a727cd55d0.jpg",
+    "配图仓库路径": "assets/news_images/3578b17e52462a5a97bf26a727cd55d0.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1223/6393361506164432148290759.png"
+  },
+  {
+    "资讯标题": "OpenAI推出Voyager合作计划并发布首款机器人模型GPT-Ada",
+    "内容": "OpenAI于12月21日面向特定企业与研究机构推出邀请制合作计划Voyager，并发布首款机器人模型GPT-Ada。该模型在机器人弹钢琴、取放3D打印件及物品分拣等任务中展现了仿真纠错能力。在《糖梅仙子之舞》测试中，GPT-Ada经文字提示与模拟器试错，在不到20分钟内修正了漏弹音符。在BEHAVIOR-1K 2026基准测试中，GPT-Ada完成率达60.8%，优于GPT-6.3 Astra的40.4%。此外，该模型具备视觉感知与纠错功能，如在取放花瓶时能察觉倾斜并自动扶正。官方强调，演示视频由约73分钟素材压缩而成，且目前所有性能数据均为OpenAI自测，尚未经第三方复现。该模型目前主要应用于复杂任务的仿真与真机验证，对机器人自主操作与精细化控制领域具有参考意义。",
+    "发布日期": "2026-12-23",
+    "原文链接": "https://www.aibase.com/zh/news/33044",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/41af6f3aed09b24035b7b1994120d21c.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/41af6f3aed09b24035b7b1994120d21c.jpg",
+    "配图仓库路径": "assets/news_images/41af6f3aed09b24035b7b1994120d21c.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1222/6393354956447008665838485.png"
   }
 ]
