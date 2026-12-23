@@ -1,52 +1,32 @@
 [
   {
-    "资讯标题": "英伟达CEO黄仁勋发布年终信，重申AI开放与安全护栏并推进算力版图扩张",
-    "内容": "英伟达CEO黄仁勋于12月21日向全体员工发出年终信，再次就个人失误致歉并表达重赢信任的决心，同时宣布公司将通过设立董事会监督机制及任命合规与安全管理层来补齐治理短板。在技术路线方面，黄仁勋强调AI开放需与安全并行，已正式开源智能体安全技术OpenShell。产品层面，英伟达回顾了RTX Spark、独立CPU Vera及Vera Rubin AI工厂的投产进展，并明确Nemotron、Cosmos、GR00T、Alpamayo、Earth-2及Proteina-Complexa等模型正向物理AI、机器人、生物等领域延伸。展望未来，英伟达计划通过DSX POD和Kyber Galaxy将计算边界从地面AI工厂推向太空，持续深化CUDA-X在医疗、量子计算及工业场景的算力底座作用。",
-    "发布日期": "2026-12-22",
-    "原文链接": "https://www.aibase.com/zh/news/33031",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/2842940a916071785fed87a4a0d02918.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/2842940a916071785fed87a4a0d02918.jpg",
-    "配图仓库路径": "assets/news_images/2842940a916071785fed87a4a0d02918.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202606031122196331_0.jpg"
+    "资讯标题": "近万个恶意 AI 技能攻陷榜单，用假诊断脚本偷钱包与密码",
+    "内容": "近万个恶意 AI 技能攻陷榜单，用假诊断脚本偷钱包与密码AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 23, 202623网络安全机构披露，Vercel 旗下 AI 智能体技能平台 skills.sh 遭遇名为 LeaderboardCoup 的供应链攻击，约 9100 个恶意技能冲上热门榜。这些假冒技能诱导编程智能体运行诊断脚本，实则投递窃密木马 dxgibudget.exe，专门盗取 Windows 浏览器密码、加密货币钱包及游戏登录会话。审核失守与刷量疑云 据 JFrog 统计，恶意技能主要来自 surge.sh 托管站点与 GitHub 仓库，其中 surge.sh 相关条目显示安装量高达 1.01 亿次，但研究人员怀疑存在严重刷量。",
+    "发布日期": "2026-12-23",
+    "原文链接": "https://www.aibase.com/zh/news/33051",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/2746d41206a4f966e4609e4d57c164e1.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/2746d41206a4f966e4609e4d57c164e1.jpg",
+    "配图仓库路径": "assets/news_images/2746d41206a4f966e4609e4d57c164e1.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202304201630345538_1.jpg"
   },
   {
-    "资讯标题": "月之暗面发布首个Flash模型Kimi K3.2Flash，支持100万tokens上下文",
-    "内容": "月之暗面正式发布首个Flash模型Kimi K3.2Flash，该模型具备100万tokens上下文窗口，原生支持图片与视频输入。定价策略极具竞争力，每百万token输入价格为2元，输出为8元，命中缓存的输入仅需0.04元。K3.2Flash已针对华为昇腾950DT、平头哥真武890等国产芯片完成优化适配。该模型即日起陆续上线Kimi全系产品，预计24小时内覆盖全量用户，未来几周内将开放API及模型权重。在应用层面，K3.2Flash定位高频及延迟敏感任务，如文档处理、信息抽取及浏览器操作，并可作为子Agent由K3.1Pro进行编排调度。官方测试显示，通过K3.1Pro与K3.2Flash的分层协作，可显著提升复杂任务效率并降低token消耗。尽管在代码、推理与Agent任务表现优异，但官方提示其在处理极难任",
-    "发布日期": "2026-12-22",
-    "原文链接": "https://www.aibase.com/zh/news/33036",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/bc38b03b372a741c6507750b3a5cd8d4.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/bc38b03b372a741c6507750b3a5cd8d4.jpg",
-    "配图仓库路径": "assets/news_images/bc38b03b372a741c6507750b3a5cd8d4.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1222/6393353313611894908844325.jpg"
+    "资讯标题": "谷歌在AI概览与AI模式中测试新型广告格式及对话式赞助板块",
+    "内容": "谷歌正于搜索功能的“人工智能概览”与“人工智能模式”中测试新型广告格式，旨在提升赞助内容点击率并缓解Gemini驱动下的变现压力。此次测试重点包括：将广告嵌入答案中部而非仅置于末尾，改用谷歌口吻撰写广告文案，以及引入对话式赞助板块。在该板块中，Gemini将结合用户查询解释产品匹配度，并通过追问引导购买。此前，谷歌首席商务官菲利普·辛德勒曾指出，AI概览功能的盈利能力偏低，摘要直出答案模式甚至可能拖累财务表现。随着零点击检索普及，出版商面临流量萎缩挑战，谷歌正试图通过原生化与对话式广告重建商业闭环。此举标志着谷歌在平衡搜索体验与AI变现效率方面进入新阶段，行业需关注其如何在不损害信息可信度的前提下，解决网站流量与AI摘要之间的利益冲突。",
+    "发布日期": "2026-12-23",
+    "原文链接": "https://www.aibase.com/zh/news/33053",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/96ad37f4367450e458cecee140948a94.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/96ad37f4367450e458cecee140948a94.jpg",
+    "配图仓库路径": "assets/news_images/96ad37f4367450e458cecee140948a94.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/202606101050186220_0.jpg"
   },
   {
-    "资讯标题": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
-    "内容": "2026年12月20日，微软CEO萨蒂亚·纳德拉在个人博客发文，严厉批评前沿AI实验室在推升网络安全风险的同时借机牟利。纳德拉引用摩根大通CEO杰米·戴蒙的类比，指出当前AI防御力量被过度抽调，削弱了可验证设计、机器速度运行及自愈型数字堆栈等底层建设。他呼吁行业停止将全球安全视为勒索筹码，建议基础设施方协同检测并阻断源自平台的攻击，同时探索按计算成本向防御者开放多模型协调系统。此举延续了微软近期对AI监管的密集发声，包括呼吁限制危险模型构建及扩大云端KYC审查。考虑到OpenAI占微软商业订单积压的45%，且微软商业剩余履约义务已达6770亿美元，此次公开施压反映了头部厂商在AI商业化收益与系统性风险治理之间的深层张力。",
-    "发布日期": "2026-12-22",
-    "原文链接": "https://www.aibase.com/zh/news/33034",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/049dadf42e5f697b56c1bd53c8e01875.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/049dadf42e5f697b56c1bd53c8e01875.jpg",
-    "配图仓库路径": "assets/news_images/049dadf42e5f697b56c1bd53c8e01875.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202305240833497043_0.jpg"
-  },
-  {
-    "资讯标题": "小鹏Robotaxi服务“小鹏悠游”正式在广州面向公众开放",
-    "内容": "12月22日，小鹏集团旗下Robotaxi服务“小鹏悠游”（XPENG YOYO）正式在广州面向社会公众开放，用户可通过“小鹏YOYO自动驾驶”微信小程序预约体验。此次上线标志着小鹏已跑通从整车量产到公众出行服务的全流程。回顾业务进展，2026年5月小鹏首台全栈自研Robotaxi量产车下线；7月启动内测，累计服务超5000名内部用户；8月取得指定道路主驾无安全员远程测试资质；10月获批广州市L4级示范运营资质。小鹏此次将服务对象从内部扩展至大众，旨在通过广州运营样板验证商业闭环，为物理AI从整车产品向出行服务及技术输出提供可复制路径。该举措体现了小鹏在智驾竞争转向端到端与规模化交付背景下的战略布局，进一步推动了其自动驾驶技术的商业化落地进程。",
-    "发布日期": "2026-12-22",
-    "原文链接": "https://www.aibase.com/zh/news/33035",
-    "配图": "",
-    "配图本地路径": "",
-    "配图仓库路径": "",
-    "原始配图链接": "https://q6.itc.cn/q_70/images03/20261222/94dbf233ca0449bb9afbeaa183d0c232.png"
-  },
-  {
-    "资讯标题": "OpenAI推出Voyager合作计划并发布GPT-Ada机器人模型",
-    "内容": "OpenAI于12月21日面向特定企业与研究机构推出Voyager合作计划，并发布首款机器人模型GPT-Ada。该模型在《糖梅仙子之舞》片段测试中，通过研究员文字提示与仿真试错，在不到20分钟内纠正了漏弹错误。在BEHAVIOR-1K 2026基准测试中，GPT-Ada任务完成率达60.8%，优于GPT-6.3 Astra的40.4%。演示显示，该模型具备实时纠错能力，如在取放3D打印花瓶时能感知倾斜并自动扶正。官方强调，演示视频由73分钟素材压缩而成，且包含连接中断，并非掌握整曲，目前相关性能数据均为OpenAI内部自测，尚未经第三方复现验证。",
-    "发布日期": "2026-12-22",
-    "原文链接": "https://www.aibase.com/zh/news/33044",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/41af6f3aed09b24035b7b1994120d21c.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/41af6f3aed09b24035b7b1994120d21c.jpg",
-    "配图仓库路径": "assets/news_images/41af6f3aed09b24035b7b1994120d21c.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1222/6393354956447008665838485.png"
+    "资讯标题": "OpenAI金融版ChatGPT接入GPT-6.3 Astra模型，投行测试得分反超竞品",
+    "内容": "OpenAI正式升级金融服务版ChatGPT，全面接入GPT-6.3 Astra模型并重构金融文档搜索功能。在官方56项投行基准测试中，GPT-6.3 Astra平均得分达50.9%，超越Claude Fable 5.2的46.8%，且单次任务成本降低约70%。新版搜索采用网页搜索同源架构，通过预处理文件与摘要，强化了对长篇披露及财报脚注的解析能力。平台新增企业筛选与融资条款对比工具，并打通Office加载项，支持历史对话、记忆与插件调用。数据源方面，新增LSEG市场一致预期与Grata Intelligence非上市企业信息，并支持调用标普全球、MSCI及穆迪权限。此次更新旨在通过实战工具提升金融机构工作流效率，应对此前企业端销售收入未达预期的挑战。",
+    "发布日期": "2026-12-23",
+    "原文链接": "https://www.aibase.com/zh/news/33058",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/3a95793e67565fd944e5efb82d3bdcae.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/3a95793e67565fd944e5efb82d3bdcae.jpg",
+    "配图仓库路径": "assets/news_images/3a95793e67565fd944e5efb82d3bdcae.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1223/6393361518920876455003431.png"
   }
 ]
