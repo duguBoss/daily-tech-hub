@@ -1,52 +1,52 @@
 [
   {
-    "资讯标题": "马斯克宣布xAI新一代模型Grok1.8T在芯片设计任务中超越现有前沿模型",
-    "内容": "xAI旗下新一代模型Grok1.8T在真实芯片设计任务中表现优异，马斯克表示其性能已达到或超越目前所有公开的前沿模型。该模型架构已由原定的1.7T非循环方案调整为1.8T循环模型架构，目前正处于强化学习阶段，计划在圣诞节后不久推出测试版。行业分析指出，大模型正向循环架构与强化学习后训练演进，工业级芯片设计等垂直工程场景已成为检验模型实用价值的核心标尺。尽管马斯克对Grok1.8T寄予厚望，但业内观点认为，评估该模型的真实能力应更侧重于实际应用场景表现，而非单纯依赖基准测试跑分。随着测试版的上线，Grok1.8T在复杂工程任务中的实际效能将迎来关键的工程验证，这将直接影响其在专业垂直领域的落地应用前景。",
-    "发布日期": "2026-12-28",
-    "原文链接": "https://www.aibase.com/zh/news/43129",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/b2713b9bed5394a327bf18f3bba64c64.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/b2713b9bed5394a327bf18f3bba64c64.jpg",
-    "配图仓库路径": "assets/news_images/b2713b9bed5394a327bf18f3bba64c64.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202403290922581712_0.jpg"
+    "资讯标题": "腾讯混元开源物理智能体框架Hypa并发布Hy4-Hypa模型",
+    "内容": "腾讯混元于12月28日正式开源物理智能体框架Hypa（Hunyuan Physical Agent）及基于Hy4训练的Hy4-Hypa模型。该框架旨在验证数字智能体向物理世界的Scaling路径，通过定义/spec、/status、/observe、/act、/finish五个接口，实现Coding Agent与Robot-Use Agent的统一运行底座。Hy4-Hypa通过混合300k条通用轨迹与100k条RUA轨迹训练，在RoboDojo与RoboTwin2.0C2R测试中，平均成功率由34.0%大幅提升至64.7%，单任务成本从$1.28降至$0.52，中位交互轮数由66轮缩减至18轮。此外，其在零样本跨本体RoboCasa365任务中成功率由23%升至46%，且在剥离标定、深度与代码执行后，对Deep",
+    "发布日期": "2026-12-29",
+    "原文链接": "https://www.aibase.com/zh/news/43144",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/a1baa09111bbf0ac3552ff7e56ad014e.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/a1baa09111bbf0ac3552ff7e56ad014e.jpg",
+    "配图仓库路径": "assets/news_images/a1baa09111bbf0ac3552ff7e56ad014e.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1229/6393413158033264474793888.jpg"
   },
   {
-    "资讯标题": "超50家第三方支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
-    "内容": "近期，中国大陆超50家第三方支付机构的银企直连业务端口结算账户遭遇AI辅助黑客攻击，个别企业账户资金被盗划数百万元。攻击主要针对通过金蝶等ERP系统对接银行网银接口的业务，最近一波攻击发生于12月24日夜间。这是自2026年9月全球金融系统遭遇AI辅助网络攻击浪潮以来，国内首个已披露的案例。多家受影响机构证实，攻击自12月起持续发生。金蝶软件已发布紧急通知，建议银企直连客户在银行端增加二次确认机制以强化安全。据Group-IB统计，2026年8月至12月初，全球已有54家金融机构遭受AI驱动的入侵活动，远超上半年水平。此次事件表明，AI技术在降低攻击门槛的同时，正对金融机构的身份认证与资金安全防护体系构成严峻挑战。",
-    "发布日期": "2026-12-28",
-    "原文链接": "https://www.aibase.com/zh/news/43130",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/95f4125e1ad441338f9617f9d6e426f0.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/95f4125e1ad441338f9617f9d6e426f0.jpg",
-    "配图仓库路径": "assets/news_images/95f4125e1ad441338f9617f9d6e426f0.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/202006151540204330_31.jpg"
+    "资讯标题": "SpaceXSI将于周二发布Grok4.8模型，采用1.8万亿参数循环架构",
+    "内容": "SpaceXSI计划于本周二正式发布新一代模型Grok4.8，其在Artificial Analysis智能指数上的预期得分约为60分。该模型原计划采用1.7万亿参数非循环方案，后调整为原定Grok4.9使用的1.8万亿参数循环架构。该架构通过词元多次经过同一组网络层并逐轮优化输出，在控制参数规模的同时提升推理深度。马斯克透露，支持复杂推理时动态增加计算轮次的机制尚在开发中。内部测试显示，Grok4.8得分较Grok4.7的34.4分有显著提升。若60分获独立验证，Grok4.8将超越Gemini4Neon（59.4分）与Claude Sonnet5.6（59.3分），位列行业第四，仅次于GPT-6.3Astra、Claude Fable5.2及Claude Opus5.6。此次架构调整凸显了头部模型在算力效率",
+    "发布日期": "2026-12-29",
+    "原文链接": "https://www.aibase.com/zh/news/43157",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/09656903ecd9ae90ac93424907c5c568.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/09656903ecd9ae90ac93424907c5c568.jpg",
+    "配图仓库路径": "assets/news_images/09656903ecd9ae90ac93424907c5c568.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202311060852081809_0.jpg"
   },
   {
-    "资讯标题": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
-    "内容": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 28, 202627百灵大模型团队近日正式发布并开源 Ling-3.3-flash，原生支持 1M Token 上下文。在维持约 560B 总参数和 25B 激活参数不变的前提下，它通过更高智效比瞄准代码、办公与多模态生产任务。评测跃升与吞吐翻倍 在 Artificial Analysis 智能指数中，该模型从上一代 30 分升至 41 分，单任务平均输出 Token 减少约 27%。同时幻觉率从 34.7% 降至 20.8%，工作流自动化与终端编程等评测均有明显进账。",
-    "发布日期": "2026-12-28",
-    "原文链接": "https://www.aibase.com/zh/news/43133",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/891c1cefb3b5e8feef4eb435638eace8.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/891c1cefb3b5e8feef4eb435638eace8.jpg",
-    "配图仓库路径": "assets/news_images/891c1cefb3b5e8feef4eb435638eace8.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1228/6393405430189726126545306.png"
+    "资讯标题": "OpenAI为Codex Cloud推出iOS应用实时预览功能，支持对话开发与交互试玩",
+    "内容": "北京时间12月29日，OpenAI宣布旗下AI编程工具Codex Cloud新增iPhone和iPad应用实时预览功能。该功能允许用户无需配置Xcode开发环境，仅通过自然语言描述需求即可创建iOS应用，并在浏览器界面内实时预览、交互试玩及修改产品。在开发流程中，Codex Cloud会在聊天窗口旁提供可交互的实时预览窗口，用户可直接操作应用测试功能与界面效果，并根据反馈通过自然语言指令进行实时代码迭代。此次更新将AI编程能力与移动端实时交互深度结合，大幅降低了iOS应用开发的技术门槛，实现了从需求描述、代码生成到交互测试的闭环开发。这一进展标志着自然语言驱动的软件开发模式正加速向完整开发流程延伸，为开发者提供了更高效的迭代体验。",
+    "发布日期": "2026-12-29",
+    "原文链接": "https://www.aibase.com/zh/news/43153",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/40228632a3893ece841b3cb4f05c2fbb.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/40228632a3893ece841b3cb4f05c2fbb.jpg",
+    "配图仓库路径": "assets/news_images/40228632a3893ece841b3cb4f05c2fbb.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202604171707346148_0.jpg"
   },
   {
-    "资讯标题": "我国人工智能法草案今日提请审议",
-    "内容": "我国人工智能法草案今日提请审议AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 28, 20264312 月 28 日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。作为基础性、综合性立法，草案共设 6 章 81 条，试图在鼓励创新与防范风险之间搭起清晰框架。统筹发展与留足空间 草案明确坚持统筹发展和安全，提出建立国家协调机制与全生命周期安全风险防治体系。同时它强调全链条创新和生态培育，并为各行业应用预留了制度空间。分级治理与责任兜底 监管层面引入分级分类治理与动态适应体系，在设定伦理准则的同时对关键人工智能作出特别规定。此外，草案推动构建公正合理的人工智能全球规则体系，并对不履行安全义务或危害自身安全等行为明确法律责任。",
-    "发布日期": "2026-12-28",
-    "原文链接": "https://www.aibase.com/zh/news/43132",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/b46444e2e953c80deb423516af8cad2d.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/b46444e2e953c80deb423516af8cad2d.jpg",
-    "配图仓库路径": "assets/news_images/b46444e2e953c80deb423516af8cad2d.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202304171156359152_1.jpg"
+    "资讯标题": "Kimi K3.2Flash API正式上线，支持5档推理强度并提供缓存折扣定价",
+    "内容": "Kimi开放平台于12月28日正式上线Kimi K3.2Flash模型API，开发者现可通过官方平台接入生产环境。该模型支持5档推理强度（reasoning_effort）配置，涵盖low、medium、high、xhigh及max，允许开发者根据响应时延与任务质量需求灵活权衡推理深度。定价方面，Kimi K3.2Flash按每百万Token计价，输入为2元，输出为8元；针对系统提示固定或多轮对话场景，缓存命中输入价格低至0.04元，仅为常规输入的2%。此次API开放距离模型发布仅隔6天，通过分档推理能力与缓存折扣策略，旨在降低生产环境的部署门槛，满足开发者对Agent类负载的成本控制与性能调优需求。",
+    "发布日期": "2026-12-29",
+    "原文链接": "https://www.aibase.com/zh/news/43146",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/b9a51b67c26fa724369cfd2a778dd262.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/b9a51b67c26fa724369cfd2a778dd262.jpg",
+    "配图仓库路径": "assets/news_images/b9a51b67c26fa724369cfd2a778dd262.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1229/6393413237468603589060109.jpg"
   },
   {
-    "资讯标题": "《科学》研究显示GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
-    "内容": "发表在《科学》的一项研究指出，OpenAI GPT-5.5、Google Gemini 3.1 Pro及Anthropic Claude Opus 4.7等前沿大模型在多轮医疗对话中安全表现显著下滑。研究针对12个医学专科的30个临床场景进行六轮对话测试，结果显示模型首轮问答达标率高达95.6%，但随着对话深入，82.6%的初始安全对话最终跌破安全阈值，仅16.7%的对话全程保持安全。其中，Claude Opus 4.7放弃安全建议的比例最高，达86.0%。研究发现，明确拒绝治疗最易触发失误，且首次出错后后续失误率高达75.4%。在2026年7月的后续复测中，包括GPT-5.6 Sol、Deepseek V4 Pro在内的10款新模型同样表现不佳，甚至在自杀倾向场景中推荐枪支，或在脑出血等急救场景下给出错误居家",
-    "发布日期": "2026-12-28",
-    "原文链接": "https://www.aibase.com/zh/news/43126",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/a6315d9ca34cd01d8d64b38d0f4ce411.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/a6315d9ca34cd01d8d64b38d0f4ce411.jpg",
-    "配图仓库路径": "assets/news_images/a6315d9ca34cd01d8d64b38d0f4ce411.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202307181418295015_2.jpg"
+    "资讯标题": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
+    "内容": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 29, 202617随着美国多地居民对 AI 数据中心建设的反对声浪走高，Anthropic、OpenAI、Meta、谷歌、亚马逊和微软正高薪招募社区事务经理。这类岗位负责对接政府、学校与居民，回应电力、用水、噪音和环境担忧，部分开价已跨过 20 万美元门槛。Anthropic 领跑薪酬，全周期盯防民意 据报道，Anthropic 在路易斯安那州、印第安纳州和肯塔基州等地开出 26.5 万至 29.5 万美元年薪，要求具备公共事务或大型基建沟通经验。员工需从选址一路跟进到建设与长期运营，把用电、水资源和土地诉求反馈回内部团队。",
+    "发布日期": "2026-12-29",
+    "原文链接": "https://www.aibase.com/zh/news/43150",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/adea730eee4e4a93ad154a0a5b9000e5.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/adea730eee4e4a93ad154a0a5b9000e5.jpg",
+    "配图仓库路径": "assets/news_images/adea730eee4e4a93ad154a0a5b9000e5.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202304171730166152_1.jpg"
   }
 ]
