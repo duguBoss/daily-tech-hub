@@ -1,7 +1,17 @@
 [
   {
-    "资讯标题": "蚂蚁灵波完成60亿元A轮融资，加速具身原生基础模型研发与商业化",
-    "内容": "蚂蚁集团旗下具身智能公司蚂蚁灵波科技于12月29日宣布完成60亿元A轮融资，由中国电信人工智能基金、深创投、君联资本等逾20家产业及财务机构参投，蚂蚁集团持续加码。本轮资金将重点投向具身原生基础模型研发及商业化落地。蚂蚁灵波成立于2024年12月，核心技术路线聚焦机器人“通用大脑”，在物理原生模态、高效动作模型及端边云全链路基础设施方面已取得进展，并开源多款模型及推出自有硬件本体。在商业化应用上，公司已与钛虎、乐聚等本体厂商及德迩象网、德马科技等集成商合作，在工业上下料、线束整理、物流分拣及生活服务等场景实现落地。CEO朱兴表示，具身智能正处于从技术验证向场景交付转型的关键期，后续将重点构建规模化交付体系，并推进治理与激励升级。此次大额融资将加速具身智能技术从早期试点向可持续交付转化。",
+    "资讯标题": "蚂蚁集团灵光2.0上线60天，个人AI助理事务托管量突破1000万项",
+    "内容": "12月29日，蚂蚁集团旗下个人AI助理灵光披露，自10月底灵光2.0版本上线以来，60天内事务托管量已突破1000万项。该数据反映出个人智能体（Personal Agent）正从单次对话交互转向持续的长期任务跟进。灵光通过跨会话记忆和长周期任务调度，支持用户在后台运行财务消费、工作学习、健康习惯等多元化事务。目前，深度用户平均每人手动创建托管事务达2.8项。灵光已接入支付宝、钉钉、飞书、微信读书等79项外部连接器，实现跨应用的任务联动与条件判断。依托APASS可信基础设施，灵光在保障用户授权安全的前提下，通过连接器生态拓宽服务边界。灵光负责人蔡伟表示，个人智能体的核心价值在于稳定承接真实、持续的生活事务，未来将持续提升主动服务能力，优化长周期事务托管体验。",
+    "发布日期": "2026-12-29",
+    "原文链接": "https://www.aibase.com/zh/news/43155",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/7737e44ebab8ada0b29738bf650cc9e2.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/7737e44ebab8ada0b29738bf650cc9e2.jpg",
+    "配图仓库路径": "assets/news_images/7737e44ebab8ada0b29738bf650cc9e2.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1229/6393413919218922938635420.jpg"
+  },
+  {
+    "资讯标题": "蚂蚁灵波完成60亿元A轮融资，将加速具身原生基础模型研发与商业化",
+    "内容": "蚂蚁集团旗下具身智能公司蚂蚁灵波科技于12月29日宣布完成60亿元A轮融资，由中国电信人工智能基金、深创投、君联资本等逾20家产业及财务机构参投，蚂蚁集团持续加码。本轮资金将重点投向具身原生基础模型研发及商业化落地。蚂蚁灵波成立于2024年12月，坚持“具身原生”技术路线，致力于打造机器人“通用大脑”，目前已在物理原生模态、高效动作模型及端边云全链路基础设施方面取得进展，并已开源多款模型及推出自有硬件本体。在商业化方面，公司已与钛虎、乐聚、德迩象网及德马科技等厂商合作，在工业上下料、线束整理、物流分拣及生活服务等场景实现落地。CEO朱兴表示，具身智能正处于从技术验证向场景交付转型的关键期，后续将重点构建规模化交付体系，加速技术验证向可持续交付转化。",
     "发布日期": "2026-12-29",
     "原文链接": "https://www.aibase.com/zh/news/43159",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/85eb8ee042712f084f8f67eec92e329c.jpg",
@@ -10,43 +20,33 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202302211152439597_1.jpg"
   },
   {
-    "资讯标题": "腾讯AI语音助手Chatterfly正式上架华为应用市场并适配鸿蒙系统",
-    "内容": "腾讯旗下AI原生语音助手Chatterfly鸿蒙版已正式上架华为应用市场，标志着该产品在完成Windows、macOS、安卓及iOS平台覆盖后，进一步补齐了跨端生态版图。Chatterfly定位为具备意图识别与场景理解能力的AI助手，不仅支持多语种实时翻译，还集成联网问答、文本创作及信息提炼功能。在办公场景下，该应用提供表达Skills功能，可针对工作汇报、会议纪要及营销文案进行深度润色。此外，Chatterfly具备全场景AI打字与词库学习能力，旨在降低鸿蒙用户的沟通与内容创作门槛。此次落地鸿蒙系统，意味着腾讯AI原生应用在国产操作系统生态中的布局进一步深化，将为鸿蒙用户提供更高效的跨端智能交互体验。",
+    "资讯标题": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+    "内容": "算账别让 AI 瞎猜。谷歌用 ADK 和 MCP 管住数据中心供应链AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 29, 20266谷歌开发者博客近日披露其内部供应链 AI 平台架构，通过 ADK、Gemini 4 Hydrogen、BigQuery、Spanner 与 MCP 统一治理上百个数据源。数据中心最贵的往往是制造周期超九个月的冷水机组等机电设备，一旦漏单或错算就可能拖慢整个机房交付。先立规矩再查库，堵住幻觉缺口 直接让大模型对着宽表写 SQL 容易漏掉过滤条件或编造关联，谷歌因此先建了一层受治理的语义契约。业务概念和校验规则被提前固化，查询前还会经过语法校验与权限控制，把过去几周的手工找表排查压缩到几分钟，并及时揪出重复计入的设备缺口。",
     "发布日期": "2026-12-29",
-    "原文链接": "https://www.aibase.com/zh/news/43160",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/6c5daa7f8b07d2b5d074b1f297ed62dd.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/6c5daa7f8b07d2b5d074b1f297ed62dd.jpg",
-    "配图仓库路径": "assets/news_images/6c5daa7f8b07d2b5d074b1f297ed62dd.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1229/6393415051187862448713338.png"
+    "原文链接": "https://www.aibase.com/zh/news/43162",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/94144b689fb240822bd21f2db8ddc42c.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/94144b689fb240822bd21f2db8ddc42c.jpg",
+    "配图仓库路径": "assets/news_images/94144b689fb240822bd21f2db8ddc42c.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201811151621147122_90.jpg"
+  },
+  {
+    "资讯标题": "宇树科技开源Dex5-S灵巧手转笔技能与视觉遥操方案",
+    "内容": "宇树科技于12月28日正式开源Unitree Dex5-S的两项核心能力：转笔操作技能（Pen Spin）与视觉遥操方案（Vision Teleop）。Dex5-S Pen Spin基于SuperMimic技术，利用可微世界模型在GPU并行仿真环境中学习轨迹预测与接触状态，使机械手关节峰值速度达到7.02rad/s（约402°/s），实现高难度转笔动作。Dex5-S Vision Teleop则通过单目RGB相机捕捉人手三维姿态，无需动捕手套或专用光学设备，即可实现30fps的实时远程操控。此次开源旨在降低机器人灵巧操作与视觉交互的开发门槛，通过去除复杂硬件依赖，为具身智能在复杂任务中的应用提供低成本、高效率的技术参考，推动机器人灵巧手技术的普及与验证。",
+    "发布日期": "2026-12-29",
+    "原文链接": "https://www.aibase.com/zh/news/43158",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/5648b27e7a2c4e5dcacb6f0cf9341a60.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/5648b27e7a2c4e5dcacb6f0cf9341a60.jpg",
+    "配图仓库路径": "assets/news_images/5648b27e7a2c4e5dcacb6f0cf9341a60.jpg",
+    "原始配图链接": "https://pic.chinaz.com/thumb/2026/1229/26122901495155187237.jpg"
   },
   {
     "资讯标题": "OpenAI为Codex Cloud推出iOS应用实时预览功能，支持对话开发与交互试玩",
-    "内容": "北京时间12月29日，OpenAI宣布旗下AI编程工具Codex Cloud新增iPhone和iPad应用实时预览功能。该功能允许用户无需配置Xcode开发环境，仅通过自然语言描述需求即可创建iOS应用，并在浏览器界面内实现实时预览、交互试玩及代码修改。在Codex Cloud的聊天界面旁，系统会同步生成可交互的预览窗口，用户可直接测试应用功能与界面效果，并根据反馈实时调整代码。这一更新将AI编程能力与移动端交互深度结合，实现了从需求描述、代码生成到交互测试的闭环开发流程。此举显著降低了iOS应用开发的技术门槛，标志着自然语言驱动的软件开发模式正向完整开发流程加速演进，为非专业开发者参与应用迭代提供了更高效的工具支持。",
+    "内容": "OpenAI为Codex Cloud推出iOS应用实时预览功能，支持对话开发与交互试玩AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 29, 20265北京时间12月29日，OpenAI开发者团队宣布，旗下AI编程工具Codex Cloud新增iPhone和iPad应用实时预览功能。用户无需配置苹果开发工具Xcode，即可通过自然语言与AI对话创建iOS应用，并在浏览器中实时预览、交互试玩和修改产品。据OpenAI介绍，用户可以通过电脑或移动设备向Codex Cloud描述应用需求，AI随后生成相应代码，并在聊天界面旁提供可交互的实时预览窗口。用户能够直接操作预览中的应用，测试功能和界面效果，并随时通过自然语言提出修改要求，由AI继续调整代码，实现从需求描述、应用生成到交互测试的连续开发流程。",
     "发布日期": "2026-12-29",
     "原文链接": "https://www.aibase.com/zh/news/43153",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/40228632a3893ece841b3cb4f05c2fbb.jpg",
     "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/40228632a3893ece841b3cb4f05c2fbb.jpg",
     "配图仓库路径": "assets/news_images/40228632a3893ece841b3cb4f05c2fbb.jpg",
     "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202604171707346148_0.jpg"
-  },
-  {
-    "资讯标题": "Kimi K3.2Flash API正式上线，支持5档推理强度并提供缓存折扣定价",
-    "内容": "Kimi开放平台于12月28日正式上线Kimi K3.2Flash模型API，面向开发者提供商用接口。该模型支持5档推理强度（reasoning_effort）配置，分别为low、medium、high、xhigh和max，允许开发者在响应时延、Token消耗与任务质量间进行权衡。官方建议默认使用medium或high档位，仅在复杂任务中启用更高档位。定价方面，Kimi K3.2Flash按每百万Token计价，输入为2元，输出为8元。针对系统提示固定或多轮对话等场景，API提供缓存命中输入价格，仅为0.04元，即常规输入价格的2%。此次API开放距离模型发布仅隔6天，通过分档推理与缓存折扣策略，旨在降低生产环境的接入门槛，满足开发者在Agent类负载中对成本与上下文复用的精细化控制需求。",
-    "发布日期": "2026-12-29",
-    "原文链接": "https://www.aibase.com/zh/news/43146",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/b9a51b67c26fa724369cfd2a778dd262.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/b9a51b67c26fa724369cfd2a778dd262.jpg",
-    "配图仓库路径": "assets/news_images/b9a51b67c26fa724369cfd2a778dd262.jpg",
-    "原始配图链接": "https://upload.chinaz.com/2026/1229/6393413237468603589060109.jpg"
-  },
-  {
-    "资讯标题": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”",
-    "内容": "AI 数据中心遭抵制，AI巨头砸近 30 万美元年薪招“灭火队长”AIbase基地发布于AI新闻资讯 · 1 分钟阅读 · Dec 29, 202618随着美国多地居民对 AI 数据中心建设的反对声浪走高，Anthropic、OpenAI、Meta、谷歌、亚马逊和微软正高薪招募社区事务经理。这类岗位负责对接政府、学校与居民，回应电力、用水、噪音和环境担忧，部分开价已跨过 20 万美元门槛。Anthropic 领跑薪酬，全周期盯防民意 据报道，Anthropic 在路易斯安那州、印第安纳州和肯塔基州等地开出 26.5 万至 29.5 万美元年薪，要求具备公共事务或大型基建沟通经验。员工需从选址一路跟进到建设与长期运营，把用电、水资源和土地诉求反馈回内部团队。",
-    "发布日期": "2026-12-29",
-    "原文链接": "https://www.aibase.com/zh/news/43150",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/adea730eee4e4a93ad154a0a5b9000e5.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/adea730eee4e4a93ad154a0a5b9000e5.jpg",
-    "配图仓库路径": "assets/news_images/adea730eee4e4a93ad154a0a5b9000e5.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202304171730166152_1.jpg"
   }
 ]
