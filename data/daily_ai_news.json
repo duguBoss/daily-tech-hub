@@ -1,18 +1,18 @@
 [
   {
-    "资讯标题": "黄仁勋宣布NVIDIA进军顶尖AI大模型研发，2027年初推出Nemotron4Super",
-    "内容": "NVIDIA创始人兼CEO黄仁勋在最新访谈中宣布，公司战略重心将从GPU硬件拓展至顶尖AI大模型研发。NVIDIA计划于2027年初推出新一代开放模型Nemotron4Super，该模型聚焦编程、企业知识处理及AI智能体领域。研发过程中，NVIDIA负责基础模型构建，并联合Mistral、Perplexity及Cognition进行微调与强化学习。此举标志着NVIDIA正式进入模型层，将与OpenAI、谷歌、Anthropic及xAI等核心芯片客户形成直接竞争关系。目前，NVIDIA已在物理AI、人形机器人、自动驾驶及生物科学领域布局开放模型。行业分析认为，算力厂商下场做模型，短期内仍依赖既有订单支撑，中长期则面临生态协同与客户边界再平衡的挑战。此次访谈未披露RTX 60系列显卡相关信息。",
-    "发布日期": "2027-01-01",
-    "原文链接": "https://www.aibase.com/zh/news/43217",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/8ba88b9d91febbbc7bd322b257d80990.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/8ba88b9d91febbbc7bd322b257d80990.jpg",
-    "配图仓库路径": "assets/news_images/8ba88b9d91febbbc7bd322b257d80990.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201811151633429961_46.jpg"
+    "资讯标题": "面壁智能开源全模态模型 MiniCPM-o 5.5，支持原生全双工交互",
+    "内容": "面壁智能 OpenBMB 正式开源全模态智能体模型 MiniCPM-o 5.5，该模型基于 35B-A3B 混合专家架构，采用 Apache 2.0 协议。MiniCPM-o 5.5 具备原生全双工交互能力，支持在持续对话中同时听、看、说并调用工具。得益于 OmniAgent-Flow 时间片复用机制，模型在执行工具时仍能感知画面与语音，并响应用户打断。在百亿参数以下开源全双工基准测试中，其在 Omni-StreamingEval、FDB v1.5 和 FDB v3 分别取得 76.6、86.4 和 60.0 分。针对端侧部署，通过 Lookahead Expert Scheduling 2.0 调度与量化优化，模型内存占用从 42.4GiB 降至 7.58GiB，显著提升了 M4 iPad 端的决策效率。配合",
+    "发布日期": "2027-01-02",
+    "原文链接": "https://www.aibase.com/zh/news/43215",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/2c08299c4e0ba8a65145a71c020dc079.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/2c08299c4e0ba8a65145a71c020dc079.jpg",
+    "配图仓库路径": "assets/news_images/2c08299c4e0ba8a65145a71c020dc079.jpg",
+    "原始配图链接": "https://upload.chinaz.com/2026/1231/6393433084716926253519636.png"
   },
   {
-    "资讯标题": "腾讯总办发布全员邮件：Hy模型日调用量突破100T，核心业务全面转向AI创业",
-    "内容": "12月31日，腾讯总办发布全员邮件，明确2027年AI战略方向。核心业务方面，微信生态、视频号、游戏、广告及腾讯云均实现稳步增长，其中广告业务借力AI拓展增量，收入增速跑赢行业大盘。AI新业务表现亮眼，Hy模型凭借性价比优势，日均Token调用量已突破100T，跻身国内第一梯队；WorkBuddy在AI ToB办公赛道位列行业第一；小微与元宝产品体验持续优化。腾讯确立三大战略路径：坚定投入AI新业务、推动核心业务全面开启AI创业、通过“联合作战”打通业务协同。管理层被要求减少层级与壁垒，加速资源流动。此次调整标志着腾讯从单点模型竞赛转向组织流程与生态协同的重构，旨在将既有连接与场景优势转化为AI时代的整体壁垒。",
-    "发布日期": "2027-01-01",
+    "资讯标题": "腾讯总办发布全员邮件：Hy模型日调用量破100T，核心业务全面转向AI创业",
+    "内容": "12月31日，腾讯总办发布全员邮件，明确2027年AI战略方向。核心业务方面，微信生态、视频号、游戏、广告及腾讯云均实现稳步增长，其中广告业务借力AI拓展增量，增速跑赢行业大盘。AI新业务表现亮眼，Hy模型凭借性价比优势，日均Token调用量已突破100T，跻身国内第一梯队；WorkBuddy在AI ToB办公赛道位列行业第一；小微与元宝产品体验持续优化。腾讯确立三大战略路径：坚定投入AI新业务、推动核心业务全面转向AI创业、通过“联合作战”打通协同。管理层被要求减少层级与壁垒，加速资源流动。此次调整标志着腾讯从单点模型竞赛转向组织流程与生态协同的重构，旨在将既有连接与场景优势转化为AI时代的整体壁垒，推动核心业务站上AI革命前线。",
+    "发布日期": "2027-01-02",
     "原文链接": "https://www.aibase.com/zh/news/43208",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/fc02a8eb6f8d052866cf5540b1ec02ea.jpg",
     "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/fc02a8eb6f8d052866cf5540b1ec02ea.jpg",
@@ -20,9 +20,19 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/201811151633427149_4.jpg"
   },
   {
+    "资讯标题": "SpaceXSI发布新一代AI模型Grok5并开启小范围测试",
+    "内容": "SpaceXSI正式发布新一代AI模型Grok5，并已向部分特定客户开放测试版权限以收集反馈。马斯克表示，在特斯拉和SpaceX的真实工程场景基准测试中，Grok5部分表现已超越现有公开前沿模型。外界推测，Grok5可能对应此前计划的1.8T循环模型，而非平安夜启动训练的3.6T版本。此次测试将真实工业工程基准作为验证锚点，体现了模型在垂直领域执行力的侧重。目前Grok5处于小范围测试阶段，具体评测口径与版本归属尚未完全对齐，其泛化能力与量产交付节奏仍有待后续观察。",
+    "发布日期": "2027-01-02",
+    "原文链接": "https://www.aibase.com/zh/news/43204",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/09656903ecd9ae90ac93424907c5c568.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/09656903ecd9ae90ac93424907c5c568.jpg",
+    "配图仓库路径": "assets/news_images/09656903ecd9ae90ac93424907c5c568.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202311060852081809_0.jpg"
+  },
+  {
     "资讯标题": "Sand AI 正式开源 482B 参数音视频生成大模型 MAGI-2",
-    "内容": "Sand AI 正式开源音视频生成大模型 MAGI-2，该模型总参数量达 482B，单次生成激活约 27B 参数。MAGI-2 采用 40 层扩散 Transformer 架构，其中 36 层集成 256 选 8 的混合专家（MoE）设计，支持文生视频、图生视频及多模态参考生成，可直接输出 44.1kHz 立体声的 720p 视频。模型由 965GB 主权重、Qwen3.5-27B 文本编码器及专有视频解码器构成，仅需 16 步去噪即可完成无引导采样。算力门槛方面，原精度运行需 8 张 240GB 显存显卡，目前 vLLM-Omni 与 SGLang 已支持通过 FP8 或 NVFP4 量化及分层卸载方案在 80GB 级显卡上运行。授权方面，该模型对个人学习及学术研究免费，商业用途需申请书面授权，且严禁利用模型",
-    "发布日期": "2027-01-01",
+    "内容": "Sand AI 正式开源音视频生成大模型 MAGI-2，该模型总参数规模达 482B，单次生成激活约 27B 参数。MAGI-2 采用 40 层扩散 Transformer 架构，其中 36 层集成 256 选 8 的混合专家（MoE）设计，支持文生视频、图生视频及多模态参考生成，可直接输出 44.1kHz 立体声的 720p 视频。模型由 965GB 主权重、Qwen3.5-27B 文本编码器及专有视频解码器构成，仅需 16 步去噪即可完成无引导采样。算力门槛方面，原精度运行需 8 张 240GB 显存显卡，目前 vLLM-Omni 与 SGLang 已支持通过 FP8 或 NVFP4 量化及分层卸载方案在 80GB 显卡上推理。授权方面，个人及学术研究免费，商业用途需申请授权，且禁止利用该模型进行蒸馏训练。",
+    "发布日期": "2027-01-02",
     "原文链接": "https://www.aibase.com/zh/news/43216",
     "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/46848bc41161a1c87827f5445d3bf971.jpg",
     "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/46848bc41161a1c87827f5445d3bf971.jpg",
@@ -30,23 +40,13 @@
     "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202311281038548103_13.jpg"
   },
   {
-    "资讯标题": "Meta启动羊皮纸计划拆书扫描训练AI，涉及超百万册图书版权争议",
-    "内容": "Meta于2025年年中启动代号“羊皮纸计划”的项目，通过批量购买纸质书并裁切书脊扫描内页的方式获取模型训练数据。截至2025年10月28日，Meta已购书约239万册，完成扫描123万册，内部曾设定扫描2000万册的目标。Meta内部法律评估援引Anthropic相关判例，主张购买实体书拆解扫描属于“合理使用”，但原告方估算该项目支出约10亿美元。目前，作家与出版商针对Meta的版权诉讼仍在推进中。此外，Meta首席AI官亚历山大·王近期因相关闭门活动录音引发舆论争议并致歉。此事件凸显了AI巨头在训练数据获取方式上的版权边界模糊，以及行业对数据合规与就业冲击的深层焦虑，司法界对内部检索副本与盗版下载的界定将成为后续案件的关键焦点。",
-    "发布日期": "2027-01-01",
-    "原文链接": "https://www.aibase.com/zh/news/43203",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/8eb9937af633e18675c158ea7739bf1e.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/8eb9937af633e18675c158ea7739bf1e.jpg",
-    "配图仓库路径": "assets/news_images/8eb9937af633e18675c158ea7739bf1e.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202005261150259231_3.jpg"
-  },
-  {
-    "资讯标题": "Google测试Gemini Live新功能，支持实时对话中直接操作Android应用",
-    "内容": "Google正在测试Gemini Live的一项实时操作新功能，允许用户在语音对话过程中直接操控Android前台应用。通过对Google应用17.88版本的代码拆解发现，聊天输入区新增了“开始实时电脑操作”的光标按钮。该功能通过屏幕共享与前台控制技术，支持用户以语音指令指挥Gemini在当前界面执行点击和滑动操作，与现有的后台自动化模式存在显著差异，更侧重于面对面协作与无障碍交互。代码中提及的前台会话白名单及应用启动限制，暗示该功能初期支持范围可能受限。目前该功能尚处于开发测试阶段，点击暂无响应，正式上线时间及具体适配范围仍存悬念。此举旨在进一步提升Gemini在移动端的系统级交互能力，通过深度集成Android底层接口，实现更直观的语音驱动自动化体验。",
-    "发布日期": "2027-01-01",
-    "原文链接": "https://www.aibase.com/zh/news/43211",
-    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/27234ec0b3f822767f2f5a2fd87eb889.jpg",
-    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/27234ec0b3f822767f2f5a2fd87eb889.jpg",
-    "配图仓库路径": "assets/news_images/27234ec0b3f822767f2f5a2fd87eb889.jpg",
-    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/202312070835429226_0.jpg"
+    "资讯标题": "NVIDIA宣布进军顶尖AI大模型研发，将于2027年初推出Nemotron4Super",
+    "内容": "NVIDIA创始人兼CEO黄仁勋宣布，公司战略重心将从GPU硬件拓展至顶尖AI大模型研发。NVIDIA计划于2027年初推出新一代开放模型Nemotron4Super，该模型将聚焦编程、企业知识处理及AI智能体领域。研发过程中，NVIDIA负责基础模型构建，并联合Mistral、Perplexity及Cognition进行微调与强化学习。此举标志着NVIDIA正式进入模型层，将与OpenAI、谷歌、Anthropic及xAI等核心芯片客户形成直接竞争关系。尽管NVIDIA在物理AI、人形机器人及自动驾驶领域已有布局，但在语言模型领域仍需追赶头部厂商。行业分析认为，算力厂商下场做模型，短期内依赖既有订单支撑，中长期则面临生态协同与客户边界再平衡的挑战。",
+    "发布日期": "2027-01-02",
+    "原文链接": "https://www.aibase.com/zh/news/43217",
+    "配图": "https://raw.githubusercontent.com/duguBoss/daily-tech-hub/main/assets/news_images/8ba88b9d91febbbc7bd322b257d80990.jpg",
+    "配图本地路径": "/home/runner/work/daily-tech-hub/daily-tech-hub/assets/news_images/8ba88b9d91febbbc7bd322b257d80990.jpg",
+    "配图仓库路径": "assets/news_images/8ba88b9d91febbbc7bd322b257d80990.jpg",
+    "原始配图链接": "https://pic.chinaz.com/picmap/thumb/201811151633429961_46.jpg"
   }
 ]
